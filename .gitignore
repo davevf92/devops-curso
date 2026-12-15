@@ -1,0 +1,4 @@
+# Secretos: nunca se suben
+.env
+*.pem
+*.key
