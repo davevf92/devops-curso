@@ -1,0 +1,55 @@
+Script started on 2026-12-16 18:04:55-03:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="237" LINES="63"]
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ tree-a -I .git
+[?2004ltree-a: command not found
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ tree-a -I .git[1@g[1@i[C[1@t[1@ 
+[?2004lgit: 'tree-a' is not a git command. See 'git --help'.
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ git tree-a -I .git[1@ 
+[?2004lgit: 'tree' is not a git command. See 'git --help'.
+
+The most similar command is
+	mktree
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ git tree -a -I .git[1P[C[C[C[C[C[C[C[C[C[C[4P[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1@ 
+[?2004l[01;34m.[0m
+├── .gitignore
+├── README.md
+└── [01;34mmodulo-00[0m
+    ├── README.md
+    └── evidencia-0-4.txt
+
+2 directories, 4 files
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ git status
+[?2004lOn branch Modulo-00
+Your branch is up to date with 'origin/Modulo-00'.
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mmodulo-00/evidencia-0-4.txt[m
+
+nothing added to commit but untracked files present (use "git add" to track)
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ git add .
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ git commit -m ""M"o"d"u"l"o" "0"[C:" "r"e"s"u"m"e"n" "d"e" "l"e"c"c"i"o"n"e"s" "y" "e"v"i"d"e"n"c"i"a"s"[C
+[?2004l[Modulo-00 0cd7370] Modulo 0: resumen de lecciones y evidencias
+ 1 file changed, 0 insertions(+), 0 deletions(-)
+ create mode 100644 modulo-00/evidencia-0-4.txt
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ git push
+[?2004lEnter passphrase for key '/home/davevf92/.ssh/id_ed25519': 
+Enumerating objects: 6, done.
+Counting objects:  16% (1/6)Counting objects:  33% (2/6)Counting objects:  50% (3/6)Counting objects:  66% (4/6)Counting objects:  83% (5/6)Counting objects: 100% (6/6)Counting objects: 100% (6/6), done.
+Delta compression using up to 4 threads
+Compressing objects:  33% (1/3)Compressing objects:  66% (2/3)Compressing objects: 100% (3/3)Compressing objects: 100% (3/3), done.
+Writing objects:  25% (1/4)Writing objects:  50% (2/4)Writing objects:  75% (3/4)Writing objects: 100% (4/4)Writing objects: 100% (4/4), 358 bytes | 358.00 KiB/s, done.
+Total 4 (delta 1), reused 0 (delta 0), pack-reused 0 (from 0)
+remote: Resolving deltas: 100% (1/1)[Kremote: Resolving deltas: 100% (1/1), completed with 1 local object.[K
+To github.com:davevf92/devops-curso.git
+   a62d143..0cd7370  Modulo-00 -> Modulo-00
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ git log --online
+[?2004lfatal: unrecognized argument: --online
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ git log -0[K[K--oneline
+[?2004l[?1h=[33m0cd7370[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mModulo-00[m[33m, [m[1;31morigin/Modulo-00[m[33m)[m Modulo 0: resumen de lecciones y evidencias[m
+[33ma62d143[m README modulo 00[m
+[33mbc23d9b[m Correccion de Informacion Personal[m
+[33me03bd25[m[33m ([m[1;31morigin/main[m[33m, [m[1;31morigin/HEAD[m[33m, [m[1;32mmain[m[33m)[m Estructura inicial del repositorio del curso[m
+[K[?1l>[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-16 18:08:12-03:00 [COMMAND_EXIT_CODE="0"]
