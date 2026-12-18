@@ -1,8 +1,6 @@
 1.  Su web pública (una aplicación Java, Spring Boot).
-    PaaS => Eligo un servicio PaaS porque me permite subir aplicaciones, y en este caso puedo desplegar Spring Boot.
-    
-    El responsable de parchear el sistema operativo es el proveedor, yo me encargo de las aplicaciones y los datos
-
+    Elegiría PaaS porque permite desplegar la aplicación sin tener que administrar directamente las máquinas virtuales ni instalar y parchear el sistema operativo.
+    El proveedor administra la infraestructura y la plataforma subyacente. Yo soy responsable de la aplicación, sus datos, las dependencias y la configuración que me corresponde.
     AWS: AWS Elastic Beanstalk
     Azure: Azure App Service
 
@@ -12,24 +10,27 @@ en este caso, yo soy el encargado de gestionar el Systema Operativo y los datos.
 
     AWS: Amazon EC2
     Azure: Azure Virtual Machines
+pero, eligiria PaaS si es para una empresa pequeña, elegiría una base de datos gestionada. Así evito administrar una máquina virtual y delego en el proveedor buena parte del mantenimiento operativo, como las copias de seguridad, los parches del servicio y las opciones de alta disponibilidad.
+AWS: Amazon RDS for PostgreSQL.
+Azure: Azure Database for PostgreSQL.
 
+Yo sigo siendo responsable de los datos, los usuarios y permisos, la configuración de seguridad, las consultas y el diseño de la base de datos.
 3.  Un proceso que genera certificados en PDF cuando alguien termina un curso (unas 50 veces al día).
-Serverless => Genera un certificado cuando se termina un curso, es ideal para tareas bajo demanda
-El proveedor se encarga de Parchear el Systema Operativo
+Elijo Serverless porque es una tarea que se ejecuta bajo demanda cuando un alumno termina un curso. Serverless permite ejecutar el código sin administrar servidores permanentemente y pagar según el uso.
+El proveedor administra los servidores y el sistema operativo subyacente. Yo mantengo el código, las dependencias, los permisos y los datos. La duración y memoria de cada ejecución deben mantenerse dentro de los límites del servicio; en AWS Lambda, el máximo por ejecución es de 15 minutos.
 
     AWS: AWS Lamda
     Azure: Azure Functions
 
 4.  Un proceso nocturno que recalcula estadísticas y puede repetirse si se interrumpe.
-Serverless => Se pueden generar funciones programadas
-El proveedor se encarga de Parchear el Systema Operativo
-
-    AWS: AWS Lamda + EventBridge
-    Azure: Azure Functions + Timer Trigger
+Elijo IaaS con instancias Spot, porque el proceso tolera interrupciones y puede reanudarse desde un punto guardado.
+En esta solución el proveedor administra la infraestructura física, pero yo debo administrar el sistema operativo de la VM, el entorno de ejecución, el proceso y sus datos.
+AWS: instancias Amazon EC2 Spot, iniciadas mediante una programación (por ejemplo, con Amazon EventBridge y un mecanismo de ejecución).
+Azure: máquinas virtuales Azure Spot, iniciadas mediante una programación y automatización.
     
 5.  El correo electrónico de la empresa.
-    SaaS => el correo es un servicio terminado que simplemente se utiliza
-    El proveedor se encarga de Parchear el Systema Operativo
+    SaaS, el correo es una aplicación terminada que la empresa utiliza sin administrar los servidores ni la plataforma.
+    El proveedor administra la aplicación y la infraestructura. La empresa debe gestionar usuarios, permisos, políticas de acceso y el uso seguro de la información.
 
     AWS: Amazon WorkMail
     Azure: Microsoft 365 / Exchange Online
@@ -58,6 +59,41 @@ estos no son los que mejores precios ofrecen, pero, es de las mas cercanas y nos
 utilizaría instancias Spot únicamente para el procesamiento nocturno de estadísticas, porque es una tarea programada que puede tolerar interrupciones y reanudarse desde el último punto de procesamiento guardado. Esto permite aprovechar recursos de menor coste.Y nunca para la base de datos principal, porque es un componente crítico que necesita disponibilidad y estabilidad. Una interrupción podría afectar las operaciones de la aplicación.
 
 • ¿Qué etiquetas pondrías a todos los recursos y cómo los agruparías en Azure?
+
+
+asignaría las siguientes etiquetas a todos los recursos del proyecto, utilizando pares clave=valor:
+Clave=Valor
+proyecto=mate-y-codigo
+entorno=prod
+responsable=david
+
+Según el recurso: 
+componente=web
+componente=bd
+componente=certificados
+componente=estadisticas
+componente=correo
+
+Por ejemplo:
+- Aplicación web: componente=web
+- Base de datos PostgreSQL: componente=bd
+- Generación de certificados: componente=certificados
+- Proceso de estadísticas: componente=estadisticas
+- Servicio de correo: componente=correo
+
+Agrupación de recursos en Azure
+Utilizaría un grupo de recursos para producción:
+rg-mateycodigo-prod
+
+Dentro de este grupo organizaría los recursos correspondientes al entorno productivo:
+- Azure App Service (aplicación web).
+- Azure Database for PostgreSQL (base de datos).
+- Azure Functions (generación de certificados).
+- Recursos de cómputo y automatización para estadísticas.
+- Recursos relacionados con el correo, si corresponde.
+
+
+
 - Web-Prod: aplicación pública.
 - Database-Prod: base de datos.
 - Functions-Prod: generación de certificados y estadísticas.
