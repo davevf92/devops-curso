@@ -1,0 +1,44 @@
+Script started on 2026-12-17 18:48:42-03:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="237" LINES="63"]
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ lsb_release -a
+[?2004lNo LSB modules are available.
+Distributor ID:	Ubuntu
+Description:	Ubuntu 26.04.1 LTS
+Release:	26.04
+Codename:	resolute
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ git[K[K[Kuname -r
+[?2004l6.18.58.1-microsoft-standard-WSL2
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ git --version
+[?2004lgit version 2.53.0
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ docker --version
+[?2004lDocker version 29.10.1, build c48360f
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ aws --version
+[?2004laws-cli/2.44.1 Python/3.14.10 Linux/6.18.58.1-microsoft-standard-WSL2 exe/x86_64.ubuntu.26
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ az version
+[?2004l{
+  "azure-cli": "2.94.1",
+  "azure-cli-core": "2.94.1",
+  "azure-cli-telemetry": "1.1.0",
+  "extensions": {}
+}
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ docker run --rm alpine cat /etc/os-release
+[?2004lNAME="Alpine Linux"
+ID=alpine
+VERSION_ID=3.25.1
+PRETTY_NAME="Alpine Linux v3.25"
+HOME_URL="https://alpinelinux.org/"
+BUG_REPORT_URL="https://gitlab.alpinelinux.org/alpine/aports/-/issues"
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ echo "API_KEY=esto-es [K-una-prueba-falsa" > modulo-00/cierre/,env[K[K[K[K.env
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ git status
+[?2004lOn branch cierre-modulo-00
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	[31mmodulo-00/cierre/[m
+
+nothing added to commit but untracked files present (use "git add" to track)
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ git check-ignore -v modulo-00/cierre/.env
+[?2004l.gitignore:2:.env	modulo-00/cierre/.env
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ rm modulo-00/cierre/.env
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-17 18:52:53-03:00 [COMMAND_EXIT_CODE="0"]
