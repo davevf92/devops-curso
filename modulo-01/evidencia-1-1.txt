@@ -1,0 +1,128 @@
+Script started on 2026-12-19 12:40:46-03:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="237" LINES="63"]
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ mkdir -p ~/lab-linux/web/{}h}t}m}l},}c}s}s},}l}o}g}s}[C
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ tree -I . ~/lab-linux/
+[?2004l[01;34m/home/davevf92/lab-linux/[0m
+├── [01;34mproyecto[0m
+│   ├── [01;34mconfig[0m
+│   │   └── app.conf
+│   ├── [01;34mlogs[0m
+│   │   └── app-2026.log
+│   └── [01;34msrc[0m
+│       └── app.py
+└── [01;34mweb[0m
+    ├── [01;34mcss[0m
+    ├── [01;34mhtml[0m
+    └── [01;34mlogs[0m
+
+9 directories, 3 files
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ cd /tmp
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ touch ~/lab-linux/web/html/index.html ~/lab-linux/web/css/estilosd[K.css
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ tree -I . ~landscape/[K[K[K[K[K[K[K[K[K[K/lab-linux/
+[?2004l[01;34m/home/davevf92/lab-linux/[0m
+├── [01;34mproyecto[0m
+│   ├── [01;34mconfig[0m
+│   │   └── app.conf
+│   ├── [01;34mlogs[0m
+│   │   └── app-2026.log
+│   └── [01;34msrc[0m
+│       └── app.py
+└── [01;34mweb[0m
+    ├── [01;34mcss[0m
+    │   └── estilos.css
+    ├── [01;34mhtml[0m
+    │   └── index.html
+    └── [01;34mlogs[0m
+
+9 directories, 5 files
+[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ cd ~/lab-linux/web/css
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/web/css[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/web/css[00m$ cp ../html/index.html ../logs/ndex.[K[K[K[K[Kindex.html
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/web/css[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/web/css[00m$ mv ../logs/index.html ../logs/index.html [K[K[K[K[K[K-backup.htlm[K[Kml
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/web/css[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/web/css[00m$ ls ../logs/index-backup.html 
+[?2004l../logs/index-backup.html
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/web/css[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/web/css[00m$ rm ../logs/index-backup.html 
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/web/css[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/web/css[00m$ find ~/[K[K[K[K[K[K[Kcd ~l[K/lab-linux/
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ find . -type d
+[?2004l.
+./proyecto
+./proyecto/logs
+./proyecto/config
+./proyecto/src
+./web
+./web/logs
+./web/css
+./web/html
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ cd -
+[?2004l/home/davevf92/lab-linux/web/css
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/web/css[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/web/css[00m$ find ~/lab-linux/ [K[K -type d
+[?2004l/home/davevf92/lab-linux
+/home/davevf92/lab-linux/proyecto
+/home/davevf92/lab-linux/proyecto/logs
+/home/davevf92/lab-linux/proyecto/config
+/home/davevf92/lab-linux/proyecto/src
+/home/davevf92/lab-linux/web
+/home/davevf92/lab-linux/web/logs
+/home/davevf92/lab-linux/web/css
+/home/davevf92/lab-linux/web/html
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/web/css[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/web/css[00m$ fo[Kind ~/lab-linux/[K -type[K[K[K[Kname ""*"."h"t"m"l"
+[?2004l/home/davevf92/lab-linux/web/html/index.html
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/web/css[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/web/css[00m$ find /etc -name ""h"o"s"t"s"
+[?2004lfind: ‘/etc/credstore’: Permission denied
+find: ‘/etc/polkit-1/rules.d’: Permission denied
+find: ‘/etc/credstore.encrypted’: Permission denied
+/etc/hosts
+find: ‘/etc/ssl/private’: Permission denied
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/web/css[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/web/css[00m$ sudo find /etc -name ""[Khosts"
+[?2004l[sudo: authenticate] Password: **************              
+/etc/hosts
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/web/css[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/web/css[00m$ sudo find /etc -name "hosts"[5P[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C "hostname"
+[?2004lfind: paths must precede expression: `hostname'
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/web/css[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/web/css[00m$ fond[K[K[Kind /etc -name "hostname"
+[?2004lfind: ‘/etc/credstore’: Permission denied
+find: ‘/etc/polkit-1/rules.d’: Permission denied
+find: ‘/etc/credstore.encrypted’: Permission denied
+/etc/apparmor.d/hostname
+/etc/hostname
+find: ‘/etc/ssl/private’: Permission denied
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/web/css[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/web/css[00m$ cat /etc/hosts
+[?2004l# This file was automatically generated by WSL. To stop automatic generation of this file, add the following entry to /etc/wsl.conf:
+# [network]
+# generateHosts = false
+127.0.0.1	localhost
+127.0.1.1	DESKTOP-EEI666K.localdomain	DESKTOP-EEI666K
+
+# The following lines are desirable for IPv6 capable hosts
+::1     ip6-localhost ip6-loopback
+fe00::0 ip6-localnet
+ff00::0 ip6-mcastprefix
+ff02::1 ip6-allnodes
+ff02::2 ip6-allrouters
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/web/css[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/web/css[00m$ cat /etc/hostname
+[?2004lDESKTOP-EEI666K
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/web/css[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/web/css[00m$ la -la ~
+[?2004ltotal 72
+drwxr-x--- 10 davevf92 davevf92 4096 Dec 19 12:16 [0m[01;34m.[0m
+drwxr-xr-x  3 root     root     4096 Dec 14 18:33 [01;34m..[0m
+lrwxrwxrwx  1 davevf92 davevf92   23 Dec 14 22:55 [01;36m.aws[0m -> [34;42m/mnt/c/Users/davev/.aws[0m
+lrwxrwxrwx  1 davevf92 davevf92   25 Dec 14 22:55 [01;36m.azure[0m -> [34;42m/mnt/c/Users/davev/.azure[0m
+-rw-------  1 davevf92 davevf92 6298 Dec 19 12:39 .bash_history
+-rw-r--r--  1 davevf92 davevf92  220 Dec 14 18:33 .bash_logout
+-rw-r--r--  1 davevf92 davevf92 3771 Dec 14 18:33 .bashrc
+drwxr-x---  5 davevf92 davevf92 4096 Dec 15 19:00 [01;34m.cache[0m
+drwxr-x---  4 davevf92 davevf92 4096 Dec 15 20:14 [01;34m.config[0m
+drwx------  5 davevf92 davevf92 4096 Dec 15 20:14 [01;34m.copilot[0m
+drwxr-xr-x  4 davevf92 davevf92 4096 Dec 14 22:55 [01;34m.docker[0m
+-rw-r--r--  1 davevf92 davevf92   81 Dec 14 22:32 .gitconfig
+-rw-------  1 davevf92 davevf92   20 Dec 19 12:16 .lesshst
+-rw-rw-r--  1 davevf92 davevf92    0 Dec 19 10:35 .motd_shown
+-rw-r--r--  1 davevf92 davevf92  807 Dec 14 18:33 .profile
+drwx------  2 davevf92 davevf92 4096 Dec 14 22:40 [01;34m.ssh[0m
+drwxr-xr-x  5 davevf92 davevf92 4096 Dec 15 20:14 [01;34m.vscode-server[0m
+-rw-r--r--  1 davevf92 davevf92  183 Dec 15 20:14 .wget-hsts
+drwxr-xr-x  5 davevf92 davevf92 4096 Dec 19 12:28 [01;34mdevops-curso[0m
+drwxr-xr-x  4 davevf92 davevf92 4096 Dec 19 12:41 [01;34mlab-linux[0m
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/web/css[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/web/css[00m$ cd ~/.
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~[00m$ cd ~/..
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: /home[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/home[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-19 12:55:12-03:00 [COMMAND_EXIT_CODE="0"]
