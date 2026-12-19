@@ -1,0 +1,248 @@
+Script started on 2026-12-19 18:01:32-03:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="237" LINES="63"]
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ wc -l access.log 
+[?2004l10 access.log
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ grep -c "GET " access.log 
+[?2004l7
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ grep 0n[K[K-n -E " ()4)|)5)[C[0-9]{}2}[C " access.log
+[?2004l[32m[K3[m[K[36m[K:[m[K10.0.0.3 - - [17/Dec/2026:10:00:04] "POST  /login HTTP/1.1"[01;31m[K 500 [m[K120
+[32m[K5[m[K[36m[K:[m[K10.0.0.3 - - [17/Dec/2026:10:00:09] "POST /login HTTP/1.1"[01;31m[K 500 [m[K120
+[32m[K6[m[K[36m[K:[m[K10.0.0.4 - - [17/Dec/2026:10:00:10] "GET /admin HTTP/1.1"[01;31m[K 403 [m[K64
+[32m[K7[m[K[36m[K:[m[K10.0.0.3 - - [17/Dec/2026:10:00:12] "POST /login HTTP/1.1"[01;31m[K 500 [m[K120
+[32m[K9[m[K[36m[K:[m[K10.0.0.5 - - [17/Dec/2026:10:00:20] "GET /no-existe HTTP/1.1"[01;31m[K 404 [m[K0
+[32m[K10[m[K[36m[K:[m[K10.0.0.1 - - [17/Dec/2026:10:00:22] "GET /api/alumnos HTTP/1.1"[01;31m[K 500 [m[K80
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ grep |[K" 500 " access/[K.log |sort[1@ [C[C[C[C | unic[Kq -c | head -n 1[1@-[1@r[1@ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1@ [1@|[C[1@ [1@a[1@w[1@l[1P[1@k[C[1@ [1@{[1P[1@'[1@{[1@p[1@r[1@i[1@n[1@t[C[1@ [1@$[1@1[1@}[1@'[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004l      3 10.0.0.3
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ A[Kawk {[K'{print $8}' acee[K[Kcess.log | sort | uniq -c > resumen.txt
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ awk '{print $1{[K} acces[K[K[K[K[K[K' access.log  |[K[K| sort | uniq -c >> resumen.txt 
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ cat resumen.txt 
+[?2004l      4 200
+      1 403
+      1 404
+      4 500
+      3 10.0.0.1
+      2 10.0.0.2
+      3 10.0.0.3
+      1 10.0.0.4
+      1 10.0.0.5
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ ls /etc /root > ok.txt 2> error.txt
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ cat ok.txt
+[?2004l/etc:
+PackageKit
+X11
+adduser.conf
+alternatives
+apparmor
+apparmor.d
+apport
+apt
+bash.bashrc
+bash_completion
+bash_completion.d
+bindresvport.blacklist
+binfmt.d
+byobu
+ca-certificates
+ca-certificates.conf
+ca-certificates.conf.dpkg-old
+chrony
+cloud
+console-setup
+credstore
+credstore.encrypted
+cron.d
+cron.daily
+cron.hourly
+cron.monthly
+cron.weekly
+cron.yearly
+crontab
+dbus-1
+dconf
+debconf.conf
+debian_version
+default
+deluser.conf
+depmod.d
+dhcp
+dhcpcd.conf
+dpkg
+e2scrub.conf
+environment
+environment.d
+ethertypes
+fonts
+fstab
+fuse.conf
+gai.conf
+glvnd
+gnutls
+gprofng.rc
+groff
+group
+group-
+gshadow
+gshadow-
+gss
+gtk-3.0
+host.conf
+hostname
+hosts
+init.d
+inputrc
+issue
+issue.net
+kernel
+landscape
+ld.so.cache
+ld.so.conf
+ld.so.conf.d
+ldap
+legal
+libaudit.conf
+locale.conf
+locale.gen
+localtime
+logcheck
+login.defs
+logrotate.conf
+logrotate.d
+lsb-release
+machine-id
+magic
+magic.mime
+manpath.config
+mime.types
+mke2fs.conf
+modprobe.d
+modules
+modules-load.d
+mtab
+nanorc
+netconfig
+netplan
+network
+networkd-dispatcher
+networks
+newt
+nsswitch.conf
+opt
+os-release
+pam.conf
+pam.d
+passwd
+passwd-
+perl
+pm
+polkit-1
+ppp
+profile
+profile.d
+protocols
+python3
+python3.14
+rc0.d
+rc1.d
+rc2.d
+rc3.d
+rc4.d
+rc5.d
+rc6.d
+rcS.d
+resolv.conf
+rmt
+rpc
+rsyslog.conf
+rsyslog.d
+screenrc
+security
+selinux
+sensors.d
+sensors3.conf
+services
+sgml
+shadow
+shadow-
+shells
+skel
+ssh
+ssl
+subgid
+subgid-
+subuid
+subuid-
+sudo.conf
+sudo_logsrvd.conf
+sudoers
+sudoers.d
+supercat
+sysctl.d
+systemd
+terminfo
+timezone
+tmpfiles.d
+ubuntu-advantage
+ucf.conf
+udev
+update-manager
+update-motd.d
+vconsole.conf
+vim
+vtrgb
+vulkan
+wgetrc
+wsl-distribution.conf
+wsl.conf
+xattr.conf
+xdg
+xml
+zsh_command_not_found
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ cat errr[Kor.txt
+[?2004lls: cannot open directory '/root': Permission denied
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ cp access.log  access-cop[K[K[Kcopy.log
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ cat access-copy.log 
+[?2004l10.0.0.1 - - [17/Dec/2006:10:00:01] "GET /index.html HTTP/1.1" 200 512
+10.0.0.2 - - [17/Dec/2026:10:00:03] "GET /login HTTP/1.1" 200 230
+10.0.0.3 - - [17/Dec/2026:10:00:04] "POST  /login HTTP/1.1" 500 120
+10.0.0.1 - - [17/Dec/2026:10:00:07] "GET /api/cursos HTTP/1.1" 200 2048
+10.0.0.3 - - [17/Dec/2026:10:00:09] "POST /login HTTP/1.1" 500 120
+10.0.0.4 - - [17/Dec/2026:10:00:10] "GET /admin HTTP/1.1" 403 64
+10.0.0.3 - - [17/Dec/2026:10:00:12] "POST /login HTTP/1.1" 500 120
+10.0.0.2 - - [17/Dec/2026:10:00:15] "GET /api/cursos HTTP/1.1" 200 2048
+10.0.0.5 - - [17/Dec/2026:10:00:20] "GET /no-existe HTTP/1.1" 404 0
+10.0.0.1 - - [17/Dec/2026:10:00:22] "GET /api/alumnos HTTP/1.1" 500 80
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ sed -i "/login [K" "/accesso"[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Ks[K[K's/login/acceso'[K[K[K[K[K[K[K[K[K[K[K[K[K[K|/login|/acceso|g"[K' access-copy.log 
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ cat accesp[Ko-c[K[K[K[Kss-
+access-anonimo.log  access-copy.log     
+]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ cat access-copy.log 
+[?2004l10.0.0.1 - - [17/Dec/2006:10:00:01] "GET /index.html HTTP/1.1" 200 512
+10.0.0.2 - - [17/Dec/2026:10:00:03] "GET /acceso HTTP/1.1" 200 230
+10.0.0.3 - - [17/Dec/2026:10:00:04] "POST  /acceso HTTP/1.1" 500 120
+10.0.0.1 - - [17/Dec/2026:10:00:07] "GET /api/cursos HTTP/1.1" 200 2048
+10.0.0.3 - - [17/Dec/2026:10:00:09] "POST /acceso HTTP/1.1" 500 120
+10.0.0.4 - - [17/Dec/2026:10:00:10] "GET /admin HTTP/1.1" 403 64
+10.0.0.3 - - [17/Dec/2026:10:00:12] "POST /acceso HTTP/1.1" 500 120
+10.0.0.2 - - [17/Dec/2026:10:00:15] "GET /api/cursos HTTP/1.1" 200 2048
+10.0.0.5 - - [17/Dec/2026:10:00:20] "GET /no-existe HTTP/1.1" 404 0
+10.0.0.1 - - [17/Dec/2026:10:00:22] "GET /api/alumnos HTTP/1.1" 500 80
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ cat a[K[K[K[K[Ksed -i 's"[K|/login|/acceso|g[1P[1P[1P[1@0[C[1P[1P[1@ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C > access-copy-2.log
+[?2004l[?2004h> 
+[?2004l[?2004h> ^C[?2004l[?2004h[?2004l
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ grep -c " /[K[K /login :[K" access.log 
+[?2004l4
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ tail -f access/.[K[K/[K.log 
+[?2004l10.0.0.1 - - [17/Dec/2006:10:00:01] "GET /index.html HTTP/1.1" 200 512
+10.0.0.2 - - [17/Dec/2026:10:00:03] "GET /login HTTP/1.1" 200 230
+10.0.0.3 - - [17/Dec/2026:10:00:04] "POST  /login HTTP/1.1" 500 120
+10.0.0.1 - - [17/Dec/2026:10:00:07] "GET /api/cursos HTTP/1.1" 200 2048
+10.0.0.3 - - [17/Dec/2026:10:00:09] "POST /login HTTP/1.1" 500 120
+10.0.0.4 - - [17/Dec/2026:10:00:10] "GET /admin HTTP/1.1" 403 64
+10.0.0.3 - - [17/Dec/2026:10:00:12] "POST /login HTTP/1.1" 500 120
+10.0.0.2 - - [17/Dec/2026:10:00:15] "GET /api/cursos HTTP/1.1" 200 2048
+10.0.0.5 - - [17/Dec/2026:10:00:20] "GET /no-existe HTTP/1.1" 404 0
+10.0.0.1 - - [17/Dec/2026:10:00:22] "GET /api/alumnos HTTP/1.1" 500 80
+...
+^C
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/logs[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-19 19:09:52-03:00 [COMMAND_EXIT_CODE="130"]
