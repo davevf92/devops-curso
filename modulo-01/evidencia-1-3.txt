@@ -1,0 +1,227 @@
+Script started on 2026-12-20 12:41:05-03:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="135" LINES="35"]
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ tre [Ke -i[KI .
+[?2004l[01;34m.[0m
+├── README.md
+├── [01;34mmodulo-00[0m
+│   ├── README.md
+│   ├── [01;34mcierre[0m
+│   │   ├── caso-nube.md
+│   │   └── evidencia-cierre.txt
+│   └── evidencia-0-4.txt
+└── [01;34mmodulo-01[0m
+    ├── evidencia-1-1-lab.txt
+    ├── evidencia-1-1.txt
+    ├── evidencia-1-2.txt
+    └── evidencia-1-3.txt
+
+4 directories, 9 files
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ touch modulo-01/config-num.yml
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ touch modulo-01/config-num.yml[K[K[K[K[K[K[Klet.yml
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ le[Ks -l conf[K[K[K[Kmodulo-01/config-num.yml 
+[?2004l-rw-r--r-- 1 davevf92 davevf92 0 Dec 20 12:41 modulo-01/config-num.yml
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ chmod 640 modulo-01/config-num.yml 
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ chmod [K[K[K[K[K[Kls -l modulo-01/config-let.yml 
+[?2004l-rw-r--r-- 1 davevf92 davevf92 0 Dec 20 12:41 modulo-01/config-let.yml
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ chmod o-r modulo-01/config-let.yml 
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ ls -l modulo-01/config-let.yml 
+[?2004l-rw-r----- 1 davevf92 davevf92 0 Dec 20 12:41 modulo-01/config-let.yml
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ m[Kmkdir -p modulo-01/privada
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ chmod 600 modulo-01/privada/[K
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ cd modulo-01/pre[Kivada/[K
+[?2004lbash: cd: modulo-01/privada: Permission denied
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ ls -ld modulo-01/privada/
+[?2004ldrw------- 2 davevf92 davevf92 4096 Dec 20 12:43 [0m[01;34mmodulo-01/privada/[0m
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ cm[Khmod 700 modulo-01/privada/[K
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ ls -ld modulo-01/privada/[K
+[?2004ldrwx------ 2 davevf92 davevf92 4096 Dec 20 12:43 [0m[01;34mmodulo-01/privada[0m
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ cd modulo-01/privada/[K
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01/privada[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01/privada[00m$ tree -I . ~/lab-linux/
+[?2004l[01;34m/home/davevf92/lab-linux/[0m
+├── [01;34mlogs[0m
+│   ├── access-anonimo.log
+│   ├── access-copy.log
+│   ├── access.log
+│   ├── error.txt
+│   ├── errores-ls.txt
+│   ├── errores.log
+│   ├── ok.txt
+│   ├── resumen.txt
+│   └── salida.txt
+├── [01;34mproyecto[0m
+│   ├── [01;34mconfig[0m
+│   │   └── app.conf
+│   ├── [01;34mlogs[0m
+│   │   └── app-2026.log
+│   └── [01;34msrc[0m
+│       └── app.py
+└── [01;34mweb[0m
+    ├── [01;34mcss[0m
+    │   └── estilos.css
+    ├── [01;34mhtml[0m
+    │   └── index.html
+    └── [01;34mlogs[0m
+
+10 directories, 14 files
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01/privada[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01/privada[00m$ mkdir -p ~/lab-linux/permisos
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01/privada[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01/privada[00m$ mkdir -p ~/lab-linux/permisos[7Ptree -I . ~/lab-linux/
+[?2004l[01;34m/home/davevf92/lab-linux/[0m
+├── [01;34mlogs[0m
+│   ├── access-anonimo.log
+│   ├── access-copy.log
+│   ├── access.log
+│   ├── error.txt
+│   ├── errores-ls.txt
+│   ├── errores.log
+│   ├── ok.txt
+│   ├── resumen.txt
+│   └── salida.txt
+├── [01;34mpermisos[0m
+├── [01;34mproyecto[0m
+│   ├── [01;34mconfig[0m
+│   │   └── app.conf
+│   ├── [01;34mlogs[0m
+│   │   └── app-2026.log
+│   └── [01;34msrc[0m
+│       └── app.py
+└── [01;34mweb[0m
+    ├── [01;34mcss[0m
+    │   └── estilos.css
+    ├── [01;34mhtml[0m
+    │   └── index.html
+    └── [01;34mlogs[0m
+
+11 directories, 14 files
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01/privada[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01/privada[00m$ sudo touch ~/lab-linux/permisos/permisos.txt
+[?2004l[sudo: authenticate] Password: **  **************              
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01/privada[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01/privada[00m$ tree -I . ~/lab-linux/permisos/[K
+[?2004l[01;34m/home/davevf92/lab-linux/permisos[0m
+└── permisos.txt
+
+1 directory, 1 file
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01/privada[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01/privada[00m$ rv[K[Kecho ;[K'echo :H[K[K"Hola Mundo!"' > ~/lab-linux/permisos/permisos.txt 
+[?2004lbash: /home/davevf92/lab-linux/permisos/permisos.txt: Permission denied
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01/privada[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01/privada[00m$ sudo chown ${[K(whoami):![K$(whoami) ~/lab-linux/[e[K[Kpermisos/permisos.txt 
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01/privada[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01/privada[00m$ 1.  Crea con sudo un fichero en ~/lab-linux/permisos. Intenta editarlo con tu usuario, explica el fallo y arréglalo con chown.[K[K[K[K[K[K[K[K[K[A]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01/privada[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01/privada[00m$ [11Psudo chown $(whoami):$(whoami) ~/lab-linux/permisos/permisos.txt 
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[3Pecho 'echo "Hola Mundo!"' >[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01/privada[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01/privada[00m$ tree -I . ~/
+[?2004l[01;34m/home/davevf92/[0m
+├── [01;34mdevops-curso[0m
+│   ├── README.md
+│   ├── [01;34mmodulo-00[0m
+│   │   ├── README.md
+│   │   ├── [01;34mcierre[0m
+│   │   │   ├── caso-nube.md
+│   │   │   └── evidencia-cierre.txt
+│   │   └── evidencia-0-4.txt
+│   └── [01;34mmodulo-01[0m
+│       ├── config-let.yml
+│       ├── config-num.yml
+│       ├── evidencia-1-1-lab.txt
+│       ├── evidencia-1-1.txt
+│       ├── evidencia-1-2.txt
+│       ├── evidencia-1-3.txt
+│       └── [01;34mprivada[0m
+└── [01;34mlab-linux[0m
+    ├── [01;34mlogs[0m
+    │   ├── access-anonimo.log
+    │   ├── access-copy.log
+    │   ├── access.log
+    │   ├── error.txt
+    │   ├── errores-ls.txt
+    │   ├── errores.log
+    │   ├── ok.txt
+    │   ├── resumen.txt
+    │   └── salida.txt
+    ├── [01;34mpermisos[0m
+    │   └── permisos.txt
+    ├── [01;34mproyecto[0m
+    │   ├── [01;34mconfig[0m
+    │   │   └── app.conf
+    │   ├── [01;34mlogs[0m
+    │   │   └── app-2026.log
+    │   └── [01;34msrc[0m
+    │       └── app.py
+    └── [01;34mweb[0m
+        ├── [01;34mcss[0m
+        │   └── estilos.css
+        ├── [01;34mhtml[0m
+        │   └── index.html
+        └── [01;34mlogs[0m
+
+17 directories, 26 files
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01/privada[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01/privada[00m$ touch .env
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01/privada[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01/privada[00m$ touch .envree -I . ~/
+[?2004l[01;34m/home/davevf92/[0m
+├── [01;34mdevops-curso[0m
+│   ├── README.md
+│   ├── [01;34mmodulo-00[0m
+│   │   ├── README.md
+│   │   ├── [01;34mcierre[0m
+│   │   │   ├── caso-nube.md
+│   │   │   └── evidencia-cierre.txt
+│   │   └── evidencia-0-4.txt
+│   └── [01;34mmodulo-01[0m
+│       ├── config-let.yml
+│       ├── config-num.yml
+│       ├── evidencia-1-1-lab.txt
+│       ├── evidencia-1-1.txt
+│       ├── evidencia-1-2.txt
+│       ├── evidencia-1-3.txt
+│       └── [01;34mprivada[0m
+└── [01;34mlab-linux[0m
+    ├── [01;34mlogs[0m
+    │   ├── access-anonimo.log
+    │   ├── access-copy.log
+    │   ├── access.log
+    │   ├── error.txt
+    │   ├── errores-ls.txt
+    │   ├── errores.log
+    │   ├── ok.txt
+    │   ├── resumen.txt
+    │   └── salida.txt
+    ├── [01;34mpermisos[0m
+    │   └── permisos.txt
+    ├── [01;34mproyecto[0m
+    │   ├── [01;34mconfig[0m
+    │   │   └── app.conf
+    │   ├── [01;34mlogs[0m
+    │   │   └── app-2026.log
+    │   └── [01;34msrc[0m
+    │       └── app.py
+    └── [01;34mweb[0m
+        ├── [01;34mcss[0m
+        │   └── estilos.css
+        ├── [01;34mhtml[0m
+        │   └── index.html
+        └── [01;34mlogs[0m
+
+17 directories, 26 files
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01/privada[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01/privada[00m$ tree -a -I . ~/[K[K[K
+[?2004l[01;34m.[0m
+└── .env
+
+1 directory, 1 file
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01/privada[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01/privada[00m$ sudo -u alumno catr[K .env
+[?2004lcat: .env: Permission denied
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01/privada[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01/privada[00m$ ls -l .env
+[?2004l-rw-r--r-- 1 davevf92 davevf92 0 Dec 20 12:56 .env
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01/privada[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01/privada[00m$ ls -ld 
+[?2004ldrwx------ 2 davevf92 davevf92 4096 Dec 20 12:56 [0m[01;34m.[0m
+[?2004l/etc/passwd  [error opening dir]
+
+0 directories, 1 file
+[?2004h]0;davevf92@DESKTOP-EEI666K: /etc[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/etc[00m$ suso user [Kdel -r alumno
+[?2004lCommand 'suso' not found, did you mean:
+  command 'sumo' from deb sumo (1.25.0+dfsg1-1build2)
+  command 'sudo' from deb sudo (1.9.17p2-1ubuntu3)
+  command 'sudo' from deb sudo-rs (0.2.13-0ubuntu1)
+Try: sudo apt install <deb name>
+[?2004h]0;davevf92@DESKTOP-EEI666K: /etc[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/etc[00m$ sudo userdel -r alumno
+[?2004luserdel: alumno mail spool (/var/mail/alumno) not found
+[?2004h]0;davevf92@DESKTOP-EEI666K: /etc[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/etc[00m$ sudo groupdel devops
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: /etc[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/etc[00m$ id alumno
+[?2004lid: 'alumno': no such user
+[?2004h]0;davevf92@DESKTOP-EEI666K: /etc[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/etc[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-20 13:10:22-03:00 [COMMAND_EXIT_CODE="1"]
