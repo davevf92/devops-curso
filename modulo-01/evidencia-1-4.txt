@@ -1,0 +1,173 @@
+Script started on 2026-12-20 17:47:01-03:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="237" LINES="63"]
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ sleep 300 &
+[?2004l[1] 4163
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ sleep 400 &
+[?2004l[2] 4164
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ sleep 500 &
+[?2004l[3] 4165
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ jobs
+[?2004l[1]   Running                    sleep 300 &
+[2]-  Running                    sleep 400 &
+[3]+  Running                    sleep 500 &
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ pgrep -a sleep
+[?2004l4163 sleep 300
+4164 sleep 400
+4165 sleep 500
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ kill 4164
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ jobs
+[?2004l[1]   Running                    sleep 300 &
+[2]-  Terminated                 sleep 400
+[3]+  Running                    sleep 500 &
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ pgrea[Kp -a sleep
+[?2004l4163 sleep 300
+4165 sleep 500
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ sleep 600
+[?2004l^Z
+[4]+  Stopped                    sleep 600
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ jobs
+[?2004l[1]   Running                    sleep 300 &
+[3]-  Running                    sleep 500 &
+[4]+  Stopped                    sleep 600
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ bg $4
+[?2004l[4]+ sleep 600 &
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ jobs
+[?2004l[1]   Running                    sleep 300 &
+[3]-  Running                    sleep 500 &
+[4]+  Running                    sleep 600 &
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ fg $4
+[?2004lsleep 600
+^C
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ ps aux --sort=-%mem "[K|head[K[K[K[K head -4
+[?2004lUSER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root         255  0.0  0.8 123496 32744 ?        Ssl  12:13   0:00 /usr/bin/python3 /usr/share/unattended-upgrades/unattended-upgrade-shutdown --wait-for-signal
+root         170  0.0  0.7  44120 29836 ?        Ss   12:13   0:00 /usr/bin/python3 /usr/bin/networkd-dispatcher --run-startup-triggers
+root          63  0.0  0.5  50672 19840 ?        S<s  12:13   0:01 /usr/lib/systemd/systemd-journald
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ systemctl is-enabled nginx
+[?2004lenabled
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ sudo systemctl disable nginx
+[?2004l[sudo: authenticate] Password: **************              
+Synchronizing state of nginx.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install disable nginx
+Removed '/etc/systemd/system/multi-user.target.wants/nginx.service'.
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ systemctl is-enabled nginx
+[?2004ldisabled
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ sus[Kdo systemctl enable nginx
+[?2004lSynchronizing state of nginx.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install enable nginx
+Created symlink '/etc/systemd/system/multi-user.target.wants/nginx.service' → '/usr/lib/systemd/system/nginx.service'.
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ systemctl is-enabled nginx
+[?2004lenabled
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ sudo pythin[K[Kon3 -m g[Khttp.server 80
+[?2004lTraceback (most recent call last):
+  File [35m"<frozen runpy>"[0m, line [35m198[0m, in [35m_run_module_as_main[0m
+  File [35m"<frozen runpy>"[0m, line [35m88[0m, in [35m_run_code[0m
+  File [35m"/usr/lib/python3.14/http/server.py"[0m, line [35m1432[0m, in [35m<module>[0m
+    [31mtest[0m[1;31m([0m
+    [31m~~~~[0m[1;31m^[0m
+        [1;31mHandlerClass=handler_class,[0m
+        [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+    ...<6 lines>...
+        [1;31mtls_password=tls_key_password,[0m
+        [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+    [1;31m)[0m
+    [1;31m^[0m
+  File [35m"/usr/lib/python3.14/http/server.py"[0m, line [35m1348[0m, in [35mtest[0m
+    server = ServerClass(addr, HandlerClass)
+  File [35m"/usr/lib/python3.14/socketserver.py"[0m, line [35m457[0m, in [35m__init__[0m
+    [31mself.server_bind[0m[1;31m()[0m
+    [31m~~~~~~~~~~~~~~~~[0m[1;31m^^[0m
+  File [35m"/usr/lib/python3.14/http/server.py"[0m, line [35m1419[0m, in [35mserver_bind[0m
+    return [31msuper().server_bind[0m[1;31m()[0m
+           [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^[0m
+  File [35m"/usr/lib/python3.14/http/server.py"[0m, line [35m148[0m, in [35mserver_bind[0m
+    [31msocketserver.TCPServer.server_bind[0m[1;31m(self)[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+  File [35m"/usr/lib/python3.14/socketserver.py"[0m, line [35m478[0m, in [35mserver_bind[0m
+    [31mself.socket.bind[0m[1;31m(self.server_address)[0m
+    [31m~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^[0m
+[1;35mOSError[0m: [35m[Errno 98] Address already in use[0m
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ sudo ss -tulpn | grep :80
+[?2004ltcp   LISTEN 0      511          0.0.0.0[01;31m[K:80[m[K        0.0.0.0:*    users:(("nginx",pid=4119,fd=5),("nginx",pid=4118,fd=5),("nginx",pid=4117,fd=5),("nginx",pid=4116,fd=5),("nginx",pid=4115,fd=5))
+tcp   LISTEN 0      511             [::][01;31m[K:80[m[K           [::]:*    users:(("nginx",pid=4119,fd=6),("nginx",pid=4118,fd=6),("nginx",pid=4117,fd=6),("nginx",pid=4116,fd=6),("nginx",pid=4115,fd=6))
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ ni[Kginx -t
+[?2004l2026/12/20 17:51:45 [warn] 4446#4446: the "user" directive makes sense only if the master process runs with super-user privileges, ignored in /etc/nginx/nginx.conf:1
+nginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+2026/12/20 17:51:45 [emerg] 4446#4446: open() "/run/nginx.pid" failed (13: Permission denied)
+nginx: configuration file /etc/nginx/nginx.conf test failed
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ sudo nginx [K -t
+[?2004lnginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ sudo journalctl -u nginx --no-pager[1P[1P[1P[1P[1P
+[?2004lDec 20 16:16:30 DESKTOP-EEI666K systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 20 16:16:30 DESKTOP-EEI666K systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+Dec 20 16:17:58 DESKTOP-EEI666K systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+Dec 20 16:17:58 DESKTOP-EEI666K systemd[1]: nginx.service: Deactivated successfully.
+Dec 20 16:17:58 DESKTOP-EEI666K systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+Dec 20 16:18:27 DESKTOP-EEI666K systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 20 16:18:27 DESKTOP-EEI666K systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+Dec 20 16:22:23 DESKTOP-EEI666K systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+Dec 20 16:22:23 DESKTOP-EEI666K systemd[1]: nginx.service: Deactivated successfully.
+Dec 20 16:22:23 DESKTOP-EEI666K systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+Dec 20 16:22:23 DESKTOP-EEI666K systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 20 16:22:23 DESKTOP-EEI666K nginx[2233]: 2026/12/20 16:22:23 [emerg] 2233#2233: unexpected end of file, expecting ";" or "}" in /etc/nginx/nginx.conf:86
+Dec 20 16:22:23 DESKTOP-EEI666K nginx[2233]: nginx: configuration file /etc/nginx/nginx.conf test failed
+Dec 20 16:22:23 DESKTOP-EEI666K systemd[1]: [0;1;39m[0;1;31m[0;1;39mnginx.service: Control process exited, code=exited, status=1/FAILURE[0m
+Dec 20 16:22:23 DESKTOP-EEI666K systemd[1]: [0;1;38:5:185m[0;1;39m[0;1;38:5:185mnginx.service: Failed with result 'exit-code'.[0m
+Dec 20 16:22:23 DESKTOP-EEI666K systemd[1]: [0;1;31m[0;1;39m[0;1;31mFailed to start nginx.service - A high performance web server and a reverse proxy server.[0m
+Dec 20 16:24:04 DESKTOP-EEI666K systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 20 16:24:04 DESKTOP-EEI666K systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+Dec 20 17:26:24 DESKTOP-EEI666K systemd[1]: Reloading nginx.service - A high performance web server and a reverse proxy server...
+Dec 20 17:26:24 DESKTOP-EEI666K nginx[3295]: 2026/12/20 17:26:24 [notice] 3295#3295: signal process started
+Dec 20 17:26:24 DESKTOP-EEI666K systemd[1]: Reloaded nginx.service - A high performance web server and a reverse proxy server.
+Dec 20 17:27:39 DESKTOP-EEI666K systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+Dec 20 17:27:39 DESKTOP-EEI666K systemd[1]: nginx.service: Deactivated successfully.
+Dec 20 17:27:39 DESKTOP-EEI666K systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+Dec 20 17:46:02 DESKTOP-EEI666K systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 20 17:46:02 DESKTOP-EEI666K systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+[1]-  Done                       sleep 300
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ cp[K[Ksudo cp /etc/nginx/nginx.conf /etv[Kc/nginx/nginx.conf.bak[Kckup
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ sed[K[K[Ksudo sed -i 's/;//\[K' /etc/ni[Kginx/nginx.conf
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ ng[K[Ksudo nginx -t
+[?2004l2026/12/20 17:55:01 [emerg] 4476#4476: directive "user" is not terminated by ";" in /etc/nginx/nginx.conf:8
+nginx: configuration file /etc/nginx/nginx.conf test failed
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ journalctl -u nginx
+[?2004l[?1h=Dec 20 16:16:30 DESKTOP-EEI666K systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...[m
+Dec 20 16:16:30 DESKTOP-EEI666K systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.[m
+Dec 20 16:17:58 DESKTOP-EEI666K systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...[m
+Dec 20 16:17:58 DESKTOP-EEI666K systemd[1]: nginx.service: Deactivated successfully.[m
+Dec 20 16:17:58 DESKTOP-EEI666K systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.[m
+Dec 20 16:18:27 DESKTOP-EEI666K systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...[m
+Dec 20 16:18:27 DESKTOP-EEI666K systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.[m
+Dec 20 16:22:23 DESKTOP-EEI666K systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...[m
+Dec 20 16:22:23 DESKTOP-EEI666K systemd[1]: nginx.service: Deactivated successfully.[m
+Dec 20 16:22:23 DESKTOP-EEI666K systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.[m
+Dec 20 16:22:23 DESKTOP-EEI666K systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...[m
+Dec 20 16:22:23 DESKTOP-EEI666K nginx[2233]: 2026/12/20 16:22:23 [emerg] 2233#2233: unexpected end of file, expecting ";" or "}" in /etc/nginx/nginx.conf:86[m
+Dec 20 16:22:23 DESKTOP-EEI666K nginx[2233]: nginx: configuration file /etc/nginx/nginx.conf test failed[m
+Dec 20 16:22:23 DESKTOP-EEI666K systemd[1]: [0;1;39m[0;1;31m[0;1;39mnginx.service: Control process exited, code=exited, status=1/FAILURE[0m[m
+Dec 20 16:22:23 DESKTOP-EEI666K systemd[1]: [0;1;38:5:185m[0;1;39m[0;1;38:5:185mnginx.service: Failed with result 'exit-code'.[0m[m
+Dec 20 16:22:23 DESKTOP-EEI666K systemd[1]: [0;1;31m[0;1;39m[0;1;31mFailed to start nginx.service - A high performance web server and a reverse proxy server.[0m[m
+Dec 20 16:24:04 DESKTOP-EEI666K systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...[m
+Dec 20 16:24:04 DESKTOP-EEI666K systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.[m
+Dec 20 17:26:24 DESKTOP-EEI666K systemd[1]: Reloading nginx.service - A high performance web server and a reverse proxy server...[m
+Dec 20 17:26:24 DESKTOP-EEI666K nginx[3295]: 2026/12/20 17:26:24 [notice] 3295#3295: signal process started[m
+Dec 20 17:26:24 DESKTOP-EEI666K systemd[1]: Reloaded nginx.service - A high performance web server and a reverse proxy server.[m
+Dec 20 17:27:39 DESKTOP-EEI666K systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...[m
+Dec 20 17:27:39 DESKTOP-EEI666K systemd[1]: nginx.service: Deactivated successfully.[m
+Dec 20 17:27:39 DESKTOP-EEI666K systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.[m
+Dec 20 17:46:02 DESKTOP-EEI666K systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...[m
+Dec 20 17:46:02 DESKTOP-EEI666K systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.[m
+[K[?1l>[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ sudo cp /etc/nginx/nginx.conf.backup /etc/ng[3]+  Done                       sleep 500
+inx/[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K^C[?2004l[?2004h[?2004l
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ sudo cp /etc/gnutls/[K[K[K[K[K[K[Knginx/nf[Kginx.conf.backup /etc/nginx/nginx.conf
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ sudo nginx -t
+[?2004lnginx: the configuration file /etc/nginx/nginx.conf syntax is ok
+nginx: configuration file /etc/nginx/nginx.conf test is successful
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ sudo systemctl disable --now nginx
+[?2004lSynchronizing state of nginx.service with SysV service script with /usr/lib/systemd/systemd-sysv-install.
+Executing: /usr/lib/systemd/systemd-sysv-install disable nginx
+Removed '/etc/systemd/system/multi-user.target.wants/nginx.service'.
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-20 17:57:04-03:00 [COMMAND_EXIT_CODE="0"]
