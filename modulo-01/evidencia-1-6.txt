@@ -1,0 +1,146 @@
+Script started on 2026-12-22 23:08:59-03:00 [TERM="xterm-256color" TTY="/dev/pts/5" COLUMNS="58" LINES="28"]
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ REGION=ues[K[Ks-easst-2 [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K2
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ bash -c ''e'c'h'o' '"'"' [A]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[CE"'[A]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cl"'[1@ [1@h[1@i[1@j[1@o[1P[1P[1P[1P[1@p[1@r[1@o[1@c[1@e[1@s[1@o[1@ [1@h[1@i[1@j[1@o[1@ [1P[1@:[1@ [1@ [1@v[1@e[C[C[1@$[1@R[1@E[1@G[1@I[1@O[1@N
+[?2004lEl proceso hijo ve: 
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ exporty[K REGION
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ export REGIONbash -c 'echo "El proceso hijo ve: $REGION"'
+[?2004lEl proceso hijo ve: us-easst-2
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ echo ""$"H"O"M"E"
+[?2004l/home/davevf92
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ echo ''$'h'o'o'm'e'[1P'[1P'[1P'[1P'[1P'H'O'M'E'
+[?2004l$HOME
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ cat > ~/bin/info- entorno << ''E'O'F'
+[?2004l[?2004h> echo "Usuario :[K[K[K[K[K[K[K[K[K[K''[K[1P'[K "Usuario: ${}U}S}U}A}[1P}[1P}E}R}[C \n
+[?2004l[?2004h> Carpeta acual:[K[Kl: S{}P}W}D}[C \n
+[?2004l[?2004h> Region: ${}R}E}G}I}O}N}[C:}-}n}o} }d}e}f}i}n}i}d}a}[C"
+[?2004l[?2004h> EOF
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ bash -c [K[K[K[K[K[K[K[K~/bin/info0[K-en[K[K[K[K[K[K[K
+[?2004lbash: /home/davevf92/bin/: Is a directory
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso[00m$ cd ~/bin/
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/bin[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/bin[00m$ info
+info         infobrowser  infocmp      infotocap
+]0;davevf92@DESKTOP-EEI666K: ~/bin[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/bin[00m$ info[K[K[K[Ktree
+[?2004l[01;34m.[0m
+├── [01;32mhola-devops[0m
+└── info-entorno
+
+1 directory, 2 files
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/bin[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/bin[00m$ tree[K[K[K[Kcd in[K[K[K[K[Kinfo-entorno
+[?2004lbash: /home/davevf92/bin/info-entorno: Permission denied
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/bin[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/bin[00m$ cd /temp
+[?2004lbash: cd: /temp: No such file or directory
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/bin[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/bin[00m$ cd /tmp
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ ~/bin/info0[K-entorno
+[?2004lbash: /home/davevf92/bin/info-entorno: Permission denied
+[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ chmod[K[K[K[K[Ksudo chmod 700 ~/bin/info-e ntorno
+[?2004l[sudo: authenticate] Password: **************              
+[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ sudo chmod 700 ~/bin/info-entorno[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [9P~/bin/info-entorno
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004lUsuario: davevf92 \n
+Carpeta acual: S{PWD} \n
+Region: us-easst-2
+[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ info-entrorn[K[K[K[Korno
+[?2004lUsuario: davevf92 \n
+Carpeta acual: S{PWD} \n
+Region: us-easst-2
+[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ mv [K[K[Ksed -I 's/S{}P}W}D}[C/${}P}W}D}[C' ~/ bin/info-entorno
+[?2004lsed: invalid option -- 'I'
+Usage: sed [OPTION]... {script-only-if-no-other-script} [input-file]...
+
+  -n, --quiet, --silent
+                 suppress automatic printing of pattern space
+      --debug
+                 annotate program execution
+  -e script, --expression=script
+                 add the script to the commands to be executed
+  -f script-file, --file=script-file
+                 add the contents of script-file to the commands to be executed
+  --follow-symlinks
+                 follow symlinks when processing in place
+  -i[SUFFIX], --in-place[=SUFFIX]
+                 edit files in place (makes backup if SUFFIX supplied)
+  -l N, --line-length=N
+                 specify the desired line-wrap length for the `l' command
+  --posix
+                 disable all GNU extensions.
+  -E, -r, --regexp-extended
+                 use extended regular expressions in the script
+                 (for portability use POSIX -E).
+  -s, --separate
+                 consider files as separate rather than as a single,
+                 continuous long stream.
+      --sandbox
+                 operate in sandbox mode (disable e/r/w commands).
+  -u, --unbuffered
+                 load minimal amounts of data from the input files and flush
+                 the output buffers more often
+  -z, --null-data
+                 separate lines by NUL characters
+      --help     display this help and exit
+      --version  output version information and exit
+
+If no -e, --expression, -f, or --file option is given, then the first
+non-option argument is taken as the sed script to interpret.  All
+remaining arguments are names of input files; if no input files are
+specified, then the standard input is read.
+
+GNU sed home page: <https://www.gnu.org/software/sed/>.
+General help using GNU software: <https://www.gnu.org/gethelp/>.
+[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ sed -I 's/S{PWD}/${PWD}' ~/bin/info-entorno[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C 's/S{PWD}/${PWD}' ~/bi[1P[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C[Ci 's/S{PWD}/${PWD}' ~/b[1@i[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C/' ~/[1@b[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ sed -i 's/S{PWD}/${PWD}/' ~/bin/info-entorno[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C[CI 's/S{PWD}/${PWD}' ~/b[1P[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [15Pinfo-entorno
+[K[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004lUsuario: davevf92 \n
+Carpeta acual: /tmp \n
+Region: us-easst-2
+[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ tree -I[C[1@ [1@-[1@a[C[C[C . /.[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kcp ~/.bashc[Krc ~/.bashrc-copy -leacc[K[K[Kccion-6
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ cat >> ~/.bashrc << ''E'O'F'
+[?2004l[?2004h> alias bc [K=;[K'bash -c'
+[?2004l[?2004h> E[Kexport REGION=us-east-2
+[?2004l[?2004h> EOF
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ source ~/.bashrc
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ type bc
+[?2004lbc is aliased to `bash -c'
+[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ read -s TOKEN
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ export TOKEN
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ cat[K[K[Ktouch ~/devops-curso/modulo-01/script_token[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C~/devops-curso/modulo-0[1P[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C[C~/devops-curso/modulo-01[1P[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C~/devops-curso/modulo-01/[1P[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C~/devops-curso/modulo-01/s[1P[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C~/devops-curso/modulo-01/sc[1P[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C~/devops-curso/modulo-01/scr[1P[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ c~/devops-curso/modulo-01/sc[1@r[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [Ca~/devops-curso/modulo-01/s[1@c[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[Ct~/devops-curso/modulo-01/[1@s[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C ~/devops-curso/modulo-01[1@/[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C<~/devops-curso/modulo-0[1@1[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C[C<~/devops-curso/modulo-[1@0[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C[C[C ~/devops-curso/modulo[1@-[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C[C[C[C'~/devops-curso/modul[1@o[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C[C[C[C[CE~/devops-curso/modu[1@l[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C[C[C[C[C[CO~/devops-curso/mod[1@u[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C[C[C[C[C[C[CF~/devops-curso/mo[1@d[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C[C[C[C[C[C[C[C'~/devops-curso/m[1@o[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C[C[C[C[C[C[C[C[C ~/devops-curso/[1@m[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C>~/devops-curso[1@/[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C ~/devops-curs[1@o[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+
+[?2004l[?2004h> if [ -n "$TOKEN" ]; then
+[?2004l[?2004h> echo "El script recibio el toje[K[Kken"
+[?2004l[?2004h> else 
+[?2004l[?2004h> echo ""E"l" "s"c"r"i"p"t" "n"o" "r"e"c"i"b"i"o" "e"l" "t"o"k"e"n"[C
+[?2004l[?2004h> fi
+[?2004l[?2004h> EOF
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ cat ~/devops-curso/modulo-0 1/script_token 
+[?2004lif [ -n "$TOKEN" ]; then
+echo "El script recibio el token"
+else 
+echo "El script no recibio el token"
+fi
+[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ cp ~/[K[K[K[K[Kmv ~/devops-curso/modulo-01 /script_token ~/devops-curso//mop[Kdulo-01/script_token [K.sh
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ mv ~/devops-curso/modulo-01/script_token ~/devops-curso//modulo-01/script_token.sh[Acat ~/devops-curso/modulo-01/script_token [K[A]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ [C[C[C[C<< 'EOF' > ~/devops-curso/modulo-01/script_token
+if [ -n "$TOKEN" ]; then
+echo "El script recibio el token"
+else 
+echo "El script no recibio el token"
+fi
+EOF
+[A[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C~/devops-curso/modulo-01[10P/script_token 
+[K
+[K
+[K
+[K
+[K
+[K
+[K[A[A[A[A[A[A[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K.sh
+[?2004lif [ -n "$TOKEN" ]; then
+echo "El script recibio el token"
+else 
+echo "El script no recibio el token"
+fi
+[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ bash ~/devops-curso/modulo-01/script_token.sh 
+[?2004lEl script recibio el token
+[?2004h]0;davevf92@DESKTOP-EEI666K: /tmp[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m/tmp[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-23 00:00:08-03:00 [COMMAND_EXIT_CODE="0"]
