@@ -1,0 +1,1030 @@
+Script started on 2026-12-23 18:37:10-03:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="58" LINES="30"]
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$  [K[A[K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-E
+EI666K[00m:[01;34m~/lab-linux[00m
+$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[A[K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-
+EEI666K[00m:[01;34m~/lab-lin
+ux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[K[A[K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP
+-EEI666K[00m:[01;34m~/lab-l
+inux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[K[A[K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTO
+P-EEI666K[00m:[01;34m~/lab
+-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[K[A[K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKT
+OP-EEI666K[00m:[01;34m~/l
+ab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[K[A[K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESK
+TOP-EEI666K[00m:[01;34m~
+/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[K[A[K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DES
+KTOP-EEI666K[00m
+:[01;34m~/lab-linux[00m
+$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[A[K[A[K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DE
+SKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[K[A[K[A[K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@D
+ESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[K[A[K[A[K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@
+DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[A[K[A[K[A[K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92
+@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[K[A[K[A[K[A[K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf9
+2@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[K[A[K[A[K[A[K[A[K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf
+92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K[A[K[A[K[A[K[A[K[A[K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ d]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ f]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$  ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ -]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$  ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ /]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ 
+[?2004lFilesystem      Size  Used Avail Use% Mounted on
+/dev/sdd       1007G  3.2G  953G   1% /
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ free -h
+[?2004l               total        used        free      shared  buff/cache   available
+Mem:           3.8Gi       471Mi       3.2Gi       4.1Mi       256Mi       3.3Gi
+Swap:          1.0Gi          0B       1.0Gi
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ uptime
+[?2004l 18:47:15 up  2:04,  1 user,  load average: 0.00, 0.00, 0.00
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ nproc
+[?2004l4
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ sidp s[K[K[K[K[Kudo s[Kdu -sh /var//
+[?2004l[sudo: authenticate] Password: **************              
+433M	/var//
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ sudo du -sh /var//[K*
+[?2004l1.4M	/var/backups
+181M	/var/cache
+4.0K	/var/crash
+207M	/var/lib
+4.0K	/var/local
+0	/var/lock
+45M	/var/log
+4.0K	/var/mail
+4.0K	/var/opt
+0	/var/run
+4.0K	/var/snap
+16K	/var/spool
+28K	/var/tmp
+12K	/var/www
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ sudo du -sh /var/* | so rt -j[Kh
+[?2004l0	/var/lock
+0	/var/run
+4.0K	/var/crash
+4.0K	/var/local
+4.0K	/var/mail
+4.0K	/var/opt
+4.0K	/var/snap
+12K	/var/www
+16K	/var/spool
+28K	/var/tmp
+1.4M	/var/backups
+45M	/var/log
+181M	/var/cache
+207M	/var/lib
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ sudo du -sh /var/* | sort -h | tail -3
+[?2004l45M	/var/log
+181M	/var/cache
+207M	/var/lib
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ sudo du -sh /[K[K --max-depth =1 /var
+[?2004ldu: summarizing conflicts with --max-depth=1
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ sudo dy[Ku -h --max-depth= 1 /var
+[?2004l28K	/var/tmp
+12K	/var/www
+207M	/var/lib
+4.0K	/var/snap
+181M	/var/cache
+4.0K	/var/mail
+4.0K	/var/crash
+16K	/var/spool
+4.0K	/var/local
+4.0K	/var/opt
+1.4M	/var/backups
+45M	/var/log
+433M	/var
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ sudo du -h --max-depth=1 /var >[K2>/dev/null | sort -h
+[?2004l4.0K	/var/crash
+4.0K	/var/local
+4.0K	/var/mail
+4.0K	/var/opt
+4.0K	/var/snap
+12K	/var/www
+16K	/var/spool
+28K	/var/tmp
+1.4M	/var/backups
+45M	/var/log
+181M	/var/cache
+207M	/var/lib
+433M	/var
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ 1[Ksudo du -h --max-depth=1 /var 2>/dev/null | sort -hr
+[?2004l433M	/var
+207M	/var/lib
+181M	/var/cache
+45M	/var/log
+1.4M	/var/backups
+28K	/var/tmp
+16K	/var/spool
+12K	/var/www
+4.0K	/var/snap
+4.0K	/var/opt
+4.0K	/var/mail
+4.0K	/var/local
+4.0K	/var/crash
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ sudo du -h --max-depth=1 /var 2>/dev/null | sort -hr | head -n 3
+[?2004l433M	/var
+207M	/var/lib
+181M	/var/cache
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ du -h --max-depth=1 "$H OME"
+[?2004l1.3M	/home/davevf92/devops-curso
+80K	/home/davevf92/.cache
+546M	/home/davevf92/.vscode-server
+44K	/home/davevf92/.docker
+48K	/home/davevf92/.copilot
+136K	/home/davevf92/lab-linux
+12K	/home/davevf92/bin
+20K	/home/davevf92/.ssh
+44K	/home/davevf92/.config
+12K	/home/davevf92/.local
+548M	/home/davevf92
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ du -sh /home/davevf92/* [A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K*
+[?2004l12K	/home/davevf92/bin
+1.3M	/home/davevf92/devops-curso
+136K	/home/davevf92/lab-linux
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ du -sh /home/davevf92/*  | sort -h
+[?2004l12K	/home/davevf92/bin
+136K	/home/davevf92/lab-linux
+1.3M	/home/davevf92/devops-curso
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ du -sh /home/davevf92/* | sort -h | tail -3
+[?2004l12K	/home/davevf92/bin
+136K	/home/davevf92/lab-linux
+1.3M	/home/davevf92/devops-curso
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ s]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ u]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ do]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ 
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ sudo grep -i du[K[Ksudo /var/lo g/auth.log
+[?2004l2026-12-20T12:03:04.416576-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T12:03:04.428590-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/mkdir -p /home/davevf92/lab-linux/permisos
+2026-12-20T12:03:04.428820-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T12:49:21.251125-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T12:49:21.261380-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso/modulo-01/privada ; USER=root ; COMMAND=/usr/bin/touch /home/davevf92/lab-linux/permisos/permisos.txt
+2026-12-20T12:49:21.261723-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T12:54:02.943657-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T12:54:02.944308-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso/modulo-01/privada ; USER=root ; COMMAND=/usr/bin/chown davevf92:davevf92 /home/davevf92/lab-linux/permisos/permisos.txt
+2026-12-20T12:54:02.952467-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T12:57:37.430236-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user alumno(uid=1001) by (uid=1000)
+2026-12-20T12:57:37.433414-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso/modulo-01/privada ; USER=alumno ; COMMAND=/usr/bin/cat .env
+2026-12-20T12:57:37.438899-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user alumno
+2026-12-20T13:09:41.876112-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T13:09:41.882711-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/etc ; USER=root ; COMMAND=/usr/sbin/userdel -r alumno
+2026-12-20T13:09:41.986234-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T13:10:09.795837-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T13:10:09.796360-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/etc ; USER=root ; COMMAND=/usr/sbin/groupdel devops
+2026-12-20T13:10:09.827955-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T16:16:07.499730-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T16:16:07.509696-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-20T16:16:24.344822-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T16:16:24.359218-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T16:16:24.360696-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/apt install -y nginx
+2026-12-20T16:16:33.231057-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T16:17:40.546136-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T16:17:40.546563-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+2026-12-20T16:17:40.582287-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T16:17:58.648166-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T16:17:58.648752-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl stop nginx
+2026-12-20T16:17:58.708660-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T16:18:26.991867-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T16:18:26.998328-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl start nginx
+2026-12-20T16:18:27.062056-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T16:19:54.448512-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T16:19:54.449132-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.bak
+2026-12-20T16:19:54.472247-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T16:20:58.659462-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T16:20:58.666089-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/tree -a /etc/nginx/nginx.conf
+2026-12-20T16:20:58.669511-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T16:21:12.427309-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T16:21:12.435977-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/tee -a /etc/nginx/nginx.conf
+2026-12-20T16:21:12.442803-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T16:21:25.224653-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T16:21:25.225653-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/sbin/nginx -t
+2026-12-20T16:21:25.271602-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T16:22:23.889863-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T16:22:23.890345-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+2026-12-20T16:22:23.996517-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T16:23:46.024736-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T16:23:46.026247-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/cp /etc/nginx/nginx.conf.bak /etc/nginx/nginx.conf
+2026-12-20T16:23:46.036346-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T16:24:04.505246-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T16:24:04.505527-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/sbin/nginx -t
+2026-12-20T16:24:04.521038-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T16:24:04.533241-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T16:24:04.533395-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+2026-12-20T16:24:04.595723-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T16:42:22.953673-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T16:42:22.965009-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl disable nginx
+2026-12-20T16:42:24.388451-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T16:42:47.543460-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T16:42:47.550121-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl enable nginx
+2026-12-20T16:42:48.746847-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T16:43:51.390762-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T16:43:51.397836-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/python3 -m http.server 80
+2026-12-20T16:43:51.686992-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:06:17.740135-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:06:17.745764-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl disable nginx
+2026-12-20T17:06:19.283641-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:06:57.067814-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:06:57.075874-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl enable nginx
+2026-12-20T17:06:58.327143-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:07:33.123408-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:07:33.124030-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/python3 -m http.server 80
+2026-12-20T17:07:33.362703-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:10:30.113980-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:10:30.124877-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+2026-12-20T17:10:30.172397-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:10:48.013345-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:10:48.013830-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+2026-12-20T17:10:48.026222-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:17:13.793515-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:17:13.802432-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.respaldo
+2026-12-20T17:17:13.804628-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:19:15.066653-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:19:15.068027-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/sed -i s/;// /etc/nginx/nginx.conf
+2026-12-20T17:19:15.074412-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:20:16.353455-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:20:16.359777-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/sbin/nginx -t
+2026-12-20T17:20:16.361091-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:25:46.393188-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:25:46.404449-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/cp /etc/nginx/nginx.conf.respaldo /etc/nginx/nginx.conf
+2026-12-20T17:25:46.404650-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:25:51.330829-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:25:51.331265-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/sbin/nginx -t
+2026-12-20T17:25:51.359380-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:26:24.261070-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:26:24.261622-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+2026-12-20T17:26:24.316866-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:26:51.612894-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:26:51.613474-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/cp /etc/nginx/nginx.conf.bak /etc/nginx/nginx.conf
+2026-12-20T17:26:51.624266-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:26:59.875058-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:26:59.875694-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/sbin/nginx -t
+2026-12-20T17:26:59.890019-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:27:38.243249-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:27:38.244806-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl disable --now nginx
+2026-12-20T17:27:39.893075-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:37:56.512327-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:37:56.524081-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/systemctl enable nginx
+2026-12-20T17:37:57.934564-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:38:43.426931-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:38:43.433746-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/systemctl disable nginx
+2026-12-20T17:38:44.670867-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:39:06.776950-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:39:06.790432-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/systemctl enable nginx
+2026-12-20T17:39:08.002685-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:39:36.913463-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:39:36.920100-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/python3 -m http.server 80
+2026-12-20T17:40:08.307401-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:41:22.968943-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:41:22.969560-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+2026-12-20T17:41:23.071811-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:41:28.989065-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:41:28.989483-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+2026-12-20T17:41:29.001702-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:41:53.540971-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:41:53.543101-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/sbin/nginx -t
+2026-12-20T17:41:53.583172-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:42:17.884221-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:42:17.890075-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+2026-12-20T17:42:17.894898-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:43:51.109913-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:43:51.110525-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+2026-12-20T17:43:51.120679-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:46:02.357178-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:46:02.381177-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/systemctl start nginx
+2026-12-20T17:46:02.486406-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:46:24.734398-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:46:24.740398-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+2026-12-20T17:46:24.747440-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:50:03.099334-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:50:03.099751-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/systemctl disable nginx
+2026-12-20T17:50:04.751757-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:50:25.408823-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:50:25.409199-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/systemctl enable nginx
+2026-12-20T17:50:26.632845-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:50:56.049168-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:50:56.049758-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/python3 -m http.server 80
+2026-12-20T17:50:56.578812-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:51:18.385671-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:51:18.394000-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+2026-12-20T17:51:18.397093-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:52:02.113248-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:52:02.113834-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/sbin/nginx -t
+2026-12-20T17:52:02.123759-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:53:54.032591-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:53:54.033832-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.backup
+2026-12-20T17:53:54.043628-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:54:45.458172-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:54:45.458646-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/sed -i s/;// /etc/nginx/nginx.conf
+2026-12-20T17:54:45.468532-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:55:01.257444-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:55:01.257766-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/sbin/nginx -t
+2026-12-20T17:55:01.278035-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:56:28.265216-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:56:28.284657-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/cp /etc/nginx/nginx.conf.backup /etc/nginx/nginx.conf
+2026-12-20T17:56:28.284921-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:56:38.938832-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:56:38.939266-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/sbin/nginx -t
+2026-12-20T17:56:38.962904-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T17:57:00.696922-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T17:57:00.697389-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/systemctl disable --now nginx
+2026-12-20T17:57:02.215091-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T18:19:31.983666-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T18:19:31.997135-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+2026-12-20T18:19:32.009577-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T18:20:04.532860-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T18:20:04.533395-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/systemctl start nginx
+2026-12-20T18:20:04.610802-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T18:20:49.461150-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T18:20:49.467286-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/systemctl stop nginx
+2026-12-20T18:20:49.520034-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T23:23:02.766282-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T23:23:02.776208-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/leccion-1-5 ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-20T23:23:10.339083-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T23:25:17.066815-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T23:25:17.071227-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/leccion-1-5 ; USER=root ; COMMAND=/usr/bin/apt install -y jq tree htop
+2026-12-20T23:25:23.634775-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T23:28:44.081604-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T23:28:44.094064-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/leccion-1-5 ; USER=root ; COMMAND=/usr/bin/apt remove -y tree
+2026-12-20T23:28:48.328054-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T23:29:44.162798-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T23:29:44.168811-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/leccion-1-5 ; USER=root ; COMMAND=/usr/bin/apt autoremove -y
+2026-12-20T23:29:46.050964-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-20T23:59:29.334455-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-20T23:59:29.349341-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/apt install tree
+2026-12-20T23:59:38.878404-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-21T00:00:39.763382-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-21T00:00:39.827515-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/apt update
+2026-12-21T00:00:48.537458-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-22T17:27:48.696063-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-22T17:27:48.705596-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/6 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/apt install tree
+2026-12-22T17:27:50.713403-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-22T17:29:30.040577-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-22T17:29:30.040917-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/apt install dpkg
+2026-12-22T17:29:31.172566-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-22T18:39:31.122531-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-22T18:39:31.141821-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/leccion-1-5 ; USER=root ; COMMAND=/usr/bin/apt unistall tree
+2026-12-22T18:39:31.232590-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-22T18:39:50.092500-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-22T18:39:50.093514-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/leccion-1-5 ; USER=root ; COMMAND=/usr/bin/apt install tree
+2026-12-22T18:39:51.910364-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-22T18:40:10.044674-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-22T18:40:10.045772-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/6 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/apt install tree
+2026-12-22T18:40:11.172048-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-22T18:47:55.358885-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-22T18:47:55.367977-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/6 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/apt purge htop
+2026-12-22T18:48:14.167929-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-22T23:22:13.852404-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-22T23:22:13.919426-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/6 ; PWD=/tmp ; USER=root ; COMMAND=/usr/bin/chmod 700 /home/davevf92/bin/info-entorno
+2026-12-22T23:22:13.927228-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T17:32:42.339787-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T17:32:42.359257-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -h --max-depth=1 /var
+2026-12-23T17:32:42.633319-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T17:34:30.492739-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T17:34:30.497607-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /var/log/README /var/log/alternatives.log /var/log/apt /var/log/auth.log /var/log/auth.log.1 /var/log/bootstrap.log /var/log/btmp /var/log/chrony /var/log/dist-upgrade /var/log/dmesg /var/log/dmesg.0 /var/log/dmesg.1.gz /var/log/dmesg.2.gz /var/log/dmesg.3.gz /var/log/dmesg.4.gz /var/log/dpkg.log /var/log/fontconfig.log /var/log/journal /var/log/kern.log /var/log/kern.log.1 /var/log/landscape /var/log/lastlog /var/log/nginx /var/log/private /var/log/syslog /var/log/syslog.1 /var/log/ubuntu-advantage-apt-hook.log /var/log/ubuntu-advantage.log /var/log/unattended-upgrades /var/log/wtmp
+2026-12-23T17:34:30.502940-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T17:37:33.292848-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T17:37:33.297659-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/tail -n 20 /var/log/syslog
+2026-12-23T17:37:33.302805-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T17:38:34.403922-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T17:38:34.406031-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/systemctl start nginx
+2026-12-23T17:38:34.555493-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T17:38:56.691479-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T17:38:56.693321-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/tail -f /var/log/nginx//access.log
+2026-12-23T17:40:03.005408-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T17:43:52.292609-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T17:43:52.296792-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux/disco ; USER=root ; COMMAND=/usr/bin/systemctl stop nginx
+2026-12-23T17:43:52.358013-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T18:55:05.094048-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T18:55:05.102692-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /tmp
+2026-12-23T18:55:05.103793-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T18:55:13.094871-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T18:55:13.096855-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /tmp/
+2026-12-23T18:55:13.106505-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T18:57:02.775652-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T18:57:02.782358-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /var
+2026-12-23T18:57:02.849635-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T18:57:09.680314-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T18:57:09.686532-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /var/
+2026-12-23T18:57:09.713475-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T19:00:48.263289-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T19:00:48.268205-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /var/backups /var/cache /var/crash /var/lib /var/local /var/lock /var/log /var/mail /var/opt /var/run /var/snap /var/spool /var/tmp /var/www
+2026-12-23T19:00:48.299739-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T19:01:47.497391-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T19:01:47.498790-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /var//
+2026-12-23T19:01:47.532991-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T19:01:58.226515-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T19:01:58.226941-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /var/backups /var/cache /var/crash /var/lib /var/local /var/lock /var/log /var/mail /var/opt /var/run /var/snap /var/spool /var/tmp /var/www
+2026-12-23T19:01:58.278233-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T19:02:18.943086-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T19:02:18.944043-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /var/backups /var/cache /var/crash /var/lib /var/local /var/lock /var/log /var/mail /var/opt /var/run /var/snap /var/spool /var/tmp /var/www
+2026-12-23T19:02:18.978099-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T19:03:56.212433-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T19:03:56.218426-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /var/backups /var/cache /var/crash /var/lib /var/local /var/lock /var/log /var/mail /var/opt /var/run /var/snap /var/spool /var/tmp /var/www
+2026-12-23T19:03:56.246742-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T19:04:42.896162-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T19:04:42.902592-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh home
+2026-12-23T19:04:42.904327-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T19:04:47.142926-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T19:04:47.145478-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh HOME
+2026-12-23T19:04:47.151352-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T19:04:54.652901-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T19:04:54.655683-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /home
+2026-12-23T19:04:55.221587-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T19:04:59.706368-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T19:04:59.712966-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /home/davevf92
+2026-12-23T19:04:59.778891-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T19:05:16.951831-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T19:05:16.958127-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /home/davevf92
+2026-12-23T19:05:17.019950-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T19:06:51.068058-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T19:06:51.069750-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh --max-depth=1 /var
+2026-12-23T19:06:51.078375-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T19:07:28.171800-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T19:07:28.173185-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -h --max-depth=1 /var
+2026-12-23T19:07:28.210593-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T19:08:22.475276-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T19:08:22.476349-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -h --max-depth=1 /var
+2026-12-23T19:08:22.508357-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T19:08:29.922086-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T19:08:29.922558-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -h --max-depth=1 /var
+2026-12-23T19:08:29.959544-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T19:08:45.046059-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T19:08:45.047686-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -h --max-depth=1 /var
+2026-12-23T19:08:45.080387-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session closed for user root
+2026-12-23T19:18:08.268297-03:00 DESKTOP-EEI666K sudo: pam_unix(sudo:session): session opened for user root(uid=0) by (uid=1000)
+2026-12-23T19:18:08.277816-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/grep -i sudo /var/log/auth.log
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ sudo grep -i sudo /var/log/auth.log | grep -i CO[K[Kcommand
+[?2004l2026-12-20T12:03:04.428590-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/mkdir -p /home/davevf92/lab-linux/permisos
+2026-12-20T12:49:21.261380-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso/modulo-01/privada ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/touch /home/davevf92/lab-linux/permisos/permisos.txt
+2026-12-20T12:54:02.944308-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso/modulo-01/privada ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/chown davevf92:davevf92 /home/davevf92/lab-linux/permisos/permisos.txt
+2026-12-20T12:57:37.433414-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso/modulo-01/privada ; USER=alumno ; [01;31m[KCOMMAND[m[K=/usr/bin/cat .env
+2026-12-20T13:09:41.882711-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/etc ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/sbin/userdel -r alumno
+2026-12-20T13:10:09.796360-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/etc ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/sbin/groupdel devops
+2026-12-20T16:16:07.509696-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/apt update
+2026-12-20T16:16:24.360696-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/apt install -y nginx
+2026-12-20T16:17:40.546563-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/ss -tulpn
+2026-12-20T16:17:58.648752-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl stop nginx
+2026-12-20T16:18:26.998328-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl start nginx
+2026-12-20T16:19:54.449132-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.bak
+2026-12-20T16:20:58.666089-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/tree -a /etc/nginx/nginx.conf
+2026-12-20T16:21:12.435977-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/tee -a /etc/nginx/nginx.conf
+2026-12-20T16:21:25.225653-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/sbin/nginx -t
+2026-12-20T16:22:23.890345-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl restart nginx
+2026-12-20T16:23:46.026247-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/cp /etc/nginx/nginx.conf.bak /etc/nginx/nginx.conf
+2026-12-20T16:24:04.505527-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/sbin/nginx -t
+2026-12-20T16:24:04.533395-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl restart nginx
+2026-12-20T16:42:22.965009-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl disable nginx
+2026-12-20T16:42:47.550121-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl enable nginx
+2026-12-20T16:43:51.397836-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/python3 -m http.server 80
+2026-12-20T17:06:17.745764-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl disable nginx
+2026-12-20T17:06:57.075874-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl enable nginx
+2026-12-20T17:07:33.124030-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/python3 -m http.server 80
+2026-12-20T17:10:30.124877-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/ss -tulpn
+2026-12-20T17:10:48.013830-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/ss -tulpn
+2026-12-20T17:17:13.802432-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.respaldo
+2026-12-20T17:19:15.068027-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/sed -i s/;// /etc/nginx/nginx.conf
+2026-12-20T17:20:16.359777-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/sbin/nginx -t
+2026-12-20T17:25:46.404449-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/cp /etc/nginx/nginx.conf.respaldo /etc/nginx/nginx.conf
+2026-12-20T17:25:51.331265-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/sbin/nginx -t
+2026-12-20T17:26:24.261622-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl reload nginx
+2026-12-20T17:26:51.613474-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/cp /etc/nginx/nginx.conf.bak /etc/nginx/nginx.conf
+2026-12-20T17:26:59.875694-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/sbin/nginx -t
+2026-12-20T17:27:38.244806-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl disable --now nginx
+2026-12-20T17:37:56.524081-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl enable nginx
+2026-12-20T17:38:43.433746-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl disable nginx
+2026-12-20T17:39:06.790432-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl enable nginx
+2026-12-20T17:39:36.920100-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/python3 -m http.server 80
+2026-12-20T17:41:22.969560-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/ss -tulpn
+2026-12-20T17:41:28.989483-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/ss -tulpn
+2026-12-20T17:41:53.543101-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/sbin/nginx -t
+2026-12-20T17:42:17.890075-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/ss -tulpn
+2026-12-20T17:43:51.110525-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/ss -tulpn
+2026-12-20T17:46:02.381177-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl start nginx
+2026-12-20T17:46:24.740398-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/ss -tulpn
+2026-12-20T17:50:03.099751-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl disable nginx
+2026-12-20T17:50:25.409199-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl enable nginx
+2026-12-20T17:50:56.049758-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/python3 -m http.server 80
+2026-12-20T17:51:18.394000-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/ss -tulpn
+2026-12-20T17:52:02.113834-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/sbin/nginx -t
+2026-12-20T17:53:54.033832-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.backup
+2026-12-20T17:54:45.458646-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/sed -i s/;// /etc/nginx/nginx.conf
+2026-12-20T17:55:01.257766-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/sbin/nginx -t
+2026-12-20T17:56:28.284657-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/cp /etc/nginx/nginx.conf.backup /etc/nginx/nginx.conf
+2026-12-20T17:56:38.939266-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/sbin/nginx -t
+2026-12-20T17:57:00.697389-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl disable --now nginx
+2026-12-20T18:19:31.997135-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl status nginx
+2026-12-20T18:20:04.533395-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl start nginx
+2026-12-20T18:20:49.467286-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl stop nginx
+2026-12-20T23:23:02.776208-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/leccion-1-5 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/apt update
+2026-12-20T23:25:17.071227-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/leccion-1-5 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/apt install -y jq tree htop
+2026-12-20T23:28:44.094064-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/leccion-1-5 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/apt remove -y tree
+2026-12-20T23:29:44.168811-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/leccion-1-5 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/apt autoremove -y
+2026-12-20T23:59:29.349341-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/apt install tree
+2026-12-21T00:00:39.827515-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/apt update
+2026-12-22T17:27:48.705596-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/6 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/apt install tree
+2026-12-22T17:29:30.040917-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/apt install dpkg
+2026-12-22T18:39:31.141821-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/leccion-1-5 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/apt unistall tree
+2026-12-22T18:39:50.093514-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/leccion-1-5 ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/apt install tree
+2026-12-22T18:40:10.045772-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/6 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/apt install tree
+2026-12-22T18:47:55.367977-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/6 ; PWD=/home/davevf92/devops-curso ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/apt purge htop
+2026-12-22T23:22:13.919426-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/6 ; PWD=/tmp ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/chmod 700 /home/davevf92/bin/info-entorno
+2026-12-23T17:32:42.359257-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -h --max-depth=1 /var
+2026-12-23T17:34:30.497607-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -sh /var/log/README /var/log/alternatives.log /var/log/apt /var/log/auth.log /var/log/auth.log.1 /var/log/bootstrap.log /var/log/btmp /var/log/chrony /var/log/dist-upgrade /var/log/dmesg /var/log/dmesg.0 /var/log/dmesg.1.gz /var/log/dmesg.2.gz /var/log/dmesg.3.gz /var/log/dmesg.4.gz /var/log/dpkg.log /var/log/fontconfig.log /var/log/journal /var/log/kern.log /var/log/kern.log.1 /var/log/landscape /var/log/lastlog /var/log/nginx /var/log/private /var/log/syslog /var/log/syslog.1 /var/log/ubuntu-advantage-apt-hook.log /var/log/ubuntu-advantage.log /var/log/unattended-upgrades /var/log/wtmp
+2026-12-23T17:37:33.297659-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/tail -n 20 /var/log/syslog
+2026-12-23T17:38:34.406031-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl start nginx
+2026-12-23T17:38:56.693321-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/tail -f /var/log/nginx//access.log
+2026-12-23T17:43:52.296792-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux/disco ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/systemctl stop nginx
+2026-12-23T18:55:05.102692-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -sh /tmp
+2026-12-23T18:55:13.096855-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -sh /tmp/
+2026-12-23T18:57:02.782358-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -sh /var
+2026-12-23T18:57:09.686532-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -sh /var/
+2026-12-23T19:00:48.268205-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -sh /var/backups /var/cache /var/crash /var/lib /var/local /var/lock /var/log /var/mail /var/opt /var/run /var/snap /var/spool /var/tmp /var/www
+2026-12-23T19:01:47.498790-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -sh /var//
+2026-12-23T19:01:58.226941-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -sh /var/backups /var/cache /var/crash /var/lib /var/local /var/lock /var/log /var/mail /var/opt /var/run /var/snap /var/spool /var/tmp /var/www
+2026-12-23T19:02:18.944043-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -sh /var/backups /var/cache /var/crash /var/lib /var/local /var/lock /var/log /var/mail /var/opt /var/run /var/snap /var/spool /var/tmp /var/www
+2026-12-23T19:03:56.218426-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -sh /var/backups /var/cache /var/crash /var/lib /var/local /var/lock /var/log /var/mail /var/opt /var/run /var/snap /var/spool /var/tmp /var/www
+2026-12-23T19:04:42.902592-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -sh home
+2026-12-23T19:04:47.145478-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -sh HOME
+2026-12-23T19:04:54.655683-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -sh /home
+2026-12-23T19:04:59.712966-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -sh /home/davevf92
+2026-12-23T19:05:16.958127-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -sh /home/davevf92
+2026-12-23T19:06:51.069750-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -sh --max-depth=1 /var
+2026-12-23T19:07:28.173185-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -h --max-depth=1 /var
+2026-12-23T19:08:22.476349-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -h --max-depth=1 /var
+2026-12-23T19:08:29.922558-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -h --max-depth=1 /var
+2026-12-23T19:08:45.047686-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/du -h --max-depth=1 /var
+2026-12-23T19:18:08.277816-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/grep -i sudo /var/log/auth.log
+2026-12-23T19:19:18.538989-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; [01;31m[KCOMMAND[m[K=/usr/bin/grep -i sudo /var/log/auth.log
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ sudo grep -i sudo /var/log/auth.log | grep -i command | tail -10
+[?2004l2026-12-23T19:04:59.712966-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /home/davevf92
+2026-12-23T19:05:16.958127-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /home/davevf92
+2026-12-23T19:06:51.069750-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh --max-depth=1 /var
+2026-12-23T19:07:28.173185-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -h --max-depth=1 /var
+2026-12-23T19:08:22.476349-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -h --max-depth=1 /var
+2026-12-23T19:08:29.922558-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -h --max-depth=1 /var
+2026-12-23T19:08:45.047686-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -h --max-depth=1 /var
+2026-12-23T19:18:08.277816-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/grep -i sudo /var/log/auth.log
+2026-12-23T19:19:18.538989-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/grep -i sudo /var/log/auth.log
+2026-12-23T19:19:39.316941-03:00 DESKTOP-EEI666K sudo: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/grep -i sudo /var/log/auth.log
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ jpurnal[K[K[K[K[K[Kournalctl | gree[Kp -i sudo[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ journalctl | grep -i sudo[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ journalctl | grep -i sudo[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ journalctl | grep -i sudo[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ journalctl | grep -i sudo[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ journalctl | grep -i sudo[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ journalctl | grep -i sudo[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ journalctl | grep -i sudo[A]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C
+[K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ journalctl | grep -i sudo[A]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C
+[K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ journalctl | grep -i sudo[A]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C
+[K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ journalctl | grep -i sudo[A]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C
+[K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ journalctl | grep -i sudo
+[?2004lDec 14 18:33:58 DESKTOP-EEI666K usermod[505]: add 'davevf92' to group '[01;31m[Ksudo[m[K'
+Dec 14 18:33:58 DESKTOP-EEI666K usermod[505]: add 'davevf92' to shadow group '[01;31m[Ksudo[m[K'
+Dec 14 22:14:28 DESKTOP-EEI666K [01;31m[Ksudo[m[K[475]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 14 22:14:28 DESKTOP-EEI666K [01;31m[Ksudo[m[K[475]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 14 22:14:45 DESKTOP-EEI666K [01;31m[Ksudo[m[K[475]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 14 22:15:21 DESKTOP-EEI666K [01;31m[Ksudo[m[K[641]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 14 22:15:21 DESKTOP-EEI666K [01;31m[Ksudo[m[K[641]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 14 22:15:27 DESKTOP-EEI666K [01;31m[Ksudo[m[K[641]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 14 22:17:24 DESKTOP-EEI666K [01;31m[Ksudo[m[K[731]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 14 22:17:24 DESKTOP-EEI666K [01;31m[Ksudo[m[K[731]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 14 22:17:30 DESKTOP-EEI666K [01;31m[Ksudo[m[K[731]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 14 22:17:30 DESKTOP-EEI666K [01;31m[Ksudo[m[K[802]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 14 22:17:30 DESKTOP-EEI666K [01;31m[Ksudo[m[K[802]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/apt upgrade -y
+Dec 14 22:19:57 DESKTOP-EEI666K [01;31m[Ksudo[m[K[802]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 14 22:20:48 DESKTOP-EEI666K [01;31m[Ksudo[m[K[11017]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 14 22:20:48 DESKTOP-EEI666K [01;31m[Ksudo[m[K[11017]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/apt install -y git curl wget unzip jq tree
+Dec 14 22:20:59 DESKTOP-EEI666K [01;31m[Ksudo[m[K[11017]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 15 18:54:40 DESKTOP-EEI666K [01;31m[Ksudo[m[K[842]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 15 18:54:40 DESKTOP-EEI666K [01;31m[Ksudo[m[K[842]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/home/davevf92/aws/install
+Dec 15 18:54:42 DESKTOP-EEI666K [01;31m[Ksudo[m[K[842]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 15 18:56:13 DESKTOP-EEI666K [01;31m[Ksudo[m[K[909]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 15 18:56:13 DESKTOP-EEI666K [01;31m[Ksudo[m[K[909]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/bash
+Dec 15 18:56:14 DESKTOP-EEI666K [01;31m[Ksudo[m[K[909]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 15 18:58:48 DESKTOP-EEI666K [01;31m[Ksudo[m[K[930]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 15 18:58:48 DESKTOP-EEI666K [01;31m[Ksudo[m[K[930]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/bash
+Dec 15 18:59:33 DESKTOP-EEI666K [01;31m[Ksudo[m[K[930]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 16 19:42:56 DESKTOP-EEI666K [01;31m[Ksudo[m[K[720]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 16 19:42:56 DESKTOP-EEI666K [01;31m[Ksudo[m[K[720]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/apt install lsb-release
+Dec 16 19:42:57 DESKTOP-EEI666K [01;31m[Ksudo[m[K[720]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 19 12:51:19 DESKTOP-EEI666K [01;31m[Ksudo[m[K[880]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 19 12:51:19 DESKTOP-EEI666K [01;31m[Ksudo[m[K[880]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/lab-linux/web/css ; USER=root ; COMMAND=/usr/bin/find /etc -name hosts
+Dec 19 12:51:19 DESKTOP-EEI666K [01;31m[Ksudo[m[K[880]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 19 19:57:33 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2205]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 19 19:57:33 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2205]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/permisos ; USER=root ; COMMAND=/usr/sbin/groupadd devops
+Dec 19 19:57:33 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2205]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 19 19:57:55 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2216]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 19 19:57:55 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2216]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/permisos ; USER=root ; COMMAND=/usr/sbin/useradd -m -s /bin/bash alumno
+Dec 19 19:57:55 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2216]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 19 19:58:12 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2227]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 19 19:58:12 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2227]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/permisos ; USER=root ; COMMAND=/usr/sbin/usermod -aG devops alumno
+Dec 19 19:58:12 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2227]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 19 19:59:29 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2242]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user alumno(uid=1001) by (uid=1000)
+Dec 19 19:59:29 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2242]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user alumno
+Dec 19 20:00:02 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2247]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user alumno(uid=1001) by (uid=1000)
+Dec 19 20:00:02 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2247]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/permisos ; USER=alumno ; COMMAND=/usr/bin/bash -c echo secreto > /home/alumno/privado.txt && chmod 600 /home/alumno/privado.txt
+Dec 19 20:00:02 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2247]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user alumno
+Dec 19 20:00:47 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2258]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 19 20:00:47 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2258]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/permisos ; USER=root ; COMMAND=/usr/bin/cat /home/alumno/privado.txt
+Dec 19 20:00:47 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2258]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 12:03:04 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4136]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 12:03:04 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4136]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/mkdir -p /home/davevf92/lab-linux/permisos
+Dec 20 12:03:04 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4136]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 12:49:21 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1082]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 12:49:21 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1082]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso/modulo-01/privada ; USER=root ; COMMAND=/usr/bin/touch /home/davevf92/lab-linux/permisos/permisos.txt
+Dec 20 12:49:21 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1082]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 12:54:02 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1103]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 12:54:02 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1103]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso/modulo-01/privada ; USER=root ; COMMAND=/usr/bin/chown davevf92:davevf92 /home/davevf92/lab-linux/permisos/permisos.txt
+Dec 20 12:54:02 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1103]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 12:57:37 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1117]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user alumno(uid=1001) by (uid=1000)
+Dec 20 12:57:37 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1117]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso/modulo-01/privada ; USER=alumno ; COMMAND=/usr/bin/cat .env
+Dec 20 12:57:37 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1117]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user alumno
+Dec 20 13:09:41 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1142]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 13:09:41 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1142]: davevf92 : TTY=/dev/pts/3 ; PWD=/etc ; USER=root ; COMMAND=/usr/sbin/userdel -r alumno
+Dec 20 13:09:41 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1142]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 13:10:09 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1150]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 13:10:09 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1150]: davevf92 : TTY=/dev/pts/3 ; PWD=/etc ; USER=root ; COMMAND=/usr/sbin/groupdel devops
+Dec 20 13:10:09 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1150]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 16:16:07 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1713]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 16:16:07 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1713]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 20 16:16:24 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1713]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 16:16:24 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1812]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 16:16:24 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1812]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/apt install -y nginx
+Dec 20 16:16:33 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1812]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 16:17:40 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2081]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 16:17:40 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2081]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+Dec 20 16:17:40 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2081]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 16:17:58 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2089]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 16:17:58 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2089]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl stop nginx
+Dec 20 16:17:58 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2089]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 16:18:26 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2115]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 16:18:26 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2115]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl start nginx
+Dec 20 16:18:27 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2115]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 16:19:54 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2153]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 16:19:54 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2153]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.bak
+Dec 20 16:19:54 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2153]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 16:20:58 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2174]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 16:20:58 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2174]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/tree -a /etc/nginx/nginx.conf
+Dec 20 16:20:58 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2174]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 16:21:12 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2184]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 16:21:12 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2184]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/tee -a /etc/nginx/nginx.conf
+Dec 20 16:21:12 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2184]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 16:21:25 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2191]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 16:21:25 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2191]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/sbin/nginx -t
+Dec 20 16:21:25 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2191]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 16:22:23 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2226]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 16:22:23 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2226]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec 20 16:22:23 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2226]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 16:23:46 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2252]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 16:23:46 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2252]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/cp /etc/nginx/nginx.conf.bak /etc/nginx/nginx.conf
+Dec 20 16:23:46 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2252]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 16:24:04 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2259]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 16:24:04 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2259]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/sbin/nginx -t
+Dec 20 16:24:04 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2259]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 16:24:04 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2263]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 16:24:04 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2263]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl restart nginx
+Dec 20 16:24:04 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2263]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 16:42:22 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2449]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 16:42:22 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2449]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl disable nginx
+Dec 20 16:42:24 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2449]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 16:42:47 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2587]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 16:42:47 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2587]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl enable nginx
+Dec 20 16:42:48 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2587]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 16:43:51 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2728]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 16:43:51 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2728]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/python3 -m http.server 80
+Dec 20 16:43:51 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2728]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:06:17 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2928]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:06:17 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2928]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl disable nginx
+Dec 20 17:06:19 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2928]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:06:57 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3060]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:06:57 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3060]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl enable nginx
+Dec 20 17:06:58 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3060]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:07:33 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3191]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:07:33 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3191]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/python3 -m http.server 80
+Dec 20 17:07:33 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3191]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:10:30 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3197]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:10:30 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3197]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+Dec 20 17:10:30 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3197]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:10:48 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3201]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:10:48 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3201]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+Dec 20 17:10:48 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3201]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:17:13 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3226]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:17:13 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3226]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.respaldo
+Dec 20 17:17:13 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3226]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:19:15 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3233]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:19:15 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3233]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/sed -i s/;// /etc/nginx/nginx.conf
+Dec 20 17:19:15 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3233]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:20:16 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3238]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:20:16 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3238]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/sbin/nginx -t
+Dec 20 17:20:16 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3238]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:25:46 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3281]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:25:46 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3281]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/cp /etc/nginx/nginx.conf.respaldo /etc/nginx/nginx.conf
+Dec 20 17:25:46 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3281]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:25:51 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3285]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:25:51 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3285]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/sbin/nginx -t
+Dec 20 17:25:51 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3285]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:26:24 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3290]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:26:24 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3290]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl reload nginx
+Dec 20 17:26:24 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3290]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:26:51 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3303]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:26:51 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3303]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/cp /etc/nginx/nginx.conf.bak /etc/nginx/nginx.conf
+Dec 20 17:26:51 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3303]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:26:59 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3307]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:26:59 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3307]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/sbin/nginx -t
+Dec 20 17:26:59 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3307]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:27:38 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3312]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:27:38 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3312]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/systemctl disable --now nginx
+Dec 20 17:27:39 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3312]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:37:56 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3603]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:37:56 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3603]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/systemctl enable nginx
+Dec 20 17:37:57 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3603]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:38:43 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3735]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:38:43 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3735]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/systemctl disable nginx
+Dec 20 17:38:44 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3735]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:39:06 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3868]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:39:06 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3868]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/systemctl enable nginx
+Dec 20 17:39:08 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3868]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:39:36 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3999]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:39:36 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3999]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/python3 -m http.server 80
+Dec 20 17:40:08 DESKTOP-EEI666K [01;31m[Ksudo[m[K[3999]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:41:22 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4039]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:41:22 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4039]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+Dec 20 17:41:23 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4039]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:41:28 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4048]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:41:28 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4048]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+Dec 20 17:41:29 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4048]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:41:53 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4056]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:41:53 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4056]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/sbin/nginx -t
+Dec 20 17:41:53 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4056]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:42:17 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4063]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:42:17 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4063]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+Dec 20 17:42:17 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4063]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:43:51 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4090]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:43:51 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4090]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+Dec 20 17:43:51 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4090]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:46:02 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4107]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:46:02 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4107]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/systemctl start nginx
+Dec 20 17:46:02 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4107]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:46:24 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4128]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:46:24 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4128]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+Dec 20 17:46:24 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4128]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:50:03 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4172]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:50:03 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4172]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/systemctl disable nginx
+Dec 20 17:50:04 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4172]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:50:25 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4304]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:50:25 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4304]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/systemctl enable nginx
+Dec 20 17:50:26 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4304]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:50:56 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4435]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:50:56 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4435]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/python3 -m http.server 80
+Dec 20 17:50:56 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4435]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:51:18 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4441]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:51:18 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4441]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/ss -tulpn
+Dec 20 17:51:18 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4441]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:52:02 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4447]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:52:02 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4447]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/sbin/nginx -t
+Dec 20 17:52:02 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4447]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:53:54 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4462]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:53:54 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4462]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/cp /etc/nginx/nginx.conf /etc/nginx/nginx.conf.backup
+Dec 20 17:53:54 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4462]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:54:45 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4469]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:54:45 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4469]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/sed -i s/;// /etc/nginx/nginx.conf
+Dec 20 17:54:45 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4469]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:55:01 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4473]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:55:01 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4473]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/sbin/nginx -t
+Dec 20 17:55:01 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4473]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:56:28 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4516]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:56:28 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4516]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/cp /etc/nginx/nginx.conf.backup /etc/nginx/nginx.conf
+Dec 20 17:56:28 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4516]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:56:38 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4520]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:56:38 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4520]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/sbin/nginx -t
+Dec 20 17:56:38 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4520]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 17:57:00 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4524]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 17:57:00 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4524]: davevf92 : TTY=/dev/pts/2 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/systemctl disable --now nginx
+Dec 20 17:57:02 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4524]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 18:19:31 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4685]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 18:19:31 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4685]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/systemctl status nginx
+Dec 20 18:19:32 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4685]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 18:20:04 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4694]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 18:20:04 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4694]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/systemctl start nginx
+Dec 20 18:20:04 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4694]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 18:20:49 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4715]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 18:20:49 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4715]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/devops-curso/modulo-01 ; USER=root ; COMMAND=/usr/bin/systemctl stop nginx
+Dec 20 18:20:49 DESKTOP-EEI666K [01;31m[Ksudo[m[K[4715]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 23:23:02 DESKTOP-EEI666K [01;31m[Ksudo[m[K[5151]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 23:23:02 DESKTOP-EEI666K [01;31m[Ksudo[m[K[5151]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/leccion-1-5 ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 20 23:23:10 DESKTOP-EEI666K [01;31m[Ksudo[m[K[5151]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 23:25:17 DESKTOP-EEI666K [01;31m[Ksudo[m[K[5288]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 23:25:17 DESKTOP-EEI666K [01;31m[Ksudo[m[K[5288]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/leccion-1-5 ; USER=root ; COMMAND=/usr/bin/apt install -y jq tree htop
+Dec 20 23:25:23 DESKTOP-EEI666K [01;31m[Ksudo[m[K[5288]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 23:28:44 DESKTOP-EEI666K [01;31m[Ksudo[m[K[5415]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 23:28:44 DESKTOP-EEI666K [01;31m[Ksudo[m[K[5415]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/leccion-1-5 ; USER=root ; COMMAND=/usr/bin/apt remove -y tree
+Dec 20 23:28:48 DESKTOP-EEI666K [01;31m[Ksudo[m[K[5415]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 23:29:44 DESKTOP-EEI666K [01;31m[Ksudo[m[K[5500]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 23:29:44 DESKTOP-EEI666K [01;31m[Ksudo[m[K[5500]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/leccion-1-5 ; USER=root ; COMMAND=/usr/bin/apt autoremove -y
+Dec 20 23:29:46 DESKTOP-EEI666K [01;31m[Ksudo[m[K[5500]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 20 23:59:29 DESKTOP-EEI666K [01;31m[Ksudo[m[K[705]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 20 23:59:29 DESKTOP-EEI666K [01;31m[Ksudo[m[K[705]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/apt install tree
+Dec 20 23:59:38 DESKTOP-EEI666K [01;31m[Ksudo[m[K[705]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 21 00:00:39 DESKTOP-EEI666K [01;31m[Ksudo[m[K[892]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 21 00:00:39 DESKTOP-EEI666K [01;31m[Ksudo[m[K[892]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/apt update
+Dec 21 00:00:48 DESKTOP-EEI666K [01;31m[Ksudo[m[K[892]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 22 17:27:48 DESKTOP-EEI666K [01;31m[Ksudo[m[K[910]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 22 17:27:48 DESKTOP-EEI666K [01;31m[Ksudo[m[K[910]: davevf92 : TTY=/dev/pts/6 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/apt install tree
+Dec 22 17:27:50 DESKTOP-EEI666K [01;31m[Ksudo[m[K[910]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 22 17:29:30 DESKTOP-EEI666K [01;31m[Ksudo[m[K[981]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 22 17:29:30 DESKTOP-EEI666K [01;31m[Ksudo[m[K[981]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92 ; USER=root ; COMMAND=/usr/bin/apt install dpkg
+Dec 22 17:29:31 DESKTOP-EEI666K [01;31m[Ksudo[m[K[981]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 22 18:39:31 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1440]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 22 18:39:31 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1440]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/leccion-1-5 ; USER=root ; COMMAND=/usr/bin/apt unistall tree
+Dec 22 18:39:31 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1440]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 22 18:39:50 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1448]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 22 18:39:50 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1448]: davevf92 : TTY=/dev/pts/0 ; PWD=/home/davevf92/lab-linux/leccion-1-5 ; USER=root ; COMMAND=/usr/bin/apt install tree
+Dec 22 18:39:51 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1448]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 22 18:40:10 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1488]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 22 18:40:10 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1488]: davevf92 : TTY=/dev/pts/6 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/apt install tree
+Dec 22 18:40:11 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1488]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 22 18:47:55 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1540]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 22 18:47:55 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1540]: davevf92 : TTY=/dev/pts/6 ; PWD=/home/davevf92/devops-curso ; USER=root ; COMMAND=/usr/bin/apt purge htop
+Dec 22 18:48:14 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1540]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 22 23:22:13 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2309]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 22 23:22:13 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2309]: davevf92 : TTY=/dev/pts/6 ; PWD=/tmp ; USER=root ; COMMAND=/usr/bin/chmod 700 /home/davevf92/bin/info-entorno
+Dec 22 23:22:13 DESKTOP-EEI666K [01;31m[Ksudo[m[K[2309]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 17:32:42 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1084]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 17:32:42 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1084]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -h --max-depth=1 /var
+Dec 23 17:32:42 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1084]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 17:34:30 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1096]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 17:34:30 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1096]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /var/log/README /var/log/alternatives.log /var/log/apt /var/log/auth.log /var/log/auth.log.1 /var/log/bootstrap.log /var/log/btmp /var/log/chrony /var/log/dist-upgrade /var/log/dmesg /var/log/dmesg.0 /var/log/dmesg.1.gz /var/log/dmesg.2.gz /var/log/dmesg.3.gz /var/log/dmesg.4.gz /var/log/dpkg.log /var/log/fontconfig.log /var/log/journal /var/log/kern.log /var/log/kern.log.1 /var/log/landscape /var/log/lastlog /var/log/nginx /var/log/private /var/log/syslog /var/log/syslog.1 /var/log/ubuntu-advantage-apt-hook.log /var/log/ubuntu-advantage.log /var/log/unattended-upgrades /var/log/wtmp
+Dec 23 17:34:30 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1096]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 17:37:33 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1122]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 17:37:33 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1122]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/tail -n 20 /var/log/syslog
+Dec 23 17:37:33 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1122]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 17:38:34 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1135]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 17:38:34 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1135]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/systemctl start nginx
+Dec 23 17:38:34 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1135]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 17:38:56 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1151]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 17:38:56 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1151]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/tail -f /var/log/nginx//access.log
+Dec 23 17:40:03 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1151]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 17:43:52 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1204]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 17:43:52 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1204]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux/disco ; USER=root ; COMMAND=/usr/bin/systemctl stop nginx
+Dec 23 17:43:52 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1204]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 18:55:05 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1371]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 18:55:05 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1371]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /tmp
+Dec 23 18:55:05 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1371]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 18:55:13 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1380]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 18:55:13 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1380]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /tmp/
+Dec 23 18:55:13 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1380]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 18:57:02 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1400]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 18:57:02 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1400]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /var
+Dec 23 18:57:02 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1400]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 18:57:09 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1408]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 18:57:09 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1408]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /var/
+Dec 23 18:57:09 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1408]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 19:00:48 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1421]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 19:00:48 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1421]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /var/backups /var/cache /var/crash /var/lib /var/local /var/lock /var/log /var/mail /var/opt /var/run /var/snap /var/spool /var/tmp /var/www
+Dec 23 19:00:48 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1421]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 19:01:47 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1427]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 19:01:47 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1427]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /var//
+Dec 23 19:01:47 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1427]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 19:01:58 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1433]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 19:01:58 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1433]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /var/backups /var/cache /var/crash /var/lib /var/local /var/lock /var/log /var/mail /var/opt /var/run /var/snap /var/spool /var/tmp /var/www
+Dec 23 19:01:58 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1433]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 19:02:18 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1438]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 19:02:18 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1438]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /var/backups /var/cache /var/crash /var/lib /var/local /var/lock /var/log /var/mail /var/opt /var/run /var/snap /var/spool /var/tmp /var/www
+Dec 23 19:02:18 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1438]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 19:03:56 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1451]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 19:03:56 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1451]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /var/backups /var/cache /var/crash /var/lib /var/local /var/lock /var/log /var/mail /var/opt /var/run /var/snap /var/spool /var/tmp /var/www
+Dec 23 19:03:56 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1451]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 19:04:42 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1465]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 19:04:42 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1465]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh home
+Dec 23 19:04:42 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1465]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 19:04:47 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1473]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 19:04:47 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1473]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh HOME
+Dec 23 19:04:47 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1473]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 19:04:54 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1481]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 19:04:54 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1481]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /home
+Dec 23 19:04:55 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1481]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 19:04:59 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1489]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 19:04:59 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1489]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /home/davevf92
+Dec 23 19:04:59 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1489]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 19:05:16 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1497]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 19:05:16 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1497]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /home/davevf92
+Dec 23 19:05:17 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1497]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 19:06:51 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1503]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 19:06:51 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1503]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh --max-depth=1 /var
+Dec 23 19:06:51 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1503]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 19:07:28 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1507]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 19:07:28 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1507]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -h --max-depth=1 /var
+Dec 23 19:07:28 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1507]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 19:08:22 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1512]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 19:08:22 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1512]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -h --max-depth=1 /var
+Dec 23 19:08:22 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1512]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 19:08:29 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1523]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 19:08:29 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1523]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -h --max-depth=1 /var
+Dec 23 19:08:29 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1523]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 19:08:45 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1534]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 19:08:45 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1534]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -h --max-depth=1 /var
+Dec 23 19:08:45 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1534]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 19:18:08 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1606]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 19:18:08 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1606]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/grep -i [01;31m[Ksudo[m[K /var/log/auth.log
+Dec 23 19:18:08 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1606]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 19:19:18 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1637]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 19:19:18 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1637]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/grep -i [01;31m[Ksudo[m[K /var/log/auth.log
+Dec 23 19:19:18 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1637]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+Dec 23 19:19:39 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1642]: pam_unix([01;31m[Ksudo[m[K:session): session opened for user root(uid=0) by (uid=1000)
+Dec 23 19:19:39 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1642]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/grep -i [01;31m[Ksudo[m[K /var/log/auth.log
+Dec 23 19:19:39 DESKTOP-EEI666K [01;31m[Ksudo[m[K[1642]: pam_unix([01;31m[Ksudo[m[K:session): session closed for user root
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ journalctl | grep -i sudo | grep -i command | de[K[Kgrep -i  d[K'de[K[KDec 23' | tail -10
+[?2004lDec 23 19:04:59 DESKTOP-EEI666K sudo[1489]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /home/davevf92
+Dec 23 19:05:16 DESKTOP-EEI666K sudo[1497]: davevf92 : TTY=/dev/pts/3 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh /home/davevf92
+Dec 23 19:06:51 DESKTOP-EEI666K sudo[1503]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -sh --max-depth=1 /var
+Dec 23 19:07:28 DESKTOP-EEI666K sudo[1507]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -h --max-depth=1 /var
+Dec 23 19:08:22 DESKTOP-EEI666K sudo[1512]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -h --max-depth=1 /var
+Dec 23 19:08:29 DESKTOP-EEI666K sudo[1523]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -h --max-depth=1 /var
+Dec 23 19:08:45 DESKTOP-EEI666K sudo[1534]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/du -h --max-depth=1 /var
+Dec 23 19:18:08 DESKTOP-EEI666K sudo[1606]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/grep -i sudo /var/log/auth.log
+Dec 23 19:19:18 DESKTOP-EEI666K sudo[1637]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/grep -i sudo /var/log/auth.log
+Dec 23 19:19:39 DESKTOP-EEI666K sudo[1642]: davevf92 : TTY=/dev/pts/4 ; PWD=/home/davevf92/lab-linux ; USER=root ; COMMAND=/usr/bin/grep -i sudo /var/log/auth.log
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ sus[Kdo systemctl start nginx
+[?2004l[sudo: authenticate] Password: **************              
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ ta[K[Ksudo tail -f /var/log/nginx/
+access.log    access.log.1  error.log     error.log.1
+]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ sudo tail -f /var/log/nginx/a ccess.log
+[?2004l::1 - - [23/Dec/2026:17:39:31 -0300] "GET / HTTP/1.1" 200 615 "-" "curl/8.18.0"
+::1 - - [23/Dec/2026:17:39:44 -0300] "GET /no-existe HTTP/1.1" 404 162 "-" "curl/8.18.0"
+::1 - - [23/Dec/2026:19:50:50 -0300] "GET / HTTP/1.1" 200 615 "-" "curl/8.18.0"
+::1 - - [23/Dec/2026:19:50:56 -0300] "GET / HTTP/1.1" 200 615 "-" "curl/8.18.0"
+::1 - - [23/Dec/2026:19:51:01 -0300] "GET / HTTP/1.1" 200 615 "-" "curl/8.18.0"
+::1 - - [23/Dec/2026:19:51:15 -0300] "GET /pagina1 HTTP/1.1" 404 162 "-" "curl/8.18.0"
+::1 - - [23/Dec/2026:19:51:23 -0300] "GET /pagina2 HTTP/1.1" 404 162 "-" "curl/8.18.0"
+::1 - - [23/Dec/2026:19:51:31 -0300] "GET /pagina3 HTTP/1.1" 404 162 "-" "curl/8.18.0"
+q ^C
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ cat [K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ cat [K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ cat [K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ cat [K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ cat ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ cat ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ cat ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ cat ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ cat ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ cat ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ cat ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ cat ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ cat ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ cat ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ cat ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C/]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cv]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ca]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cr]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C/]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cl]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Co]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cg]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ /]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ /]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ cat /var/log/apt/history.log |gr[K[K gh[Kt[Krep -i install
+[?2004lCommandline: apt-get --yes -oDebug::pkgDepCache::Auto[01;31m[KInstall[m[K=yes --force-yes upgrade
+Commandline: apt-get --yes -oDebug::pkgDepCache::Auto[01;31m[KInstall[m[K=yes [01;31m[Kinstall[m[K adduser adwaita-icon-theme apparmor apport apport-core-dump-handler apport-symptoms appstream apt at-spi2-common at-spi2-core base-files base-passwd bash bash-completion bc binutils binutils-common binutils-x86-64-linux-gnu bsdextrautils bsdutils bubblewrap byobu ca-certificates chrony cloud-guest-utils cloud-init cloud-init-base command-not-found console-setup console-setup-linux coreutils coreutils-from-uutils curl dash dbus dbus-bin dbus-daemon dbus-session-bus-common dbus-system-bus-common dbus-user-session dbus-x11 dconf-gsettings-backend dconf-service debconf debconf-i18n debianutils dhcpcd-base diffutils dirmngr distro-info distro-info-data dmsetup dpkg e2fsprogs eatmydata ed eject ethtool fdisk file findutils fontconfig fontconfig-config fonts-dejavu-core fonts-dejavu-mono fonts-ubuntu fuse3 gawk gcc-16-base gdisk gettext-base gir1.2-girepository-3.0 gir1.2-glib-2.0 gir1.2-packagekitglib-1.0 git git-man glycin-loaders glycin-thumbnailers gnu-coreutils gnupg gnupg-l10n gnupg-utils gpg gpg-agent gpg-wks-client gpgconf gpgsm gpgv grep groff-base gsettings-desktop-schemas gtk-update-icon-cache gzip hicolor-icon-theme hostname ibus-gtk3 info init init-system-helpers [01;31m[Kinstall[m[K-info iproute2 iputils-ping iso-codes kbd keyboard-configuration kmod krb5-locales landscape-client landscape-common less libacl1 libaom3 libapparmor1 libappstream5 libapt-pkg7.0 libassuan9 libatk-bridge2.0-0t64 libatk1.0-0t64 libatomic1 libatspi2.0-0t64 libattr1 libaudit-common libaudit1 libavahi-client3 libavahi-common-data libavahi-common3 libbinutils libblkid1 libbpf1 libbrotli1 libbsd0 libbz2-1.0 libc-bin libc-gconv-modules-extra libc6 libcairo-gobject2 libcairo2 libcap-ng0 libcap2 libcap2-bin libcbor0.10 libcolord2 libcom-err2 libcrypt1 libcryptsetup12 libctf-nobfd0 libctf0 libcups2t64 libcurl3t64-gnutls libcurl4t64 libdatrie1 libdb5.3t64 libdbus-1-3 libdconf1 libdebconfclient0 libdevmapper1.02.1 libdisplay-info3 libdrm-amdgpu1 libdrm-common libdrm-intel1 libdrm2 libduktape207 libeatmydata1 libedit2 libegl-mesa0 libegl1 libelf1t64 libepoxy0 liberror-perl libestr0 libevent-core-2.1-7t64 libexpat1 libext2fs2t64 libfastjson4 libfdisk1 libffi8 libfido2-1 libfontconfig1 libfreetype6 libfribidi0 libfuse3-4 libfyaml0 libgbm1 libgcc-s1 libgcrypt20 libgdbm-compat4t64 libgdbm6t64 libgdk-pixbuf-2.0-0 libgdk-pixbuf2.0-common libgirepository-2.0-0 libgl1 libgl1-mesa-dri libglib2.0-0t64 libglib2.0-bin libglib2.0-data libglvnd0 libglx-mesa0 libglx0 libglycin-2-0 libgmp10 libgnutls30t64 libgpg-error-l10n libgpg-error0 libgpm2 libgprofng0 libgraphite2-3 libgssapi-krb5-2 libgstreamer1.0-0 libgtk-3-0t64 libgtk-3-bin libgtk-3-common libharfbuzz0b libheif-plugin-aomdec libheif-plugin-aomenc libheif1 libhogweed6t64 libhwy1t64 libibus-1.0-5 libidn2-0 libjansson4 libjemalloc2 libjs-sphinxdoc libjson-c5 libjxl0.11 libk5crypto3 libkeyutils1 libkmod2 libkrb5-3 libkrb5support0 libksba8 liblcms2-2 libldap-common libldap2 libllvm21 liblocale-gettext-perl liblsof0 liblz4-1 liblzma5 liblzo2-2 libmagic-mgc libmagic1t64 libmd0 libmnl0 libmount1 libmpfr6 libncursesw6 libnetplan1 libnettle8t64 libnewt0.52 libnghttp2-14 libnpth0t64 libnss-systemd libp11-kit0 libpackagekit-glib2-18 libpam-cap libpam-modules libpam-modules-bin libpam-runtime libpam-systemd libpam0g libpango-1.0-0 libpangocairo-1.0-0 libpangoft2-1.0-0 libpciaccess0 libpcre2-8-0 libperl5.40 libpipeline1 libpixman-1-0 libpng16-16t64 libpolkit-agent-1-0 libpolkit-gobject-1-0 libpopt0 libproc2-0 libpsl5t64 libpython3-stdlib libpython3.14 libpython3.14-minimal libpython3.14-stdlib libreadline8t64 librsvg2-2 librsvg2-common librtmp1 libsasl2-2 libsasl2-modules libsasl2-modules-db libseccomp2 libselinux1 libsemanage-common libsemanage2 libsensors-config libsensors5 libsepol2 libsframe3 libsharpyuv0 libslang2 libsmartcols1 libsodium23 libsqlite3-0 libss2 libssh2-1t64 libssl3t64 libstdc++6 libstemmer0d libsystemd-shared libsystemd0 libtasn1-6 libtext-charwidth-perl libtext-iconv-perl libtext-wrapi18n-perl libthai-data libthai0 libtinfo6 libtirpc-common libtirpc3t64 libuchardet0 libudev1 libunistring5 libuuid1 libvulkan1 libwayland-client0 libwayland-cursor0 libwayland-egl1 libx11-6 libx11-data libx11-xcb1 libxau6 libxcb-dri3-0 libxcb-glx0 libxcb-present0 libxcb-randr0 libxcb-render0 libxcb-shm0 libxcb-sync1 libxcb-xfixes0 libxcb1 libxcomposite1 libxcursor1 libxdamage1 libxdmcp6 libxext6 libxfixes3 libxi6 libxinerama1 libxkbcommon0 libxml2-16 libxmlb2 libxmuu1 libxrandr2 libxrender1 libxres1 libxshmfence1 libxtables12 libxtst6 libxxf86vm1 libxxhash0 libyaml-0-2 libzstd1 linux-sysctl-defaults locales login login.defs logrotate logsave lsb-release lshw lsof man-db manpages mawk media-types mesa-libgallium mesa-vulkan-drivers motd-news-config mount nano ncurses-base ncurses-bin netbase netcat-openbsd netplan-generator netplan.io networkd-dispatcher openssh-client openssl openssl-provider-legacy packagekit passwd pastebinit patch pci.ids perl perl-base perl-modules-5.40 pinentry-curses polkitd procps psmisc publicsuffix python-apt-common python-babel-localedata python3 python3-apport python3-apt python3-attr python3-autocommand python3-automat python3-babel python3-bcrypt python3-blinker python3-certifi python3-cffi-backend python3-chardet python3-click python3-commandnotfound python3-configobj python3-constantly python3-cryptography python3-dbus python3-debconf python3-distro python3-distro-info python3-distupgrade python3-gdbm python3-gi python3-hamcrest python3-httplib2 python3-hyperlink python3-idna python3-incremental python3-inflect python3-jaraco.context python3-jaraco.functools python3-jaraco.text python3-jinja2 python3-json-pointer python3-jsonpatch python3-jsonschema python3-jsonschema-specifications python3-jwt python3-launchpadlib python3-lazr.restfulclient python3-lazr.uri python3-linkify-it python3-markdown-it python3-markupsafe python3-mdurl python3-minimal python3-more-itertools python3-netifaces python3-netplan python3-newt python3-oauthlib python3-openssl python3-packaging python3-passlib python3-pkg-resources python3-problem-report python3-pyasn1 python3-pyasn1-modules python3-pycurl python3-pygments python3-pyparsing python3-referencing python3-requests python3-rich python3-rpds-py python3-serial python3-service-identity python3-setuptools python3-software-properties python3-systemd python3-twisted python3-typeguard python3-typing-extensions python3-uc-micro python3-update-manager python3-urllib3 python3-wadllib python3-yaml python3-zipp python3-zope.interface python3.14 python3.14-gdbm python3.14-minimal readline-common rsync rsyslog run-one rust-coreutils screen sed sensible-utils sgml-base shared-mime-info show-motd snapd software-properties-common squashfs-tools sudo sudo-common sudo-rs systemd systemd-cryptsetup systemd-hwe-hwdb systemd-resolved systemd-sysv sysvinit-utils tar time tmux tzdata ubuntu-insights ubuntu-keyring ubuntu-minimal ubuntu-pro-client ubuntu-pro-client-l10n ubuntu-release-upgrader-core ubuntu-wsl ucf udev unattended-upgrades update-manager-core update-motd usb.ids user-session-migration util-linux vim vim-common vim-runtime vim-tiny wget whiptail wsl-pro-service wsl-setup x11-common xauth xdg-user-dirs xkb-data xml-core xxd xz-utils zlib1g
+[01;31m[KInstall[m[K: fontconfig:amd64 (2.17.1-3ubuntu1), libvulkan1:amd64 (1.4.341.0-1), python3-incremental:amd64 (24.7.2-4), libperl5.40:amd64 (5.40.1-7ubuntu0.1), libhwy1t64:amd64 (1.3.0-2), libxcb-present0:amd64 (1.17.0-2ubuntu1), python3-blinker:amd64 (1.9.0-2build1), libpolkit-agent-1-0:amd64 (127-2ubuntu1), pastebinit:amd64 (1.8.0-1), libxxf86vm1:amd64 (1:1.1.4-2), libsharpyuv0:amd64 (1.5.0-0.1build1), libnghttp2-14:amd64 (1.68.0-2ubuntu0.2), python3-pyasn1:amd64 (0.6.3-1), openssh-client:amd64 (1:10.2p1-2ubuntu3.5), libxres1:amd64 (2:1.2.1-1build2), libglx-mesa0:amd64 (26.0.8-1ubuntu0.3), python-babel-localedata:amd64 (2.17.0-2), python3-distupgrade:amd64 (1:26.04.23), libdatrie1:amd64 (0.2.14-1), libthai0:amd64 (0.1.30-1), libctf-nobfd0:amd64 (2.46-3ubuntu2), bubblewrap:amd64 (0.11.1-1ubuntu0.1), libxrender1:amd64 (1:0.9.12-1build1), libldap2:amd64 (2.6.10+dfsg-1ubuntu5), libglvnd0:amd64 (1.7.0-3), python3-inflect:amd64 (7.5.0-1build1), libgdbm-compat4t64:amd64 (1.26-1build1), libsensors-config:amd64 (1:3.6.2-2build1), hicolor-icon-theme:amd64 (0.18-2build1), git:amd64 (1:2.53.0-1ubuntu1), gpg:amd64 (2.4.8-4ubuntu3), libglib2.0-bin:amd64 (2.88.0-1), perl:amd64 (5.40.1-7ubuntu0.1), polkitd:amd64 (127-2ubuntu1), libx11-xcb1:amd64 (2:1.8.13-1), libxshmfence1:amd64 (1.3.3-1build1), libmagic-mgc:amd64 (1:5.46-5build2), libpango-1.0-0:amd64 (1.57.0-1), libldap-common:amd64 (2.6.10+dfsg-1ubuntu5), libdisplay-info3:amd64 (0.3.0-1), ibus-gtk3:amd64 (1.5.34~rc2-1), sgml-base:amd64 (1.31+nmu1build1), python3-autocommand:amd64 (2.2.2-4), python3-jaraco.functools:amd64 (4.1.0-1build1), byobu:amd64 (6.11-0ubuntu3.1), liblzo2-2:amd64 (2.10-3build2), libwayland-cursor0:amd64 (1.24.0-2), libxmlb2:amd64 (0.3.24-2), usb.ids:amd64 (2025.12.13-1), libaom3:amd64 (3.13.1-2), libavahi-common-data:amd64 (0.8-18ubuntu1.1), libheif1:amd64 (1.21.2-3ubuntu0.4), python3-lazr.restfulclient:amd64 (0.14.6-3build1), libcolord2:amd64 (1.4.8-3), vim:amd64 (2:9.1.2141-1ubuntu4.8), libpsl5t64:amd64 (0.21.2-1.1build2), libsasl2-modules:amd64 (2.1.28+dfsg1-9ubuntu3), libsasl2-2:amd64 (2.1.28+dfsg1-9ubuntu3), libxcb-dri3-0:amd64 (1.17.0-2ubuntu1), libcairo2:amd64 (1.18.4-3), libgbm1:amd64 (26.0.8-1ubuntu0.3), libpciaccess0:amd64 (0.18.1-1ubuntu4.1), python3-referencing:amd64 (0.36.2-1ubuntu2), libxcursor1:amd64 (1:1.2.3-1build1), libbinutils:amd64 (2.46-3ubuntu2), libcbor0.10:amd64 (0.10.2-2ubuntu3), libxmuu1:amd64 (2:1.1.3-4), python3-hyperlink:amd64 (21.0.0-6build1), apparmor:amd64 (5.0.2-0ubuntu1~26.04.1), at-spi2-core:amd64 (2.60.4-0ubuntu0.1), python3-twisted:amd64 (25.5.0-5ubuntu0.1), patch:amd64 (2.8-2build1), show-motd:amd64 (3.12build1), libfido2-1:amd64 (1.16.0-2build1), x11-common:amd64 (1:7.7+26ubuntu1), libglx0:amd64 (1.7.0-3), python3-distro:amd64 (1.9.0-1build1), libjansson4:amd64 (2.14-2build4), ubuntu-wsl:amd64 (1.570.3), mesa-libgallium:amd64 (26.0.8-1ubuntu0.3), python3-typing-extensions:amd64 (4.15.0-2), librtmp1:amd64 (2.4+20151223.gitfa8646d.1-3), adwaita-icon-theme:amd64 (50.0-1), libgpm2:amd64 (1.20.7-12build1), user-session-migration:amd64 (0.5.1), python3-jaraco.context:amd64 (6.0.1-2), software-properties-common:amd64 (0.120.1), libpixman-1-0:amd64 (0.46.4-1), libfreetype6:amd64 (2.14.2+dfsg-1ubuntu0.1), pci.ids:amd64 (0.0~2026.02.12-1), binutils-x86-64-linux-gnu:amd64 (2.46-3ubuntu2), libxau6:amd64 (1:1.0.11-1build2), file:amd64 (1:5.46-5build2), python3-requests:amd64 (2.32.5+dfsg-1ubuntu1), libpipeline1:amd64 (1.5.8-2), libxcb1:amd64 (1.17.0-2ubuntu1), libllvm21:amd64 (1:21.1.8-6ubuntu1), [01;31m[Kinstall[m[K-info:amd64 (7.2-5ubuntu2), librsvg2-common:amd64 (2.61.3+dfsg-3), libxcomposite1:amd64 (1:0.4.6-1build1), python3-httplib2:amd64 (0.22.0-1ubuntu0.1), python3-hamcrest:amd64 (2.1.0-3), landscape-common:amd64 (26.02.2-0ubuntu1), python3-urllib3:amd64 (2.6.3-1ubuntu1.1), libxdamage1:amd64 (1:1.1.7-1), libgdk-pixbuf-2.0-0:amd64 (2.44.5+dfsg-4ubuntu1), wsl-pro-service:amd64 (0.1.19ubuntu2), gnupg:amd64 (2.4.8-4ubuntu3), libsasl2-modules-db:amd64 (2.1.28+dfsg1-9ubuntu3), libmpfr6:amd64 (4.2.2-3), python3-software-properties:amd64 (0.120.1), libcairo-gobject2:amd64 (1.18.4-3), squashfs-tools:amd64 (1:4.7.5-1), python3-pyparsing:amd64 (3.3.2-2), libeatmydata1:amd64 (131-2build1), python3-lazr.uri:amd64 (1.0.6-7build1), ubuntu-insights:amd64 (0.9.3ubuntu), libgdbm6t64:amd64 (1.26-1build1), gir1.2-packagekitglib-1.0:amd64 (1.3.4-3ubuntu1.2), xz-utils:amd64 (5.8.3-1), libgraphite2-3:amd64 (1.3.14-11ubuntu1.1), python3-jsonpatch:amd64 (1.32-6), cloud-guest-utils:amd64 (0.33-1build1), python3-more-itertools:amd64 (10.8.0-1build1), libdconf1:amd64 (0.49.0-4), libfontconfig1:amd64 (2.17.1-3ubuntu1), libcups2t64:amd64 (2.4.16-1ubuntu1.3), psmisc:amd64 (23.7-2ubuntu2), python3-automat:amd64 (25.4.16-1build1), gpg-agent:amd64 (2.4.8-4ubuntu3), libstemmer0d:amd64 (3.0.1-1), wget:amd64 (1.25.0-2ubuntu4.4), libatspi2.0-0t64:amd64 (2.60.4-0ubuntu0.1), fdisk:amd64 (2.41.3-3ubuntu2), libgl1-mesa-dri:amd64 (26.0.8-1ubuntu0.3), libappstream5:amd64 (1.1.2-1), libcurl3t64-gnutls:amd64 (8.18.0-1ubuntu2.4), libevent-core-2.1-7t64:amd64 (2.1.12-stable-10build2), appstream:amd64 (1.1.2-1), libheif-plugin-aomdec:amd64 (1.21.2-3ubuntu0.4), python3-pycurl:amd64 (7.45.7-3build1), gettext-base:amd64 (0.23.2-1), libheif-plugin-aomenc:amd64 (1.21.2-3ubuntu0.4), libxrandr2:amd64 (2:1.5.4-1build1), libjxl0.11:amd64 (0.11.1-6ubuntu4.2), publicsuffix:amd64 (20260129.1928-1), python3-attr:amd64 (25.4.0-1build1), python3-pkg-resources:amd64 (78.1.1-0.1build1), python3-wadllib:amd64 (2.0.0-3), python3-gdbm:amd64 (3.14.3-0ubuntu2), fontconfig-config:amd64 (2.17.1-3ubuntu1), libfdisk1:amd64 (2.41.3-3ubuntu2), gdisk:amd64 (1.0.10-2build1), gawk:amd64 (1:5.3.2-1ubuntu1.1), libassuan9:amd64 (3.0.2-2build1), dbus-x11:amd64 (1.16.2-2ubuntu4), libdrm-common:amd64 (2.4.131-1), libx11-data:amd64 (2:1.8.13-1), python3-babel:amd64 (2.17.0-2), packagekit:amd64 (1.3.4-3ubuntu1.2), lshw:amd64 (02.19.git.2021.06.19.996aaad9c7-2.1ubuntu3), python3-packaging:amd64 (26.0-1), lsof:amd64 (4.99.4+dfsg-2build2), motd-news-config:amd64 (14ubuntu6.2), landscape-client:amd64 (26.02.2-0ubuntu1), libsodium23:amd64 (1.0.18-2), libssh2-1t64:amd64 (1.11.1-1ubuntu0.26.04.3), libfuse3-4:amd64 (3.18.2-1), python3-jsonschema:amd64 (4.19.2-6ubuntu2), cloud-init-base:amd64 (26.1-0ubuntu3~26.04.1), python3-oauthlib:amd64 (3.3.1-1build1), libuchardet0:amd64 (0.0.8-2), libpangocairo-1.0-0:amd64 (1.57.0-1), libxkbcommon0:amd64 (1.13.1-1), libxtst6:amd64 (2:1.2.5-1build1), xauth:amd64 (1:1.1.2-1.1build1), libpython3.14:amd64 (3.14.4-1ubuntu0.1), libxcb-render0:amd64 (1.17.0-2ubuntu1), cloud-init:amd64 (26.1-0ubuntu3~26.04.1), glycin-loaders:amd64 (2.1.1+ds-0ubuntu1), manpages:amd64 (6.17-1), python3-openssl:amd64 (25.3.0-1ubuntu1), man-db:amd64 (2.13.1-1build1), gsettings-desktop-schemas:amd64 (50.0-1ubuntu2), python3-click:amd64 (8.2.0+0.really.8.1.8-1build1), update-motd:amd64 (3.12build1), python3-service-identity:amd64 (24.2.0-1build1), run-one:amd64 (1.17-0ubuntu3), python3-typeguard:amd64 (4.4.4-2), python3-json-pointer:amd64 (2.4-4), update-manager-core:amd64 (1:26.04.5), libctf0:amd64 (2.46-3ubuntu2), mesa-vulkan-drivers:amd64 (26.0.8-1ubuntu0.3), fuse3:amd64 (3.18.2-1), python3-jinja2:amd64 (3.1.6-1build1), libpangoft2-1.0-0:amd64 (1.57.0-1), glycin-thumbnailers:amd64 (2.1.1+ds-0ubuntu1), libpolkit-gobject-1-0:amd64 (127-2ubuntu1), python3-serial:amd64 (3.5-2build1), snapd:amd64 (2.76.3+ubuntu26.04), python3-netifaces:amd64 (0.11.0-2build7), apport-symptoms:amd64 (0.25build1), python3-certifi:amd64 (2026.1.4+ds-1), libfyaml0:amd64 (0.9.4-1), libpackagekit-glib2-18:amd64 (1.3.4-3ubuntu1.2), libjemalloc2:amd64 (5.3.0-4), rsync:amd64 (3.4.1+ds1-7ubuntu0.3), pinentry-curses:amd64 (1.3.2-3ubuntu1), libcurl4t64:amd64 (8.18.0-1ubuntu2.4), gpgsm:amd64 (2.4.8-4ubuntu3), python3-markupsafe:amd64 (3.0.3-1build1), python3-zope.interface:amd64 (8.2-1build1), fonts-dejavu-mono:amd64 (2.37-8build1), python3-distro-info:amd64 (1.15), libatk1.0-0t64:amd64 (2.60.4-0ubuntu0.1), python3-jwt:amd64 (2.10.1-4ubuntu1), libthai-data:amd64 (0.1.30-1), libgstreamer1.0-0:amd64 (1.28.2-1), vim-runtime:amd64 (2:9.1.2141-1ubuntu4.8), libavahi-common3:amd64 (0.8-18ubuntu1.1), binutils-common:amd64 (2.46-3ubuntu2), librsvg2-2:amd64 (2.61.3+dfsg-3), liberror-perl:amd64 (0.17030-1), libxcb-glx0:amd64 (1.17.0-2ubuntu1), libxinerama1:amd64 (2:1.1.4-3build2), eatmydata:amd64 (131-2build1), python3-passlib:amd64 (1.9.3-1ubuntu1), python3-constantly:amd64 (23.10.4-2build1), libwayland-egl1:amd64 (1.24.0-2), bash-completion:amd64 (1:2.16.0-8build1), nano:amd64 (8.7.1-1ubuntu0.1), python3.14-gdbm:amd64 (3.14.4-1ubuntu0.1), libbrotli1:amd64 (1.2.0-3build1), python3-newt:amd64 (0.52.25-1ubuntu3), libsframe3:amd64 (2.46-3ubuntu2), libdrm-amdgpu1:amd64 (2.4.131-1), dconf-gsettings-backend:amd64 (0.49.0-4), libdrm2:amd64 (2.4.131-1), python3-jsonschema-specifications:amd64 (2023.12.1-4), libsensors5:amd64 (1:3.6.2-2build1), libxcb-randr0:amd64 (1.17.0-2ubuntu1), python3-update-manager:amd64 (1:26.04.5), python3-apport:amd64 (2.34.1-0ubuntu0.1), gtk-update-icon-cache:amd64 (4.22.4+ds-0ubuntu0.1), python3-commandnotfound:amd64 (23.04.0build1), libgprofng0:amd64 (2.46-3ubuntu2), libxext6:amd64 (2:1.3.4-1build3), libgtk-3-common:amd64 (3.24.52-0ubuntu1), dirmngr:amd64 (2.4.8-4ubuntu3), bc:amd64 (1.07.1-4build1), ed:amd64 (1.22.4-1), libksba8:amd64 (1.6.7-2build1), libharfbuzz0b:amd64 (12.3.2-2), fonts-dejavu-core:amd64 (2.37-8build1), libgtk-3-bin:amd64 (3.24.52-0ubuntu1), python3-idna:amd64 (3.11-1ubuntu0.1), gnupg-utils:amd64 (2.4.8-4ubuntu3), python3-bcrypt:amd64 (5.0.0-3build1), libnpth0t64:amd64 (1.8-3build1), python3-chardet:amd64 (5.2.0+dfsg-2build1), unattended-upgrades:amd64 (2.12ubuntu9), curl:amd64 (8.18.0-1ubuntu2.4), libglycin-2-0:amd64 (2.1.1+ds-0ubuntu1), libegl-mesa0:amd64 (26.0.8-1ubuntu0.3), libduktape207:amd64 (2.7.0+tests-0ubuntu4), apport-core-dump-handler:amd64 (2.34.1-0ubuntu0.1), python3-debconf:amd64 (1.5.92), python3-configobj:amd64 (5.0.9-1build1), xml-core:amd64 (0.19build1), gnupg-l10n:amd64 (2.4.8-4ubuntu3), python3-setuptools:amd64 (78.1.1-0.1build1), ubuntu-release-upgrader-core:amd64 (1:26.04.23), gpg-wks-client:amd64 (2.4.8-4ubuntu3), libxcb-shm0:amd64 (1.17.0-2ubuntu1), wsl-setup:amd64 (0.6.3ubuntu~26.04.1), libgtk-3-0t64:amd64 (3.24.52-0ubuntu1), dconf-service:amd64 (0.49.0-4), command-not-found:amd64 (23.04.0build1), libgl1:amd64 (1.7.0-3), perl-modules-5.40:amd64 (5.40.1-7ubuntu0.1), python3-cryptography:amd64 (46.0.5-1ubuntu2), libegl1:amd64 (1.7.0-3), libjs-sphinxdoc:amd64 (8.2.3-12), time:amd64 (1.9-0.4), libx11-6:amd64 (2:1.8.13-1), libwayland-client0:amd64 (1.24.0-2), python3-launchpadlib:amd64 (2.1.0-1build1), python3-jaraco.text:amd64 (4.0.0-1build1), info:amd64 (7.2-5ubuntu2), libmagic1t64:amd64 (1:5.46-5build2), liblcms2-2:amd64 (2.17-1ubuntu0.2), tmux:amd64 (3.6a-2ubuntu0.1), groff-base:amd64 (1.23.0-10), libpng16-16t64:amd64 (1.6.57-1), git-man:amd64 (1:2.53.0-1ubuntu1), libatk-bridge2.0-0t64:amd64 (2.60.4-0ubuntu0.1), libepoxy0:amd64 (1.5.10-2build1), liblsof0:amd64 (4.99.4+dfsg-2build2), libxcb-sync1:amd64 (1.17.0-2ubuntu1), python3-pyasn1-modules:amd64 (0.4.1-2build1), python3-problem-report:amd64 (2.34.1-0ubuntu0.1), screen:amd64 (4.9.1-3ubuntu2), at-spi2-common:amd64 (2.60.4-0ubuntu0.1), libavahi-client3:amd64 (0.8-18ubuntu1.1), gpgconf:amd64 (2.4.8-4ubuntu3), libibus-1.0-5:amd64 (1.5.34~rc2-1), fonts-ubuntu:amd64 (0.869+git20240321-0ubuntu2), apport:amd64 (2.34.1-0ubuntu0.1), binutils:amd64 (2.46-3ubuntu2), libdrm-intel1:amd64 (2.4.131-1), bsdextrautils:amd64 (2.41.3-3ubuntu2), python3-zipp:amd64 (3.23.0-1build1), libxfixes3:amd64 (1:6.0.0-2build2), libxdmcp6:amd64 (1:1.1.5-2), libxi6:amd64 (2:1.8.2-2), python3-systemd:amd64 (235-1build9), python3-rpds-py:amd64 (0.27.1-2ubuntu3), libxcb-xfixes0:amd64 (1.17.0-2ubuntu1), libgdk-pixbuf2.0-common:amd64 (2.44.5+dfsg-4ubuntu1)
+[01;31m[KInstall[m[K: libllvm22:amd64 (1:22.1.2-1ubuntu1, automatic), libz3-4:amd64 (4.13.3-1build1, automatic)
+Commandline: apt [01;31m[Kinstall[m[K -y git curl wget unzip jq tree
+[01;31m[KInstall[m[K: libonig5:amd64 (6.9.10-1build1, automatic), jq:amd64 (1.8.1-4ubuntu2.2), unzip:amd64 (6.0-29ubuntu1), libjq1:amd64 (1.8.1-4ubuntu2.2, automatic), tree:amd64 (2.3.1-1)
+Commandline: apt-get [01;31m[Kinstall[m[K --assume-yes --no-[01;31m[Kinstall[m[K-recommends apt-transport-https ca-certificates curl gnupg lsb-release
+[01;31m[KInstall[m[K: apt-transport-https:amd64 (3.2.2ubuntu0.1)
+Commandline: apt-get [01;31m[Kinstall[m[K --assume-yes azure-cli
+[01;31m[KInstall[m[K: azure-cli:amd64 (2.94.1-1~resolute)
+Commandline: apt [01;31m[Kinstall[m[K -y nginx
+[01;31m[KInstall[m[K: nginx:amd64 (1.28.3-2ubuntu1.16), nginx-common:amd64 (1.28.3-2ubuntu1.16, automatic)
+Commandline: apt [01;31m[Kinstall[m[K -y jq tree htop
+[01;31m[KInstall[m[K: htop:amd64 (3.4.1-5build2)
+Commandline: apt [01;31m[Kinstall[m[K tree
+[01;31m[KInstall[m[K: tree:amd64 (2.3.1-1)
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ cat /var/log/apt/history.log | grep -i install |  tail -10
+[?2004lCommandline: apt-get install --assume-yes --no-install-recommends apt-transport-https ca-certificates curl gnupg lsb-release
+Install: apt-transport-https:amd64 (3.2.2ubuntu0.1)
+Commandline: apt-get install --assume-yes azure-cli
+Install: azure-cli:amd64 (2.94.1-1~resolute)
+Commandline: apt install -y nginx
+Install: nginx:amd64 (1.28.3-2ubuntu1.16), nginx-common:amd64 (1.28.3-2ubuntu1.16, automatic)
+Commandline: apt install -y jq tree htop
+Install: htop:amd64 (3.4.1-5build2)
+Commandline: apt install tree
+Install: tree:amd64 (2.3.1-1)
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [K[A[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cd]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Cf]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C ]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C-]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ch]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004lFilesystem      Size  Used Avail Use% Mounted on
+none            1.9G     0  1.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            1.9G  4.0K  1.9G   1% /mnt/wsl
+drivers         200G  149G   52G  75% /usr/lib/wsl/drivers
+/dev/sdd       1007G  3.2G  953G   1% /
+none            1.9G   44K  1.9G   1% /mnt/wslg
+none            1.9G     0  1.9G   0% /usr/lib/wsl/lib
+rootfs          1.9G  3.4M  1.9G   1% /init
+none            1.9G  504K  1.9G   1% /run
+none            1.9G     0  1.9G   0% /run/lock
+none            1.9G     0  1.9G   0% /run/shm
+none            1.9G   80K  1.9G   1% /mnt/wslg/versions.txt
+none            1.9G   80K  1.9G   1% /mnt/wslg/doc
+C:\             200G  149G   52G  75% /mnt/c
+D:\             695G  161G  534G  24% /mnt/d
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           1.9G     0  1.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           387M   12K  387M   1% /run/user/1000
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ sudo du -  [K[Kh --max-depth=1  / 2>dev/null '[K| sort -h
+[?2004lbash: dev/null: No such file or directory
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ sudo du -h --max-depth=1 / 2>dev/null | sort -h[1@/
+[?2004l[sudo: authenticate] Password: **************              
+^C
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ sudo du -h --max-depth=1 / 2>/dev/null | sort -h[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[C[C[1@v[1@a[1@r
+[?2004l4.0K	/var/crash
+4.0K	/var/local
+4.0K	/var/mail
+4.0K	/var/opt
+4.0K	/var/snap
+12K	/var/www
+16K	/var/spool
+28K	/var/tmp
+1.4M	/var/backups
+45M	/var/log
+181M	/var/cache
+207M	/var/lib
+433M	/var
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ sudo du -h --max-depth=1 /var 2>/dev/null | sort -hr
+[?2004l433M	/var
+207M	/var/lib
+181M	/var/cache
+45M	/var/log
+1.4M	/var/backups
+28K	/var/tmp
+16K	/var/spool
+12K	/var/www
+4.0K	/var/snap
+4.0K	/var/opt
+4.0K	/var/mail
+4.0K	/var/local
+4.0K	/var/crash
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-23 20:12:23-03:00 [COMMAND_EXIT_CODE="0"]
