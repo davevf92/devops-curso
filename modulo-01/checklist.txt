@@ -22,6 +22,7 @@
 
 ==== DIAGNOSTICO DE PARTICION LLENA ====
 1- Identificar la particion llena
+	a: df -h
 2- Investigar desde el punto de montaje
 	a: sudo du -xh --max-depth=1 / 2>/dev/null | sort -hr
 	b: sudo du -xh --max-depth=1 /carpeta 2>/dev/null | sort -hr
