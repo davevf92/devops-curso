@@ -1,0 +1,36 @@
+==== DIAGNOSTICO SI SERVIDOR VA MAL ====
+1- Comprobar que el servidor este activo
+	a: systemctl status
+	b: ss -tulpn
+2- Si el servidor esta activo, realizar peticiones al puerto del mismo
+	a: curl al puerto
+3- Comprobar los logs, buscar el primer error que lanzo
+	a:journalctl -u servicio
+	b:sudo cat /var/log/servicio/error.log
+4- Revisar los recursos del servidor: Memoria y almacenamiento
+	a: df -h
+	b: free -h
+	c: uptime
+	d: top
+5- Revisar el historial de instalaciones y configuraciones
+	a: sudo cat /var/log/apt/history.log
+6- Aplicar las correcciones pertinentes
+
+7- Documentar el error y la solucion
+
+===== FIN =====
+
+==== DIAGNOSTICO DE PARTICION LLENA ====
+1- Identificar la particion llena
+2- Investigar desde el punto de montaje
+	a: sudo du -xh --max-depth=1 / 2>/dev/null | sort -hr
+	b: sudo du -xh --max-depth=1 /carpeta 2>/dev/null | sort -hr
+3- Investigar los logs
+	a: sudo ls -lh /var/log/servicio/
+	b: revisar los logs activos, los rotados y los comprimidos, revisar de ellso cual puede eliminarse
+4- En caso de el log activo, estar consumiendo demasiado, pues es necesario vaciarlo
+	a: sudo truncate -s 0 /var/log/servicio/access.log
+5- Verificar que se libero el espacio
+	a: df -h
+
+
