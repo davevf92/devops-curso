@@ -1,0 +1,982 @@
+Script started on 2026-12-25 17:43:09-03:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="237" LINES="63"]
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ # ===== TAREA A =====
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ # MO[Kontar el escenario
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ mldi[K[K[Kkdir -[ [K[Kp~[K ~/lab-linux/ciere-m1/{}l}o}g}s},} }[1P}.}c}a}c}h}e}-}a}p}p}
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ tree -I . ~/;a[K[Klab-linux/
+[?2004l[01;34m/home/davevf92/lab-linux/[0m
+├── [01;34mciere-m1[0m
+│   └── [01;34mlogs[0m
+├── [01;34mdisco[0m
+├── laboratorio-1-7.txt
+├── laboratorio-1-8.txt
+├── laboratorio-ev-1-6.txt
+├── [01;34mleccion-1-5[0m
+│   └── servidores.txt
+├── [01;34mlogs[0m
+│   ├── access-anonimo.log
+│   ├── access-copy.log
+│   ├── access.log
+│   ├── error.txt
+│   ├── errores-ls.txt
+│   ├── errores.log
+│   ├── ok.txt
+│   ├── resumen.txt
+│   └── salida.txt
+├── notas-copia.txt
+├── notas.txt
+├── [01;34mpermisos[0m
+│   └── permisos.txt
+├── [01;34mproyecto[0m
+│   ├── [01;34mconfig[0m
+│   │   └── app.conf
+│   ├── [01;34mlogs[0m
+│   │   └── app-2026.log
+│   └── [01;34msrc[0m
+│       └── app.py
+├── script_token.sh
+├── servidores.json
+└── [01;34mweb[0m
+    ├── [01;34mcss[0m
+    │   └── estilos.css
+    ├── [01;34mhtml[0m
+    │   └── index.html
+    └── [01;34mlogs[0m
+
+15 directories, 23 files
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ tree -I . ~/lab-linux/mkdir -p ~/lab-linux/ciere-m1/{logs,.cache-app}[26P# Montar el escenariomkdir -p ~/lab-linux/ciere-m1/{logs,.cache-app}[25Ptree -I . ~/lab-linux/[C[1@ [1@-[1@a
+[?2004l[01;34m/home/davevf92/lab-linux/[0m
+├── .env
+├── [01;34mciere-m1[0m
+│   ├── [01;34m.cache-app[0m
+│   └── [01;34mlogs[0m
+├── [01;34mdisco[0m
+├── laboratorio-1-7.txt
+├── laboratorio-1-8.txt
+├── laboratorio-ev-1-6.txt
+├── [01;34mleccion-1-5[0m
+│   └── servidores.txt
+├── [01;34mlogs[0m
+│   ├── access-anonimo.log
+│   ├── access-copy.log
+│   ├── access.log
+│   ├── error.txt
+│   ├── errores-ls.txt
+│   ├── errores.log
+│   ├── ok.txt
+│   ├── resumen.txt
+│   └── salida.txt
+├── notas-copia.txt
+├── notas.txt
+├── [01;34mpermisos[0m
+│   └── permisos.txt
+├── [01;34mproyecto[0m
+│   ├── [01;34mconfig[0m
+│   │   └── app.conf
+│   ├── [01;34mlogs[0m
+│   │   └── app-2026.log
+│   └── [01;34msrc[0m
+│       └── app.py
+├── script_token.sh
+├── servidores.json
+└── [01;34mweb[0m
+    ├── [01;34mcss[0m
+    │   └── estilos.css
+    ├── [01;34mhtml[0m
+    │   └── index.html
+    └── [01;34mlogs[0m
+
+16 directories, 24 files
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/devops-curso/modulo-01[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/devops-curso/modulo-01[00m$ cd ~/lab-linux/ciere-m1/
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ # crear el script de arrancque [K[K[K[K[Kque de la app
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat >sta[K[K[K start.sh << '[K[K'EOF\[K'
+[?2004l[?2004h> cd |$)[K([K[K[K"$(dirname "$0")"
+[?2004l[?2004h> echo "$(date) INFO arranzando en el puerto ${PORT:-8080}" >> logas/app.log
+[?2004l[?2004h> python3 -m http.server "$[^?P[K[K[KP[K{PORT:-8080}"  >> logas/servidor.log >2[K[K2>$[K%[K&1
+[?2004l[?2004h> EPF
+[?2004l[?2004h> EOF
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ vim start.sh 
+[?2004l[?1006;1000h[?1002h[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;63r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[63;1H"start.sh" 4L, 167B[2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[1;1H[38;5;130mcd[m [38;5;130m"[m[35m$([m[38;5;130mdirname[m[35m [m[38;5;130m"[m[35m$0[m[38;5;130m"[m[35m)[m[38;5;130m"
+echo[m[31m [m[38;5;130m"[m[35m$([m[38;5;130mdate[m[35m)[m[31m INFO arranzando en el puerto [m[35m${PORT[m[38;5;130m:-[m8080[35m}[m[38;5;130m"[m[31m [m[38;5;130m>>[m logas/app.log[2;75H[K[3;1Hpython3 [35m-m[m http.server [38;5;130m"[m[35m${PORT[m[38;5;130m:-[m8080[35m}[m[38;5;130m"[m  [38;5;130m>>[m logas/servidor.log [31m2[m[38;5;130m>&1[m[3;67H[K[4;1HEPF
+[94m~                                                                                                                                                                                                                                            [6;1H~                                                                                                                                                                                                                                            [7;1H~                                                                                                                                                                                                                                            [8;1H~                                                                                                                                                                                                                                            [9;1H~                                                                                                                                                                                                                                            [10;1H~                                                                                                                                                                                                                                            [11;1H~                                                                                                                                                                                                                                            [12;1H~                                                                                                                                                                                                                                            [13;1H~                                                                                                                                                                                                                                            [14;1H~                                                                                                                                                                                                                                            [15;1H~                                                                                                                                                                                                                                            [16;1H~                                                                                                                                                                                                                                            [17;1H~                                                                                                                                                                                                                                            [18;1H~                                                                                                                                                                                                                                            [19;1H~                                                                                                                                                                                                                                            [20;1H~                                                                                                                                                                                                                                            [21;1H~                                                                                                                                                                                                                                            [22;1H~                                                                                                                                                                                                                                            [23;1H~                                                                                                                                                                                                                                            [24;1H~                                                                                                                                                                                                                                            [25;1H~                                                                                                                                                                                                                                            [26;1H~                                                                                                                                                                                                                                            [27;1H~                                                                                                                                                                                                                                            [28;1H~                                                                                                                                                                                                                                            [29;1H~                                                                                                                                                                                                                                            [30;1H~                                                                                                                                                                                                                                            [31;1H~                                                                                                                                                                                                                                            [32;1H~                                                                                                                                                                                                                                            [33;1H~                                                                                                                                                                                                                                            [34;1H~                                                                                                                                                                                                                                            [35;1H~                                                                                                                                                                                                                                            [36;1H~                                                                                                                                                                                                                                            [37;1H~                                                                                                                                                                                                                                            [38;1H~                                                                                                                                                                                                                                            [39;1H~                                                                                                                                                                                                                                            [40;1H~                                                                                                                                                                                                                                            [41;1H~                                                                                                                                                                                                                                            [42;1H~                                                                                                                                                                                                                                            [43;1H~                                                                                                                                                                                                                                            [44;1H~                                                                                                                                                                                                                                            [45;1H~                                                                                                                                                                                                                                            [46;1H~                                                                                                                                                                                                                                            [47;1H~                                                                                                                                                                                                                                            [48;1H~                                                                                                                                                                                                                                            [49;1H~                                                                                                                                                                                                                                            [50;1H~                                                                                                                                                                                                                                            [51;1H~                                                                                                                                                                                                                                            [52;1H~                                                                                                                                                                                                                                            [53;1H~                                                                                                                                                                                                                                            [54;1H~                                                                                                                                                                                                                                            [55;1H~                                                                                                                                                                                                                                            [56;1H~                                                                                                                                                                                                                                            [57;1H~                                                                                                                                                                                                                                            [58;1H~                                                                                                                                                                                                                                            [59;1H~                                                                                                                                                                                                                                            [60;1H~                                                                                                                                                                                                                                            [61;1H~                                                                                                                                                                                                                                            [62;1H~                                                                                                                                                                                                                                            [m[63;220H1,1[11CAll[1;1H[?25h[?4m[?25l[63;210Hi[1;1H[63;210H [1;1H[63;1H[1m-- INSERT --[m[63;13H[K[63;220H1,1[11CAll[1;1H[?25h[?25l[63;220H2[2;1H[?25h[?25l[63;220H3[3;1H[?25h[?25l[63;220H4[4;1H[?25h[?25l[63;222H2[4;2H[?25h[?25l[63;222H3[4;3H[?25h[?25l[63;222H4[4;4H[?25h[?25l[4;3H[K[63;222H3[4;3H[?25h[?25l[4;2H[K[63;222H2[4;2H[?25h[?25l[4;1H[K[63;222H1[4;1H[?25h[?25l[94m~                                                                                                                                                                                                                                            [m[63;220H3,67[3;67H[?25h[63;1H[K[3;66H[?25l[63;210H^[[3;66H[63;210H  [3;67H[63;220H3,66[10CAll[3;66H[?25h[?25l[63;210H:[3;66H[63;210H[K[63;1H:[?25hwq[?25l[?1006;1000l[?1002l[?2004l[>4;m"start.sh" 3L, 163B written[23;2t[23;1t
+[?1004l[?2004l[?1l>[?1049l[23;0;0t[?25h[>4;m[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ chmod 640 start.sh
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ yes "2026-12-24 10:00:00 ERROR conexion a la base de datos rechzads[K[K[K[K[Khazada" | head -n 700000 > logas/app.logh[K
+[?2004lbash: logas/app.log: No such file or directory
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ yes "2026-12-24 10:00:00 ERROR conexion a la base de datos rechazada" | head -n 700000 > logas/app.log[C[C[1P
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ yes "2026-12-24 10:00:00 ERROR conexion a la base de datos rechazada" | head -n 700000 > logs/app.log[1P[1P[1@0[1@9[C[C[C[C[C[C[C[C[C[C[1P[1P[1P[1P[1@ [1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1P[1@I[1@N[1@F[1@O[1@ [1@p[1@e[1@t[1@i[1@c[1@i[1@o[1@n[1@ [1@a[1@t[1@e[1@n[1@d[1@i[1@d[1@a[C[C[C[C[C[C[C[C[C[C[C[1P[1@2[1@ [C[1P[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C.1
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ yes ""2"-"2"[1P"[1P"0"2"6"-"1"2"-"2"2" "0"9":"0"0":"0"0" "I"N"F"O" "p"e"t"i"c"i"o"n" "a"t"e"n"d"i"d"a"[C | head -n 200000 | gzin ? logas/app/log.2.zi[K[Kgz[1P
+[?2004lCommand 'gzin' not found, did you mean:
+  command 'gzip' from deb gzip (1.14-1~exp2ubuntu1.1)
+  command 'gcin' from deb gcin (2.9.4+dfsg1-6)
+Try: sudo apt install <deb name>
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ yes "2026-12-22 09:00:00 INFO peticion atendida" | head -n 200000 | gzin ? logs/app/log.2.gz[1P[1@p
+[?2004lgzip: ?: No such file or directory
+gzip: logs/app/log.2.gz: No such file or directory
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ yes "2026-12-22 09:00:00 INFO peticion atendida" | head -n 200000 | gzip ? logs/app/log.2.gz[1P[1@>
+[?2004lbash: logs/app/log.2.gz: No such file or directory
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ yes "2026-12-22 09:00:00 INFO peticion atendida" | head -n 200000 | gzip > logs/app/log.2.gz[1P[1@.
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ head -c 20M /dev/zero > .cache-app/cache.bin
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ for i in $(seq 40); do echo '10.0.0.7 - - [24/Dec/2026:10:00:00 -0200[K[K[K300] "GET /api/prodctos[K[K[K[Kuctos HTTP/1.1" 200 512'; done > logs/access.log
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ for i in $(aw[K[Kseq 12_[K) [K; do; done >> logs/aace[K[K[Kccess.log[C[1@ [1@e[1@c[1@h[1@o[1@ [C[1@;[C[1@;[1P[1P[1@'[1@'[1@1[1@0[1@.[1@0[1@.[1@0[1@.[1@6[1P[1@9[1@ [1@-[1@-[1P[1@ [1@-[1@ [1@[[1@2[1@4[1@/[1@S[1@w[1@c[1@/[1P[1P[1P[1P[1@D[1@e[1@s[1P[1@c[1@/[1@2[1@0[1@2[1@6[1@:[1@1[1@0[1@:[1@0[1@0[1@:[1@0[1@0[1@ [1P[1@5[C[C[C[C[1@-[1@0[1@3[1@0[1@0[1@][1@ [1@"[1@P[1@O[1@S[1@T[1@ [1@/[1@a[1@p[1@i[1@/[1@p[1@e[1@d[1@i[1@d[1@o[1@s[1@ [1@H[1@T[1@T[1@P[1@/[1@1[1@.[1@1[1@"[1@ [1@5[1@0[1@0[1@ [1@8[1@7[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ for i in $(seq 3) [K; do echo ''1'0'.'0'.'0'.'9' '-' '-' '['2'4'/'D'e'c'/'2'0'2'6':'1'0':'1'0':'0'0' '-'0'3'0'0']' '"'G'E'T' '/'a'p'i'/'p'r'o'd'u'c't'o's' 'H'T'T'P' '[1P'/'1'.'1'"' '2'0'0' '5'1'2'[C; done >> logs/access.log
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ for i in $(seq 7); do echo '10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87'; done >> logs/access.log
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ for i in $(seq 5); do echo '10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162'; done >> logs/access.log
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ for i in $(seq 10); do echo '10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615'; done >> logs/access.log
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ tree -a
+[?2004l[01;34m.[0m
+├── [01;34m.cache-app[0m
+│   └── cache.bin
+├── [01;34mlogs[0m
+│   ├── access.log
+│   ├── app.log
+│   ├── app.log.1
+│   └── [01;31mapp.log.2.gz[0m
+└── start.sh
+
+3 directories, 6 files
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ # ===== TAREA B - La app no arranca (permisos) =====
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ ./start.sh
+[?2004lbash: ./start.sh: Permission denied
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ ls -l start.sh
+[?2004l-rw-r----- 1 davevf92 davevf92 163 Dec 25 17:51 start.sh
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ chmod [K[K[K[K[K[Kls -l
+[?2004ltotal 8
+drwxr-xr-x 2 davevf92 davevf92 4096 Dec 25 18:03 [0m[01;34mlogs[0m
+-rw-r----- 1 davevf92 davevf92  163 Dec 25 17:51 start.sh
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cms[K[Khmod 740 start.sh 
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ ls - l[K[Kl;[K start.sh
+[?2004l-rwxr----- 1 davevf92 davevf92 163 Dec 25 17:51 [0m[01;32mstart.sh[0m
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ # ===== TAREA C - Arrancar en otro puerto ()v)a)r)i)a)b)l)e)s) )y) )p)r)o)c)e)s)o)s)[C =====
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ PORT=8081 ./start.sh &
+[?2004l[1] 1239
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ ./start.sh: line 2: logas/app.log: No such file or directory
+./start.sh: line 3: logas/servidor.log: No such file or directory
+^C[?2004l[?2004h[?2004l
+[1]+  Exit 1                     PORT=8081 ./start.sh
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat start.sh
+[?2004lcd "$(dirname "$0")"
+echo "$(date) INFO arranzando en el puerto ${PORT:-8080}" >> logas/app.log
+python3 -m http.server "${PORT:-8080}"  >> logas/servidor.log 2>&1
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ vim start.sh
+[?2004l[?1006;1000h[?1002h[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;63r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[63;1H"start.sh" 3L, 163B[2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[1;1H[38;5;130mcd[m [38;5;130m"[m[35m$([m[38;5;130mdirname[m[35m [m[38;5;130m"[m[35m$0[m[38;5;130m"[m[35m)[m[38;5;130m"
+echo[m[31m [m[38;5;130m"[m[35m$([m[38;5;130mdate[m[35m)[m[31m INFO arranzando en el puerto [m[35m${PORT[m[38;5;130m:-[m8080[35m}[m[38;5;130m"[m[31m [m[38;5;130m>>[m logas/app.log[2;75H[K[3;1Hpython3 [35m-m[m http.server [38;5;130m"[m[35m${PORT[m[38;5;130m:-[m8080[35m}[m[38;5;130m"[m  [38;5;130m>>[m logas/servidor.log [31m2[m[38;5;130m>&1[m[3;67H[K[4;1H[94m~                                                                                                                                                                                                                                            [5;1H~                                                                                                                                                                                                                                            [6;1H~                                                                                                                                                                                                                                            [7;1H~                                                                                                                                                                                                                                            [8;1H~                                                                                                                                                                                                                                            [9;1H~                                                                                                                                                                                                                                            [10;1H~                                                                                                                                                                                                                                            [11;1H~                                                                                                                                                                                                                                            [12;1H~                                                                                                                                                                                                                                            [13;1H~                                                                                                                                                                                                                                            [14;1H~                                                                                                                                                                                                                                            [15;1H~                                                                                                                                                                                                                                            [16;1H~                                                                                                                                                                                                                                            [17;1H~                                                                                                                                                                                                                                            [18;1H~                                                                                                                                                                                                                                            [19;1H~                                                                                                                                                                                                                                            [20;1H~                                                                                                                                                                                                                                            [21;1H~                                                                                                                                                                                                                                            [22;1H~                                                                                                                                                                                                                                            [23;1H~                                                                                                                                                                                                                                            [24;1H~                                                                                                                                                                                                                                            [25;1H~                                                                                                                                                                                                                                            [26;1H~                                                                                                                                                                                                                                            [27;1H~                                                                                                                                                                                                                                            [28;1H~                                                                                                                                                                                                                                            [29;1H~                                                                                                                                                                                                                                            [30;1H~                                                                                                                                                                                                                                            [31;1H~                                                                                                                                                                                                                                            [32;1H~                                                                                                                                                                                                                                            [33;1H~                                                                                                                                                                                                                                            [34;1H~                                                                                                                                                                                                                                            [35;1H~                                                                                                                                                                                                                                            [36;1H~                                                                                                                                                                                                                                            [37;1H~                                                                                                                                                                                                                                            [38;1H~                                                                                                                                                                                                                                            [39;1H~                                                                                                                                                                                                                                            [40;1H~                                                                                                                                                                                                                                            [41;1H~                                                                                                                                                                                                                                            [42;1H~                                                                                                                                                                                                                                            [43;1H~                                                                                                                                                                                                                                            [44;1H~                                                                                                                                                                                                                                            [45;1H~                                                                                                                                                                                                                                            [46;1H~                                                                                                                                                                                                                                            [47;1H~                                                                                                                                                                                                                                            [48;1H~                                                                                                                                                                                                                                            [49;1H~                                                                                                                                                                                                                                            [50;1H~                                                                                                                                                                                                                                            [51;1H~                                                                                                                                                                                                                                            [52;1H~                                                                                                                                                                                                                                            [53;1H~                                                                                                                                                                                                                                            [54;1H~                                                                                                                                                                                                                                            [55;1H~                                                                                                                                                                                                                                            [56;1H~                                                                                                                                                                                                                                            [57;1H~                                                                                                                                                                                                                                            [58;1H~                                                                                                                                                                                                                                            [59;1H~                                                                                                                                                                                                                                            [60;1H~                                                                                                                                                                                                                                            [61;1H~                                                                                                                                                                                                                                            [62;1H~                                                                                                                                                                                                                                            [m[63;220H3,66[10CAll[3;66H[?25h[?4m[?25l[63;210Hi[3;66H[63;210H [3;66H[63;1H[1m-- INSERT --[m[63;13H[K[63;220H3,66[10CAll[3;66H[?25h[?25l[63;223H5[3;65H[?25h[?25l[63;223H4[3;64H[?25h[?25l[63;223H3[3;63H[?25h[?25l[63;223H2[3;62H[?25h[?25l[63;223H1[3;61H[?25h[?25l[63;223H0[3;60H[?25h[?25l[63;222H59[3;59H[?25h[?25l[63;223H8[3;58H[?25h[?25l[63;223H7[3;57H[?25h[?25l[63;223H6[3;56H[?25h[?25l[63;223H5[3;55H[?25h[?25l[63;223H4[3;54H[?25h[?25l[63;223H3[3;53H[?25h[?25l[63;223H2[3;52H[?25h[?25l[63;223H1[3;51H[?25h[?25l[63;223H0[3;50H[?25h[?25l[63;222H49[3;49H[?25h[?25l[63;223H8[3;48H[?25h[?25ls/servidor.log [31m2[m[38;5;130m>&1[m[3;66H[K[63;223H7[3;47H[?25h[63;1H[K[3;46H[?25l[63;210H^[[3;46H[63;210H  [3;47H[63;220H3,46[10CAll[3;46H[?25h[?25l[63;210H:[3;46H[63;210H[K[63;1H:[?25hwq[?25l[?1006;1000l[?1002l[?2004l[>4;m"start.sh" 3L, 162B written[23;2t[23;1t
+[?1004l[?2004l[?1l>[?1049l[23;0;0t[?25h[>4;m[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ vim start.shcat[C[C[C[C[C[C[C[C[CPORT=8081 ./start.sh &
+[?2004l[1] 1246
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ ./start.sh: line 2: logas/app.log: No such file or directory
+^C[?2004l[?2004h[?2004l
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ PORT=8081 ./start.sh &[10Pvim start.shcat[C[C[C[C[C[C[C[C[C
+[?2004lcd "$(dirname "$0")"
+echo "$(date) INFO arranzando en el puerto ${PORT:-8080}" >> logas/app.log
+python3 -m http.server "${PORT:-8080}"  >> logs/servidor.log 2>&1
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ vid[Km start.sh
+[?2004l[?1006;1000h[?1002h[?1049h[22;0;0t[>4;2m[?1h=[?2004h[?1004h[1;63r[?12h[?12l[22;2t[22;1t[27m[23m[29m[m[H[2J[?25l[63;1H"start.sh" 3L, 162B[2;1H▽[6n[2;1H  [3;1HPzz\[0%m[6n[3;1H           [1;1H[>c]10;?]11;?[1;1H[38;5;130mcd[m [38;5;130m"[m[35m$([m[38;5;130mdirname[m[35m [m[38;5;130m"[m[35m$0[m[38;5;130m"[m[35m)[m[38;5;130m"
+echo[m[31m [m[38;5;130m"[m[35m$([m[38;5;130mdate[m[35m)[m[31m INFO arranzando en el puerto [m[35m${PORT[m[38;5;130m:-[m8080[35m}[m[38;5;130m"[m[31m [m[38;5;130m>>[m logas/app.log[2;75H[K[3;1Hpython3 [35m-m[m http.server [38;5;130m"[m[35m${PORT[m[38;5;130m:-[m8080[35m}[m[38;5;130m"[m  [38;5;130m>>[m logs/servidor.log [31m2[m[38;5;130m>&1[m[3;66H[K[4;1H[94m~                                                                                                                                                                                                                                            [5;1H~                                                                                                                                                                                                                                            [6;1H~                                                                                                                                                                                                                                            [7;1H~                                                                                                                                                                                                                                            [8;1H~                                                                                                                                                                                                                                            [9;1H~                                                                                                                                                                                                                                            [10;1H~                                                                                                                                                                                                                                            [11;1H~                                                                                                                                                                                                                                            [12;1H~                                                                                                                                                                                                                                            [13;1H~                                                                                                                                                                                                                                            [14;1H~                                                                                                                                                                                                                                            [15;1H~                                                                                                                                                                                                                                            [16;1H~                                                                                                                                                                                                                                            [17;1H~                                                                                                                                                                                                                                            [18;1H~                                                                                                                                                                                                                                            [19;1H~                                                                                                                                                                                                                                            [20;1H~                                                                                                                                                                                                                                            [21;1H~                                                                                                                                                                                                                                            [22;1H~                                                                                                                                                                                                                                            [23;1H~                                                                                                                                                                                                                                            [24;1H~                                                                                                                                                                                                                                            [25;1H~                                                                                                                                                                                                                                            [26;1H~                                                                                                                                                                                                                                            [27;1H~                                                                                                                                                                                                                                            [28;1H~                                                                                                                                                                                                                                            [29;1H~                                                                                                                                                                                                                                            [30;1H~                                                                                                                                                                                                                                            [31;1H~                                                                                                                                                                                                                                            [32;1H~                                                                                                                                                                                                                                            [33;1H~                                                                                                                                                                                                                                            [34;1H~                                                                                                                                                                                                                                            [35;1H~                                                                                                                                                                                                                                            [36;1H~                                                                                                                                                                                                                                            [37;1H~                                                                                                                                                                                                                                            [38;1H~                                                                                                                                                                                                                                            [39;1H~                                                                                                                                                                                                                                            [40;1H~                                                                                                                                                                                                                                            [41;1H~                                                                                                                                                                                                                                            [42;1H~                                                                                                                                                                                                                                            [43;1H~                                                                                                                                                                                                                                            [44;1H~                                                                                                                                                                                                                                            [45;1H~                                                                                                                                                                                                                                            [46;1H~                                                                                                                                                                                                                                            [47;1H~                                                                                                                                                                                                                                            [48;1H~                                                                                                                                                                                                                                            [49;1H~                                                                                                                                                                                                                                            [50;1H~                                                                                                                                                                                                                                            [51;1H~                                                                                                                                                                                                                                            [52;1H~                                                                                                                                                                                                                                            [53;1H~                                                                                                                                                                                                                                            [54;1H~                                                                                                                                                                                                                                            [55;1H~                                                                                                                                                                                                                                            [56;1H~                                                                                                                                                                                                                                            [57;1H~                                                                                                                                                                                                                                            [58;1H~                                                                                                                                                                                                                                            [59;1H~                                                                                                                                                                                                                                            [60;1H~                                                                                                                                                                                                                                            [61;1H~                                                                                                                                                                                                                                            [62;1H~                                                                                                                                                                                                                                            [m[63;220H3,46[10CAll[3;46H[?25h[?4m[?25l[63;210Hi[3;46H[63;210H [3;46H[63;1H[1m-- INSERT --[m[63;13H[K[63;220H3,46[10CAll[3;46H[?25h[?25l[63;223H7[3;47H[?25h[?25l[63;220H2[2;47H[?25h[?25l[63;223H8[2;48H[?25h[?25l[63;223H9[2;49H[?25h[?25l[63;222H50[2;50H[?25h[?25l[63;223H1[2;51H[?25h[?25l[63;223H2[2;52H[?25h[?25l[63;223H3[2;53H[?25h[?25l[63;223H4[2;54H[?25h[?25l[63;223H5[2;55H[?25h[?25l[2;45H[35m[106m{[10C}[m[63;223H6[2;56H[?25h[?25l[63;223H7[2;57H[?25h[?25l[2;45H[35m{[10C}[m[63;223H8[2;58H[?25h[?25l[63;223H9[2;59H[?25h[?25l[63;222H60[2;60H[?25h[?25l[63;223H1[2;61H[?25h[?25l[63;223H2[2;62H[?25h[?25l[63;223H3[2;63H[?25h[?25l[63;223H4[2;64H[?25h[?25l[63;223H5[2;65H[?25h[?25l[63;223H6[2;66H[?25h[?25l[63;223H7[2;67H[?25h[?25l[63;223H6[2;66H[?25h[?25ls/app.log[2;74H[K[63;223H5[2;65H[?25h[63;1H[K[2;64H[?25l[63;210H^[[2;64H[63;210H  [2;65H[63;220H2,64[10CAll[2;64H[?25h[?25l[63;210H:[2;64H[63;210H[K[63;1H:[?25hwq[?25l[?1006;1000l[?1002l[?2004l[>4;m"start.sh" 3L, 161B written[23;2t[23;1t
+[?1004l[?2004l[?1l>[?1049l[23;0;0t[?25h[>4;m[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat start.sh 
+[?2004lcd "$(dirname "$0")"
+echo "$(date) INFO arranzando en el puerto ${PORT:-8080}" >> logs/app.log
+python3 -m http.server "${PORT:-8080}"  >> logs/servidor.log 2>&1
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat start.sh [1Pvim start.sh[K^C[?2004l[?2004h[?2004l
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ PORT[K[K[K[Kehc[K[Kcho $PORT
+[?2004l
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ po[K[KPORT=8081 .st[K[K/start.sh &
+[?2004l[2] 1255
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ jobs
+[?2004l[1]-  Running                    PORT=8081 ./start.sh &
+[2]+  Exit 1                     PORT=8081 ./start.sh
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ ss -tlpn | grep :8081
+[?2004lLISTEN 0      5            0.0.0.0[01;31m[K:8081[m[K      0.0.0.0:*    users:(("python3",pid=1249,fd=3))
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ curl -I http://localhost:8081
+[?2004lHTTP/1.0 200 OK
+[1mServer[0m: SimpleHTTP/0.6 Python/3.14.4
+[1mDate[0m: Fri, 25 Dec 2026 21:31:48 GMT
+[1mContent-type[0m: text/html; charset=utf-8
+[1mContent-Length[0m: 379
+
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ echo $PORT
+[?2004l
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ # ===== TAREA D =[K- Los clientes ven errores (analisis de texto) =====
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ # cuantas lineas tiene[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kwc -l logs/access.log 
+[?2004l77 logs/access.log
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log 
+[?2004l10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.9 - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.9 - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat acc[K[K[Klogs/access.log | sort -r
+[?2004l10.0.0.9 - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.9 - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.9 - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log | sort -rh
+[?2004l10.0.0.9 - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.9 - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.9 - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log | sort -rh[K[Kn
+[?2004l10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.9 - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.9 - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log | sort -n | uniq -c
+[?2004l      5 10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+     10 10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+      7 10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+     40 10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+     12 10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+      3 10.0.0.9 - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log | sort -n | uniq -c[C[C[1@|[1@ [1@a[1@w[1@k[1@ [1@$[1@1
+[?2004lUsage: awk [POSIX or GNU style options] -f progfile [--] file ...
+Usage: awk [POSIX or GNU style options] [--] 'program' file ...
+POSIX options:		GNU long options: (standard)
+	-f progfile		--file=progfile
+	-F fs			--field-separator=fs
+	-v var=val		--assign=var=val
+Short options:		GNU long options: (extensions)
+	-b			--characters-as-bytes
+	-c			--traditional
+	-C			--copyright
+	-d[file]		--dump-variables[=file]
+	-D[file]		--debug[=file]
+	-e 'program-text'	--source='program-text'
+	-E file			--exec=file
+	-g			--gen-pot
+	-h			--help
+	-i includefile		--include=includefile
+	-I			--trace
+	-k			--csv
+	-l library		--load=library
+	-L[fatal|invalid|no-ext]	--lint[=fatal|invalid|no-ext]
+	-M			--bignum
+	-N			--use-lc-numeric
+	-n			--non-decimal-data
+	-o[file]		--pretty-print[=file]
+	-O			--optimize
+	-p[file]		--profile[=file]
+	-P			--posix
+	-r			--re-interval
+	-s			--no-optimize
+	-S			--sandbox
+	-t			--lint-old
+	-V			--version
+
+To report bugs, use the `gawkbug' program.
+For full instructions, see the node `Bugs' in `gawk.info'
+which is section `Reporting Problems and Bugs' in the
+printed version.  This same information may be found at
+https://www.gnu.org/software/gawk/manual/html_node/Bugs.html.
+PLEASE do NOT try to report bugs by posting in comp.lang.awk,
+or by using a web forum such as Stack Overflow.
+
+Source code for gawk may be obtained from
+https://ftp.gnu.org/gnu/gawk/gawk-5.3.2.tar.gz
+
+gawk is a pattern scanning and processing language.
+By default it reads standard input and writes standard output.
+
+Examples:
+	awk '{ sum += $1 }; END { print sum }' file
+	awk -F: '{ print $1 }' /etc/passwd
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log | sort -n | awk $1| uniq -c[1P[1P[1@'[1@p[1@r[1@i[1@n[1@t[1@ [1@$[1@1[1P[1P[1P[1P[1P[1P[1P[1P[1P[1@'[1@'[1@{[1@}[1@p[1@r[1@i[1@n[1@t[1@ [1@$[1@1
+[?2004l     15 10.0.0.2
+      7 10.0.0.4
+     40 10.0.0.7
+     15 10.0.0.9
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log | sort -n | awk '{print $1}'| uniq -c | sort -r
+[?2004l     40 10.0.0.7
+     15 10.0.0.9
+     15 10.0.0.2
+      7 10.0.0.4
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log | sort -n | awk '{print $1}'| uniq -c | sort -r[Kn
+[?2004l      7 10.0.0.4
+     15 10.0.0.2
+     15 10.0.0.9
+     40 10.0.0.7
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log | sort -n | awk '{print $1}'| uniq -c | sort -n | tail -1
+[?2004l     40 10.0.0.7
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log  "[K| grep " 500 "
+[?2004l10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1"[01;31m[K 500 [m[K87
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log  | grep " 500 " | sort -n
+[?2004l10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log  | grep " 500 " | sort -n | unic -c[K[K[K[Kq - [Kc
+[?2004l      7 10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+     12 10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log  | grep " 500 " | sort -n | uniq -c | tail -1
+[?2004l     12 10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log | grep |[K" 400 " | wc -l
+[?2004l0
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log | grep " 400 " | wc -l[K[K[K[K[K[K[K
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log | grep " 400 " [1P[1@4[C[C[C
+[?2004l10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1"[01;31m[K 404 [m[K162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1"[01;31m[K 404 [m[K162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1"[01;31m[K 404 [m[K162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1"[01;31m[K 404 [m[K162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1"[01;31m[K 404 [m[K162
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log | grep " 404 " | wc -l
+[?2004l5
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ sed -e ''s'/'(')'[1@[[1@][1@0[1@-[1@9[C[1@{[1@}[1@1[1@-[1@3[C[1@\[1@.[C{'}'[1@9[1P[1@3[C(')'[1@[[1@0[1@-[1@9[C{'}'[1@1[1@-[1@3[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ sed -e 's/([0-9]{1-3}\.){3}([0-9){1-3}'[C[C[C[C[1P[1@][1P[C[C[C[C[C[C[C[C[1P[1@,[1P[1@,[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C/'*'.'*'.'*'.'*'/'g'[C acce[K[K[K[Klogs/access.log logs/access.log [1@-[1@c[1@o[1@p[1@y[1P[1@E[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C
+[?2004l*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+*.*.*.* - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+*.*.*.* - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+*.*.*.* - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+*.*.*.* - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+sed: can't read logs/access-copy.log: No such file or directory
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ sed -E 's/([0-9]{1,3}\.){3}[0-9]{1,3}/*.*.*.*/g' logs/access.log logs/access-copy.log [C[1@ [1@>[C[1@ [1P
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log 
+[?2004l10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.9 - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.9 - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.9 - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.4 - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+10.0.0.2 - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log [68@sed -E 's/([0-9]{1,3}\.){3}[0-9]{1,3}/*.*.*.*/g' logs/access.log > logs/access-copy[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[Ccat logs/access.log [K[C[1@.[1@c[1@o[1@p[1@y
+[?2004lcat: logs/access.copy.log: No such file or directory
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.copy.log [1P[1@-
+[?2004l*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:05:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:10:00 -0300] "POST /api/pedidos HTTP/1.1" 500 87
+*.*.*.* - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+*.*.*.* - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+*.*.*.* - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+*.*.*.* - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+*.*.*.* - - [24/Dec/2026:10:15:00 -0300] "GET /api/ofertas HTTP/1.1" 404 162
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+*.*.*.* - - [24/Dec/2026:10:16:00 -0300] "GET / HTTP/1.1" 200 615
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access-copy.log [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kca[K[Kac[K[Klogs/access.log |[K[K|[K[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat logs/access.log[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kcat logs/access.log |head[1@ [C[C[C[C-[K -3
+[?2004l10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+10.0.0.7 - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cat acc[K[K[Klogs/access-copy.log | head -3
+[?2004l*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+*.*.*.* - - [24/Dec/2026:10:00:00 -0300] "GET /api/productos HTTP/1.1" 200 512
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ # ===== TAREA 3 - EL disco es[K[Kse llena (discos [K[K y logs) =====
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ du -aj[Kj[Kh | sort -rn
+[?2004l71M	.
+51M	./logs
+43M	./logs/app.log
+28K	./logs/app.log.2.gz
+21M	./.cache-app
+20M	./.cache-app/cache.bin
+8.3M	./logs/app.log.1
+8.0K	./logs/access.log
+8.0K	./logs/access-copy.log
+4.0K	./start.sh
+4.0K	./logs/servidor.log
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cd logs/
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1/logs[00m$ du -ah
+[?2004l43M	./app.log
+8.0K	./access-copy.log
+4.0K	./servidor.log
+28K	./app.log.2.gz
+8.3M	./app.log.1
+8.0K	./access.log
+51M	.
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1/logs[00m$ gzip app.log.1 
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1/logs[00m$ cd[K[K# sa[K[Ksalvo en [K[Kl log activo, para si en el ejercicio lo necesito poder reutilizaro[Klo
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1/logs[00m$ cp acc[K[Kpp.log ~/lab-linux/co[Kiere-m1/[Kapp.log-copy[1@/
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1/logs[00m$ truncate -s 0 acc[K[Kpp.log
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1/logs[00m$ du -ah
+[?2004l0	./app.log
+8.0K	./access-copy.log
+4.0K	./servidor.log
+28K	./app.log.2.gz
+8.0K	./access.log
+28K	./app.log.1.gz
+80K	.
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1/logs[00m$ # ===== TARES[KA F - De donde viene? (paquetes) =====
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1/logs[00m$ type python3
+[?2004lpython3 is /usr/bin/python3
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1/logs[00m$ dpkg -s python3
+[?2004lPackage: python3
+Status: install ok installed
+Priority: important
+Section: python
+Installed-Size: 80
+Maintainer: Ubuntu Developers <ubuntu-devel-discuss@lists.ubuntu.com>
+Architecture: amd64
+Multi-Arch: allowed
+Source: python3-defaults
+Version: 3.14.3-0ubuntu2
+Replaces: python3-minimal (<< 3.1.2-2)
+Provides: python3-profiler, python3-supported-max (= 3.14), python3-supported-min (= 3.14)
+Depends: python3.14 (>= 3.14.3), libpython3-stdlib (= 3.14.3-0ubuntu2)
+Pre-Depends: python3-minimal (= 3.14.3-0ubuntu2)
+Suggests: python3-doc (>= 3.14.3-0ubuntu2), python3-tk (>= 3.14.3), python3-venv (>= 3.14.3-0ubuntu2)
+Conflicts: python3-distutils
+Description: interactive high-level object-oriented language (default python3 version)
+ Python, the high-level, interactive object oriented language,
+ includes an extensive class library with lots of goodies for
+ network programming, system administration, sounds and graphics.
+ .
+ This package is a dependency package, which depends on Debian's default
+ Python 3 version (currently v3.14).
+Homepage: https://www.python.org/
+Original-Maintainer: Matthias Klose <doko@debian.org>
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1/logs[00m$ # ===== TAREA G - apagar [K[K[K[K[K[K[KApagar y limpiar =====
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1/logs[00m$ ss -ltnp
+[?2004lState            Recv-Q           Send-Q                     Local Address:Port                     Peer Address:Port           Process                                      
+LISTEN           0                5                                0.0.0.0:8081                          0.0.0.0:*               users:(("python3",pid=1249,fd=3))           
+LISTEN           0                4096                       127.0.0.53%lo:53                            0.0.0.0:*                                                           
+LISTEN           0                4096                          127.0.0.54:53                            0.0.0.0:*                                                           
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1/logs[00m$ kill -15 1249
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1/logs[00m$ Terminated                 python3 -m http.server "${PORT:-8080}" >> logs/servidor.log 2>&1
+kill -15 1249[5Pss -ltnp[K[K[K[K[K[K[K[K
+[?2004l[1]+  Exit 143                   PORT=8081 ./start.sh  (wd: ~/lab-linux/ciere-m1)
+(wd now: ~/lab-linux/ciere-m1/logs)
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1/logs[00m$ kill -15 1249[5Pss -ltnp
+[?2004lState               Recv-Q              Send-Q                            Local Address:Port                             Peer Address:Port              Process              
+LISTEN              0                   4096                              127.0.0.53%lo:53                                    0.0.0.0:*                                      
+LISTEN              0                   4096                                 127.0.0.54:53                                    0.0.0.0:*                                      
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1/logs[00m$ ss -ltnp 'sport = :8081'
+[?2004lState              Recv-Q              Send-Q                             Local Address:Port                             Peer Address:Port              Process              
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1/logs[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1/logs[00m$ cd ..
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/ciere-m1[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/ciere-m1[00m$ cd ..
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ ls ~[Kciere-m1/
+[?2004lapp.log-copy  [0m[01;34mlogs[0m  [01;32mstart.sh[0m
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ ls -a cio[Kere-m1/
+[?2004l[0m[01;34m.[0m  [01;34m..[0m  [01;34m.cache-app[0m  app.log-copy  [01;34mlogs[0m  [01;32mstart.sh[0m
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ rm -r ciere-m1/[K
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ ls -a
+[?2004l[0m[01;34m.[0m   .env   laboratorio-1-7.txt  laboratorio-ev-1-6.txt  [01;34mlogs[0m             notas.txt  [01;34mproyecto[0m         servidores.json
+[01;34m..[0m  [01;34mdisco[0m  laboratorio-1-8.txt  [01;34mleccion-1-5[0m             notas-copia.txt  [01;34mpermisos[0m   script_token.sh  [01;34mweb[0m
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-26 15:53:26-03:00 [COMMAND_EXIT_CODE="0"]
