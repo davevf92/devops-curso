@@ -1,0 +1,84 @@
+Script started on 2026-12-27 16:18:41-03:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="98" LINES="42"]
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ # ==== PARTE 1 ====
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ip -br a
+[?2004l[1;36mlo               [0mUNKNOWN        [1;35m127.0.0.1[0m/8 [1;94m::1[0m/128 
+[1;36meth0             [0m[1;32mUP             [0m[1;35m172.18.118.170[0m/20 [1;94mfe80::215:5dff:fe0a:e8d0[0m/64 
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ip a show eth0
+[?2004l2: [1;36meth0: [0m<BROADCAST,MULTICAST,UP,LOWER_UP> mtu 1500 qdisc mq state [1;32mUP [0mgroup default qlen 1000
+    link/ether [1;33m00:15:5d:0a:e8:d0[0m brd [1;33mff:ff:ff:ff:ff:ff[0m
+    altname enx00155d0ae8d0
+    inet [1;35m172.18.118.170[0m/20 brd [1;35m172.18.127.255 [0mscope global eth0
+       valid_lft forever preferred_lft forever
+    inet6 [1;94mfe80::215:5dff:fe0a:e8d0[0m/64 scope link proto kernel_ll 
+       valid_lft forever preferred_lft forever
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ip route
+[?2004ldefault via [1;35m172.18.112.1 [0mdev [1;36meth0 [0mproto kernel onlink 
+[1;35m172.18.112.0/20 [0mdev [1;36meth0 [0mproto kernel scope link src [1;35m172.18.118.170 [0m
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ip rout get 1.1.1.1
+[?2004l[1;35m1.1.1.1 [0mvia [1;35m172.18.112.1 [0mdev [1;36meth0 [0msrc [1;35m172.18.118.170 [0muid 1000 
+    cache 
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ip route get 127.0.0.1
+[?2004llocal [1;35m127.0.0.1 [0mdev [1;36mlo [0msrc [1;35m127.0.0.1 [0muid 1000 
+    cache <local> 
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ # ==== PAER[K[KRTE 2 ====
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ipcalc 192.168.1.20/24
+[?2004l[mAddress:   [34m192.168.1.20         [33m11000000[m.[33m10101000[m.[33m00000001[m.[33m 00010100[m
+[mNetmask:   [34m255.255.255.0 = 24   [31m11111111[m.[31m11111111[m.[31m11111111[m.[31m 00000000[m
+[mWildcard:  [34m0.0.0.255            [33m00000000[m.[33m00000000[m.[33m00000000[m.[33m 11111111[m
+=>
+[mNetwork:   [34m192.168.1.0/24       [35m110[33m00000[m.[33m10101000[m.[33m00000001[m.[33m 00000000[m
+[mHostMin:   [34m192.168.1.1          [33m11000000[m.[33m10101000[m.[33m00000001[m.[33m 00000001[m
+[mHostMax:   [34m192.168.1.254        [33m11000000[m.[33m10101000[m.[33m00000001[m.[33m 11111110[m
+[mBroadcast: [34m192.168.1.255        [33m11000000[m.[33m10101000[m.[33m00000001[m.[33m 11111111[m
+[mHosts/Net: [34m254                   [35mClass C[m, Private Internet
+
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ipcalc 10.0.0.0/16
+[?2004l[mAddress:   [34m10.0.0.0             [33m00001010[m.[33m00000000[m.[33m 00000000[m.[33m00000000[m
+[mNetmask:   [34m255.255.0.0 = 16     [31m11111111[m.[31m11111111[m.[31m 00000000[m.[31m00000000[m
+[mWildcard:  [34m0.0.255.255          [33m00000000[m.[33m00000000[m.[33m 11111111[m.[33m11111111[m
+=>
+[mNetwork:   [34m10.0.0.0/16          [35m0[33m0001010[m.[33m00000000[m.[33m 00000000[m.[33m00000000[m
+[mHostMin:   [34m10.0.0.1             [33m00001010[m.[33m00000000[m.[33m 00000000[m.[33m00000001[m
+[mHostMax:   [34m10.0.255.254         [33m00001010[m.[33m00000000[m.[33m 11111111[m.[33m11111110[m
+[mBroadcast: [34m10.0.255.255         [33m00001010[m.[33m00000000[m.[33m 11111111[m.[33m11111111[m
+[mHosts/Net: [34m65534                 [35mClass A[m, Private Internet
+
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ipcalc 10.0.1.0/28
+[?2004l[mAddress:   [34m10.0.1.0             [33m00001010[m.[33m00000000[m.[33m00000001[m.[33m0000 0000[m
+[mNetmask:   [34m255.255.255.240 = 28 [31m11111111[m.[31m11111111[m.[31m11111111[m.[31m1111 0000[m
+[mWildcard:  [34m0.0.0.15             [33m00000000[m.[33m00000000[m.[33m00000000[m.[33m0000 1111[m
+=>
+[mNetwork:   [34m10.0.1.0/28          [35m0[33m0001010[m.[33m00000000[m.[33m00000001[m.[33m0000 0000[m
+[mHostMin:   [34m10.0.1.1             [33m00001010[m.[33m00000000[m.[33m00000001[m.[33m0000 0001[m
+[mHostMax:   [34m10.0.1.14            [33m00001010[m.[33m00000000[m.[33m00000001[m.[33m0000 1110[m
+[mBroadcast: [34m10.0.1.15            [33m00001010[m.[33m00000000[m.[33m00000001[m.[33m0000 1111[m
+[mHosts/Net: [34m14                    [35mClass A[m, Private Internet
+
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ipcalc 172.20.5.9/20
+[?2004l[mAddress:   [34m172.20.5.9           [33m10101100[m.[33m00010100[m.[33m0000 0101[m.[33m00001001[m
+[mNetmask:   [34m255.255.240.0 = 20   [31m11111111[m.[31m11111111[m.[31m1111 0000[m.[31m00000000[m
+[mWildcard:  [34m0.0.15.255           [33m00000000[m.[33m00000000[m.[33m0000 1111[m.[33m11111111[m
+=>
+[mNetwork:   [34m172.20.0.0/20        [35m10[33m101100[m.[33m00010100[m.[33m0000 0000[m.[33m00000000[m
+[mHostMin:   [34m172.20.0.1           [33m10101100[m.[33m00010100[m.[33m0000 0000[m.[33m00000001[m
+[mHostMax:   [34m172.20.15.254        [33m10101100[m.[33m00010100[m.[33m0000 1111[m.[33m11111110[m
+[mBroadcast: [34m172.20.15.255        [33m10101100[m.[33m00010100[m.[33m0000 1111[m.[33m11111111[m
+[mHosts/Net: [34m4094                  [35mClass B[m, Private Internet
+
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ # v[K==== PARTE 3 ====
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ping -c 4 1.1.1.1
+[?2004lPING 1.1.1.1 (1.1.1.1) 56(84) bytes of data.
+64 bytes from 1.1.1.1: icmp_seq=1 ttl=53 time=14.1 ms
+64 bytes from 1.1.1.1: icmp_seq=2 ttl=53 time=12.1 ms
+64 bytes from 1.1.1.1: icmp_seq=3 ttl=53 time=11.6 ms
+64 bytes from 1.1.1.1: icmp_seq=4 ttl=53 time=12.1 ms
+
+--- 1.1.1.1 ping statistics ---
+4 packets transmitted, 4 received, 0% packet loss, time 3005ms
+rtt min/avg/max/mdev = 11.551/12.474/14.084/0.959 ms
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ curl -4 -s -w '\n' https://ifconfig.me |  sed -E ''s'/'\'.'['0'-'9']'+'\'.'['0'-'9']'+'$'/'.'x'.'x'/'[C
+[?2004l167.56.x.x
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-27 16:22:45-03:00 [COMMAND_EXIT_CODE="0"]
