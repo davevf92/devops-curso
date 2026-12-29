@@ -1,0 +1,172 @@
+Script started on 2026-12-27 20:12:06-03:00 [TERM="xterm-256color" TTY="/dev/pts/2" COLUMNS="85" LINES="42"]
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ #===[K[K[K ===== LABORATORIO =====
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ # ==== PARTE 1 ====
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ss -tln[Kpn
+[?2004lState    Recv-Q   Send-Q      Local Address:Port       Peer Address:Port   Process   
+LISTEN   0        4096        127.0.0.53%lo:53              0.0.0.0:*                
+LISTEN   0        4096           127.0.0.54:53              0.0.0.0:*                
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ss -ulpn
+[?2004lState    Recv-Q   Send-Q      Local Address:Port       Peer Address:Port   Process   
+UNCONN   0        0              127.0.0.54:53              0.0.0.0:*                
+UNCONN   0        0           127.0.0.53%lo:53              0.0.0.0:*                
+UNCONN   0        0               127.0.0.1:323             0.0.0.0:*                
+UNCONN   0        0               127.0.0.1:323             0.0.0.0:*                
+UNCONN   0        0                   [::1]:323                [::]:*                
+UNCONN   0        0                   [::1]:323                [::]:*                
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ # ==== PARTE 2 ====
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ pythi[Kon3 -m http.server 8080  --bind 127.0.0.1 > http-local.log 2>&1 &
+[?2004l[1] 8655
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ss -lp[K[Ktlpn
+[?2004lState      Recv-Q     Send-Q         Local Address:Port         Peer Address:Port    Process                                                                              
+LISTEN     0          5                  127.0.0.1:8080              0.0.0.0:*        users:(("python3",pid=8655,fd=3))                                                   
+LISTEN     0          4096           127.0.0.53%lo:53                0.0.0.0:*                                                                                            
+LISTEN     0          4096              127.0.0.54:53                0.0.0.0:*                                                                                            
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ss -tlpn | grep :8080
+[?2004lLISTEN 0      5          127.0.0.1[01;31m[K:8080[m[K      0.0.0.0:*    users:(("python3",pid=8655,fd=3))
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ IP=$()i)p) )-)[1P)[1P)[1P)[1P)[1P)[1P)[K[K[K[Kip -4 -br a show eth0
+[?2004l[1;36meth0             [0m[1;32mUP             [0m[1;35m172.18.118.170[0m/20 
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ip -4 -br a show eth0 | awk '[[K{print $3}'
+[?2004l172.18.118.170/20
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ip -4 -br a show eth0 | awk '{print $3}' | cut -d [K/ -f1
+[?2004l172.18.118.170
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ip -4 -br a show eth0 | awk '{print $3}' | cut -d/ -f1)[1@I[1@P[1@=[1@$[1@(
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ echo #IP
+[?2004l
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ echo #IP[1P[1@$
+[?2004l172.18.118.170
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ curl -I http://127.0.0.1:8080
+[?2004lHTTP/1.0 200 OK
+[1mServer[0m: SimpleHTTP/0.6 Python/3.14.4
+[1mDate[0m: Sun, 27 Dec 2026 23:20:05 GMT
+[1mContent-type[0m: text/html; charset=utf-8
+[1mContent-Length[0m: 309
+
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ curl -I http://$IP:8080
+[?2004lcurl: (7) Failed to connect to 172.18.118.170 port 8080 after 1 ms: Could not connect to server
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ jobs
+[?2004l[1]+  Running                    python3 -m http.server 8080 --bind 127.0.0.1 > http-local.log 2>&1 &
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ kill %1
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ kill %1[3Pjobs
+[?2004l[1]+  Terminated                 python3 -m http.server 8080 --bind 127.0.0.1 > http-local.log 2>&1
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ python3 -m http://[K[K[K.server 8080 > http-log[K[K[Ktodas.log 2>$[K&1 &
+[?2004l[1] 8705
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ss -tlpn | grep :8080
+[?2004lLISTEN 0      5            0.0.0.0[01;31m[K:8080[m[K      0.0.0.0:*    users:(("python3",pid=8705,fd=3))
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ curl 0[K-I http://$IP:8080
+[?2004lHTTP/1.0 200 OK
+[1mServer[0m: SimpleHTTP/0.6 Python/3.14.4
+[1mDate[0m: Sun, 27 Dec 2026 23:24:03 GMT
+[1mContent-type[0m: text/html; charset=utf-8
+[1mContent-Length[0m: 362
+
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ python [K3 -m http.server 8080
+[?2004lTraceback (most recent call last):
+  File [35m"<frozen runpy>"[0m, line [35m198[0m, in [35m_run_module_as_main[0m
+  File [35m"<frozen runpy>"[0m, line [35m88[0m, in [35m_run_code[0m
+  File [35m"/usr/lib/python3.14/http/server.py"[0m, line [35m1432[0m, in [35m<module>[0m
+    [31mtest[0m[1;31m([0m
+    [31m~~~~[0m[1;31m^[0m
+        [1;31mHandlerClass=handler_class,[0m
+        [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+    ...<6 lines>...
+        [1;31mtls_password=tls_key_password,[0m
+        [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+    [1;31m)[0m
+    [1;31m^[0m
+  File [35m"/usr/lib/python3.14/http/server.py"[0m, line [35m1348[0m, in [35mtest[0m
+    server = ServerClass(addr, HandlerClass)
+  File [35m"/usr/lib/python3.14/socketserver.py"[0m, line [35m457[0m, in [35m__init__[0m
+    [31mself.server_bind[0m[1;31m()[0m
+    [31m~~~~~~~~~~~~~~~~[0m[1;31m^^[0m
+  File [35m"/usr/lib/python3.14/http/server.py"[0m, line [35m1419[0m, in [35mserver_bind[0m
+    return [31msuper().server_bind[0m[1;31m()[0m
+           [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^[0m
+  File [35m"/usr/lib/python3.14/http/server.py"[0m, line [35m148[0m, in [35mserver_bind[0m
+    [31msocketserver.TCPServer.server_bind[0m[1;31m(self)[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+  File [35m"/usr/lib/python3.14/socketserver.py"[0m, line [35m478[0m, in [35mserver_bind[0m
+    [31mself.socket.bind[0m[1;31m(self.server_address)[0m
+    [31m~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^[0m
+[1;35mOSError[0m: [35m[Errno 98] Address already in use[0m
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ python3 -m http.server 8080^?[K[K[K
+[?2004lTraceback (most recent call last):
+  File [35m"<frozen runpy>"[0m, line [35m198[0m, in [35m_run_module_as_main[0m
+  File [35m"<frozen runpy>"[0m, line [35m88[0m, in [35m_run_code[0m
+  File [35m"/usr/lib/python3.14/http/server.py"[0m, line [35m1432[0m, in [35m<module>[0m
+    [31mtest[0m[1;31m([0m
+    [31m~~~~[0m[1;31m^[0m
+        [1;31mHandlerClass=handler_class,[0m
+        [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+    ...<6 lines>...
+        [1;31mtls_password=tls_key_password,[0m
+        [1;31m^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^[0m
+    [1;31m)[0m
+    [1;31m^[0m
+  File [35m"/usr/lib/python3.14/http/server.py"[0m, line [35m1348[0m, in [35mtest[0m
+    server = ServerClass(addr, HandlerClass)
+  File [35m"/usr/lib/python3.14/socketserver.py"[0m, line [35m457[0m, in [35m__init__[0m
+    [31mself.server_bind[0m[1;31m()[0m
+    [31m~~~~~~~~~~~~~~~~[0m[1;31m^^[0m
+  File [35m"/usr/lib/python3.14/http/server.py"[0m, line [35m1419[0m, in [35mserver_bind[0m
+    return [31msuper().server_bind[0m[1;31m()[0m
+           [31m~~~~~~~~~~~~~~~~~~~[0m[1;31m^^[0m
+  File [35m"/usr/lib/python3.14/http/server.py"[0m, line [35m148[0m, in [35mserver_bind[0m
+    [31msocketserver.TCPServer.server_bind[0m[1;31m(self)[0m
+    [31m~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^[0m
+  File [35m"/usr/lib/python3.14/socketserver.py"[0m, line [35m478[0m, in [35mserver_bind[0m
+    [31mself.socket.bind[0m[1;31m(self.server_address)[0m
+    [31m~~~~~~~~~~~~~~~~[0m[1;31m^^^^^^^^^^^^^^^^^^^^^[0m
+[1;35mPermissionError[0m: [35m[Errno 13] Permission denied[0m
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ jobs
+[?2004l[1]+  Running                    python3 -m http.server 8080 > http-todas.log 2>&1 &
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ kil [Kl %1
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ # ==== PARETE[K[K[KTE 3 ====
+[?2004l[1]+  Terminated                 python3 -m http.server 8080 > http-todas.log 2>&1
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ # ==== PARTE 3 ====
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ # ==== PARTE 3 ====[12Pkill %1# ==== PARTE 3 ====[Knc -l 9000 > recibido.txt
+[?2004l^C
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ nc -l 9000 > recibido.txt &
+[?2004l[1] 8713
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ echo :Hola desde el cliente [K" | nc -N localhost 0[K9000
+[?2004l[?2004h> 
+[?2004l[?2004h> ^C[?2004l[?2004h[?2004l
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ^C[?2004l[?2004h[?2004l
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ^C[?2004l[?2004h[?2004l
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ echo :Hola desde el cliente" | nc -N localhost 9000
+[A[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[1P[1@"
+[?2004l[1]+  Done                       nc -l 9000 > recibido.txt
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ car recibido.txt 
+[?2004lCommand 'car' not found, but can be installed with:
+sudo apt install ucommon-utils
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ cat e[K[K recibido.txt 
+[?2004lHola desde el cliente
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ nc -u -l 9001 > recibido-udp.txt &
+[?2004l[1] 8729
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ echo "hola por UDP" | nc -u -w localhost 9001
+[?2004lnc: timeout invalid: localhost
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ cat recibido-udp.txt 
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ jobs
+[?2004l[1]+  Running                    nc -u -l 9001 > recibido-udp.txt &
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ kill %1
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ jobs
+[?2004l[1]+  Terminated                 nc -u -l 9001 > recibido-udp.txt
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ # ==== PARTE 4 ====
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ nc -zv -w 3 github.com 433[K[K43
+[?2004lConnection to github.com (4.228.31.150) 443 port [tcp/https] succeeded!
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ nc -zv -w 3 localhost 22
+[?2004lnc: connect to localhost (127.0.0.1) port 22 (tcp) failed: Connection refused
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ss -tn
+[?2004lState          Recv-Q          Send-Q                    Local Address:Port                     Peer Address:Port          
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ # ===== EJERCICIOS leccion 2[K[K 2.2 =====
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [K]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ # === EJ 1 ===
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ss -tlpn
+[?2004lState      Recv-Q     Send-Q         Local Address:Port         Peer Address:Port    Process     
+LISTEN     0          4096           127.0.0.53%lo:53                0.0.0.0:*                   
+LISTEN     0          4096              127.0.0.54:53                0.0.0.0:*                   
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$                                [K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[K[Kip -br a
+[?2004l[1;36mlo               [0mUNKNOWN        [1;35m127.0.0.1[0m/8 [1;94m::1[0m/128 
+[1;36meth0             [0m[1;32mUP             [0m[1;35m172.18.118.170[0m/20 [1;94mfe80::215:5dff:fe0a:e8d0[0m/64 
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ [?2004l
+exit
+
+Script done on 2026-12-27 23:32:39-03:00 [COMMAND_EXIT_CODE="0"]

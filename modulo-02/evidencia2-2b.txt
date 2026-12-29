@@ -1,0 +1,10 @@
+Script started on 2026-12-29 01:15:00-03:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="190" LINES="46"]
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ ss -tn
+[?2004lState                   Recv-Q                    Send-Q                                        Local Address:Port                                        Peer Address:Port                   
+ESTAB                   0                         0                                            172.18.118.170:40484                                       4.228.31.150:443                    
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ nc -zv [K github.com 443
+[?2004lConnection to github.com (4.228.31.150) 443 port [tcp/https] succeeded!
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-29 01:16:05-03:00 [COMMAND_EXIT_CODE="0"]

@@ -1,0 +1,21 @@
+Script started on 2026-12-29 01:18:17-03:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="190" LINES="46"]
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ nc -u -l 9001 > recibido-udp.txt &
+[?2004l[1] 3188
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ echo "hola por UDP" | nc -u -w 1 localg[Khost
+[?2004lnc: missing port number
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ echo "hola por UDP" | nc -u -w 1 localhost 9001
+[?2004l[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ cat reci
+[1]+  Stopped                    nc -u -l 9001 > recibido-udp.txt
+bido
+[?2004lcat: recibido: No such file or directory
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ cat recibido-udp.txt
+[?2004lhola por UDP
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ jobs
+[?2004l[1]+  Stopped                    nc -u -l 9001 > recibido-udp.txt
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ kill %1
+[?2004l
+[1]+  Stopped                    nc -u -l 9001 > recibido-udp.txt
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-29 01:20:10-03:00 [COMMAND_EXIT_CODE="0"]
