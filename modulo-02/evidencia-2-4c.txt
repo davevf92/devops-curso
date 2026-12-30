@@ -1,0 +1,20 @@
+Script started on 2026-12-30 07:46:45-03:00 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="126" LINES="30"]
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes/http-https[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes/http-https[00m$ date -u
+[?2004lWed Dec 30 10:46:51 UTC 2026
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes/http-https[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes/http-https[00m$ curl -sI https://example.com | grep -i ''^'d'a't'e'
+[?2004l[01;31m[Kdate[m[K: Thu, 31 Dec 2026 02:35:21 GMT
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes/http-https[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes/http-https[00m$ curl -sSIL -m 10 http://wikipedia.org | grep -iE ''^'(')'[1@H[1@TT)' [A]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes/http-https[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes/http-https[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[CP)'[A]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes/http-https[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes/http-https[00m$ [C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C[C|)'[1@l[1@o[1@c[1@a[1@t[1@i[1@o[1@n
+[?2004l[01;31m[KHTTP[m[K/1.1 301 Moved Permanently
+[01;31m[Klocation[m[K: https://wikipedia.org/
+[01;31m[KHTTP[m[K/2 301 
+[01;31m[Klocation[m[K: https://www.wikipedia.org/
+[01;31m[KHTTP[m[K/2 200 
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes/http-https[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes/http-https[00m$ curl -sS -I -m 10 --resolve github.com:80:140.82.112.4[K3 ht tp://github.com
+[?2004lHTTP/1.1 301 Moved Permanently
+[1mContent-Length[0m: 0
+[1mLocation[0m: ]8;;https://github.com/\https://github.com/
+]8;;\
+[?2004h]0;davevf92@DESKTOP-EEI666K: ~/lab-linux/modulo-02/lab-redes/http-https[01;32mdavevf92@DESKTOP-EEI666K[00m:[01;34m~/lab-linux/modulo-02/lab-redes/http-https[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-30 07:50:10-03:00 [COMMAND_EXIT_CODE="0"]
